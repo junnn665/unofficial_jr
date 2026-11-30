@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30T11:02+09:00",
- "checked": "2026-11-30T11:02+09:00",
+ "updated": "2026-11-30T20:55+09:00",
+ "checked": "2026-11-30T20:55+09:00",
  "items": [
   {
    "date": "2026-12-18",
@@ -89,6 +89,468 @@
    "auto": true,
    "added": "2026-11-30T11:02+09:00",
    "g": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wdzNiLTR4a3pkazdEWmVFbzBqeWphSE0tMGtDZjdRWmFDVEZ0VnBIcUI2NTFXLTZjTE0wWXVQOUlmeDhMYkZQTEJvNjNKS1dkZkZnajFwSDcxM2tNYTVxOHlDQ3p0cUU?oc=5"
+  },
+  {
+   "date": "2026-11-30",
+   "cat": "other",
+   "title": "自己株式の取得結果および取得終了ならびに自己株式の消却に関するお知らせ 100.3KB",
+   "summary": "",
+   "url": "https://jr-central.co.jp/news/release/nws000001_00668.html",
+   "src": "JR東海",
+   "auto": true,
+   "added": "2026-11-30T20:55+09:00",
+   "g": "https://jr-central.co.jp/news/release/nws000001_00668.html"
+  },
+  {
+   "date": "2026-11-30",
+   "cat": "event",
+   "title": "ＪＲの窓口等で発売する磁気きっぷをＱＲきっぷに置き換えます！ 482.0KB",
+   "summary": "",
+   "url": "https://jr-central.co.jp/news/release/nws000001_00669.html",
+   "src": "JR東海",
+   "auto": true,
+   "added": "2026-11-30T20:55+09:00",
+   "g": "https://jr-central.co.jp/news/release/nws000001_00669.html"
+  },
+  {
+   "date": "2026-11-30",
+   "cat": "eki",
+   "title": "鉄道事業者８６社局共同で呼びかけ「暴力行為防止ポスター『ＮＯ！暴力 酔っ払って人にグーで、人生パー！』」を１２月７日（月）から各事業者の駅構内、列車内に掲出します！ 334.7KB",
+   "summary": "",
+   "url": "https://jr-central.co.jp/news/release/nws000001_00670.html",
+   "src": "JR東海",
+   "auto": true,
+   "added": "2026-11-30T20:55+09:00",
+   "g": "https://jr-central.co.jp/news/release/nws000001_00670.html"
+  },
+  {
+   "date": "2026-11-30",
+   "cat": "linear",
+   "title": "リニア早期開業など求め沿線自治体トップがJR東海に要望書 江崎岐阜県知事 ｢早ければいいという問題ではない｣",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0a3llNzFPNFZMcDhkcjZZMTQwMDFwTVd3Qk9wSVN3N2dKTWdLVTkxOWFzVVpmTnl2cm5ZRVlkcGxRb1M3cHROQ3dhNUlzYjg0UGhqVVlGaTJRYXFUNWFz?oc=5",
+   "src": "TBS NEWS DIG",
+   "auto": true,
+   "added": "2026-11-30T20:55+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0a3llNzFPNFZMcDhkcjZZMTQwMDFwTVd3Qk9wSVN3N2dKTWdLVTkxOWFzVVpmTnl2cm5ZRVlkcGxRb1M3cHROQ3dhNUlzYjg0UGhqVVlGaTJRYXFUNWFz?oc=5"
+  },
+  {
+   "date": "2026-11-30",
+   "cat": "shinkansen",
+   "title": "“新幹線のお医者さん”「ドクターS」静岡駅で公開 ドクターイエローの後継 営業運転しながら点検=JR東海",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB1NDdHbXBTYnMxYkQwbFJaUTA3eFZQMFc2SjVrRVJTdGNZVDZQaG90eVJTbGF3ZnFUZGc5dkx0RUNUTEx2cGg4N3k5eFdmTVQwejVjb0RsYVRWZXMtTGtDZw?oc=5",
+   "src": "アットエス",
+   "auto": true,
+   "added": "2026-11-30T20:55+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5PcUJWS1JIMW4zeVdaQi01N2FHMEJmVUx5d0VjbC1LSzFwSlB1aDRvZXltSFRIZDlmbVVLdnNpdjg1dkQzaEtqU3FlWVhWMFR4b0hVcQ?oc=5"
+  },
+  {
+   "date": "2026-11-30",
+   "cat": "event",
+   "title": "新幹線＋3900円で在来線が2日乗り放題！「JR東海☆冬の乗り放題きっぷ」で行きたい“駅チカ”の名湯3選（VAGUE）",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1hdlNPZkJxMGp0SVZ5LXlSUDhaRm9wR2MxdDZVM1lPaTE4VHVOamszZkFYbF9TUnJUbmVSeVJqRm5Ia3ZhQ2pnQzlGaDZDRjdmMy1Pa0lDN0d3aGxyWHdJSG91MmFCMHktdE51dktTZnVGZUV6X2FXcnFrd3A3T0k?oc=5",
+   "src": "Yahoo!ニュース",
+   "auto": true,
+   "added": "2026-11-30T20:55+09:00",
+   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1hdlNPZkJxMGp0SVZ5LXlSUDhaRm9wR2MxdDZVM1lPaTE4VHVOamszZkFYbF9TUnJUbmVSeVJqRm5Ia3ZhQ2pnQzlGaDZDRjdmMy1Pa0lDN0d3aGxyWHdJSG91MmFCMHktdE51dktTZnVGZUV6X2FXcnFrd3A3T0k?oc=5"
+  },
+  {
+   "date": "2026-11-30",
+   "cat": "event",
+   "title": "新幹線＋3900円で在来線が2日乗り放題！「JR東海☆冬の乗り放題きっぷ」で行きたい“駅チカ”の名湯3選",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBWUnVxTzZDdUE1QkVFTXdXQk1hcUtDdlA4RXIxdTNNUlhSYzg2LUhzTWhKR1U1aVZkS2hlaXdqVVN6WHF1WWFyV0dyTlBMRjZtbU1CVi11TnVQMkU5MzJwTEpLY0FvcTJjdlpURWJ3?oc=5",
+   "src": "au Webポータル",
+   "auto": true,
+   "added": "2026-11-30T20:55+09:00",
+   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1hdlNPZkJxMGp0SVZ5LXlSUDhaRm9wR2MxdDZVM1lPaTE4VHVOamszZkFYbF9TUnJUbmVSeVJqRm5Ia3ZhQ2pnQzlGaDZDRjdmMy1Pa0lDN0d3aGxyWHdJSG91MmFCMHktdE51dktTZnVGZUV6X2FXcnFrd3A3T0k?oc=5"
+  },
+  {
+   "date": "2026-11-30",
+   "cat": "other",
+   "title": "JR東海系2社が来春合併 飲食やIPコンテンツ事業強化",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5pWjdGdUw4R2pRTGhhUVlrLS1OaHo3U253cWE0MFhkZDQwVFFtNHdvTXUtaHJnYjAyWl9UalRKLXY1OEI5OVpPQV85Wm52dkh1M1dUM0R3dzVjeGhYS3RmWWVn?oc=5",
+   "src": "Infoseek",
+   "auto": true,
+   "added": "2026-11-30T20:55+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5pWjdGdUw4R2pRTGhhUVlrLS1OaHo3U253cWE0MFhkZDQwVFFtNHdvTXUtaHJnYjAyWl9UalRKLXY1OEI5OVpPQV85Wm52dkh1M1dUM0R3dzVjeGhYS3RmWWVn?oc=5"
+  },
+  {
+   "date": "2026-11-30",
+   "cat": "shinkansen",
+   "title": "JR東海、廃車の新幹線車両由来の再生アルミを建材に活用へ…資源循環の仕組みをLIXILと構築",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5hUEJ6SVRGU2JaNFNKNnZBVVZ0YlNzZlBLRVYtQmtqSlEydzVNdlVxb3FwZnVXLU9qMWYtNWIyWXBTcEIyRzhoWUpMQ1hiTTNaZFQ4b1ctS3BQQVZ6RFJMX0pB?oc=5",
+   "src": "レスポンス（Response.jp）",
+   "auto": true,
+   "added": "2026-11-30T20:55+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5hUEJ6SVRGU2JaNFNKNnZBVVZ0YlNzZlBLRVYtQmtqSlEydzVNdlVxb3FwZnVXLU9qMWYtNWIyWXBTcEIyRzhoWUpMQ1hiTTNaZFQ4b1ctS3BQQVZ6RFJMX0pB?oc=5"
+  },
+  {
+   "date": "2026-11-30",
+   "cat": "shinkansen",
+   "title": "メディエイド、「アシストスーツEXPO collaborated with JR東海『FUN+TECH LABO』」へ出展",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBGR2RiaUwxZWFaLTRrOU1KU0pfQzE1SGp0N0FjSVFHQjQ5clVteFlpcUpDUFpWTXdlby1UQXpENzJMSVRmNDVib1N0LUJuWlR3YXpmWWowZ2habGlfd0pJdkh6dGxMTFQ5WHFCelpIZnN4UFpoU2tBRg?oc=5",
+   "src": "RBB TODAY",
+   "auto": true,
+   "added": "2026-11-30T20:55+09:00",
+   "g": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBGR2RiaUwxZWFaLTRrOU1KU0pfQzE1SGp0N0FjSVFHQjQ5clVteFlpcUpDUFpWTXdlby1UQXpENzJMSVRmNDVib1N0LUJuWlR3YXpmWWowZ2habGlfd0pJdkh6dGxMTFQ5WHFCelpIZnN4UFpoU2tBRg?oc=5"
+  },
+  {
+   "date": "2026-11-30",
+   "cat": "linear",
+   "title": "JR東海株が逆行安 リニアの掘削工事完了「25%どまり」報道",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9jb2dyRmlBUkhtck1TVGRHcV9zTU9MTWRiOS1OcFdCdU05YXhQc3dHNVJSOXRDUXdrdVdKWXJTc0lxWVd2ZTI2QUJ2aUhaTFBxcF9MTDZSdE10QlFMNFlPaU5JUVZIcktEcVgwag?oc=5",
+   "src": "日本経済新聞",
+   "auto": true,
+   "added": "2026-11-30T20:55+09:00",
+   "g": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9jb2dyRmlBUkhtck1TVGRHcV9zTU9MTWRiOS1OcFdCdU05YXhQc3dHNVJSOXRDUXdrdVdKWXJTc0lxWVd2ZTI2QUJ2aUhaTFBxcF9MTDZSdE10QlFMNFlPaU5JUVZIcktEcVgwag?oc=5"
+  },
+  {
+   "date": "2026-11-30",
+   "cat": "other",
+   "title": "JR東海系2社が来春合併 飲食やIPコンテンツ事業強化（食品新聞）",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBRkhsT05CamhGQmVjSngwZkxDYkx4Y3ZnRFNBdE1ZSFUxNWRYSl9GTFJlc1h3a081dTVTTExPTVo2VjNxZHJZeW5YRG45NUlBNC1LMzFuZkN6RkZkLTl4NTZpTThUREdDbVZ3RUFTM0xUMlpsRjhsS2xYLUh2Zjg?oc=5",
+   "src": "Yahoo!ニュース",
+   "auto": true,
+   "added": "2026-11-30T20:55+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5pWjdGdUw4R2pRTGhhUVlrLS1OaHo3U253cWE0MFhkZDQwVFFtNHdvTXUtaHJnYjAyWl9UalRKLXY1OEI5OVpPQV85Wm52dkh1M1dUM0R3dzVjeGhYS3RmWWVn?oc=5"
+  },
+  {
+   "date": "2026-11-30",
+   "cat": "event",
+   "title": "ぶいすぽっ！×JR東海「推し旅」コラボが本日（11月30日）からスタート―第一弾は花芽すみれ＆藍沢エマの新幹線車内限定ムービー",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ncTBIR0pJVEt5U0xsNlI5SWRyc1Y5V09RQ2VPSzM1cDlUVm9aOWlmdjVXczU4VU1pXzJYQXVFQmlMZWFlMkdzSkdGZVFCZUxmaDF6MzBSOWw5bUxnT1FLcDdpQQ?oc=5",
+   "src": "FISTBUMP",
+   "auto": true,
+   "added": "2026-11-30T20:55+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ncTBIR0pJVEt5U0xsNlI5SWRyc1Y5V09RQ2VPSzM1cDlUVm9aOWlmdjVXczU4VU1pXzJYQXVFQmlMZWFlMkdzSkdGZVFCZUxmaDF6MzBSOWw5bUxnT1FLcDdpQQ?oc=5"
+  },
+  {
+   "date": "2026-11-30",
+   "cat": "linear",
+   "title": "リニア開業に向け地下水問題や「新駅」周辺の整備など岐阜県と沿線自治体がJR東海に要望",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ka09Rc2JTTDZYZ0Q2ZmtRemFzTWFWYjI5dUl0dEdhWURGSnpLUGcyVFZCZmY2Y2gxU1BydjBCdUtXYWZhWHlnTXh4ZWRsb0t6OGfSAWRBVV95cUxQNzdJZFNzdy1sek1iMlJhdTFPa3RwT0ZhR1hDVVdPVjF0T2pCQkFWVzZ4WkN2eU53eWJRQmZqNHNVaDFsNXUyWkN5QUFTUUZMZi1qTTFZZUZZYlVWc1ExcVdPdGZT?oc=5",
+   "src": "名古屋テレビ【メ～テレ】",
+   "auto": true,
+   "added": "2026-11-30T20:55+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ka09Rc2JTTDZYZ0Q2ZmtRemFzTWFWYjI5dUl0dEdhWURGSnpLUGcyVFZCZmY2Y2gxU1BydjBCdUtXYWZhWHlnTXh4ZWRsb0t6OGfSAWRBVV95cUxQNzdJZFNzdy1sek1iMlJhdTFPa3RwT0ZhR1hDVVdPVjF0T2pCQkFWVzZ4WkN2eU53eWJRQmZqNHNVaDFsNXUyWkN5QUFTUUZMZi1qTTFZZUZZYlVWc1ExcVdPdGZT?oc=5"
+  },
+  {
+   "date": "2026-11-30",
+   "cat": "event",
+   "title": "JR東海交通事業，城北線開業35周年記念の取組みを実施",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAtSTMzYWFoRFl4dnF1TEJkZzFaUnpIUXlfWTFpYnFDMGZiUUl1NzZTclpBdWg3MHAzSm94VlEzV3l5b1ZjRDUxaXBBVW04QnVwbjF5Z0JYZw?oc=5",
+   "src": "鉄道ファン・railf.jp",
+   "auto": true,
+   "added": "2026-11-30T20:55+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAtSTMzYWFoRFl4dnF1TEJkZzFaUnpIUXlfWTFpYnFDMGZiUUl1NzZTclpBdWg3MHAzSm94VlEzV3l5b1ZjRDUxaXBBVW04QnVwbjF5Z0JYZw?oc=5"
+  },
+  {
+   "date": "2026-11-30",
+   "cat": "other",
+   "title": "水位低下、被害防止策を",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1yMWNUcW9sV241c3VXTVdUVzRpYUlHSlZYYzVybFhvN1BSMjVleFpLemNLbi0xdU51MGxUbmdRd1EtYnFjTF85QUR4RnJwVTFFSnlSb0RRZ3JKQ2owdWc?oc=5",
+   "src": "福井新聞社",
+   "auto": true,
+   "added": "2026-11-30T20:55+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1yMWNUcW9sV241c3VXTVdUVzRpYUlHSlZYYzVybFhvN1BSMjVleFpLemNLbi0xdU51MGxUbmdRd1EtYnFjTF85QUR4RnJwVTFFSnlSb0RRZ3JKQ2owdWc?oc=5"
+  },
+  {
+   "date": "2026-11-30",
+   "cat": "kaisha",
+   "title": "岐阜・江崎禎英知事がJR東海社長訪問 リニア早期開業や水対策を要望",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1OaEExLUMwZi1ucC1YOFdRWU9STFlld19BRnFwUjFQZDlNMEZ0NVYwMG0xMjB1SFBfZXlySmhacElVVXF6TFo1a001TWlicUdSUHZsUFVGcFp2MWFXelVYYjFXemNqODBidGdpYw?oc=5",
+   "src": "日本経済新聞",
+   "auto": true,
+   "added": "2026-11-30T20:55+09:00",
+   "g": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1OaEExLUMwZi1ucC1YOFdRWU9STFlld19BRnFwUjFQZDlNMEZ0NVYwMG0xMjB1SFBfZXlySmhacElVVXF6TFo1a001TWlicUdSUHZsUFVGcFp2MWFXelVYYjFXemNqODBidGdpYw?oc=5"
+  },
+  {
+   "date": "2026-11-30",
+   "cat": "shinkansen",
+   "title": "「なぜ新幹線に女性専用車両がないのか？」SNSで要望相次ぐ…JR東海が語った「見解」（女性自身）",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0Umd1Z0pBM3l1RFVEajBxYkRKQjF3UHoxOWFVZ3hJLUw5V203RGJiMlF2Q2sxMWprMmpmNlJMQXJ5SkY4X19XWjJtTFBsRmNsUFNBVFU2UGwwZ2VOcHk1NUllUnUtNV8tTXJrYXdaVHFLencta3c3TzNzaDBFakU?oc=5",
+   "src": "Yahoo!ニュース",
+   "auto": true,
+   "added": "2026-11-30T20:55+09:00",
+   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0Umd1Z0pBM3l1RFVEajBxYkRKQjF3UHoxOWFVZ3hJLUw5V203RGJiMlF2Q2sxMWprMmpmNlJMQXJ5SkY4X19XWjJtTFBsRmNsUFNBVFU2UGwwZ2VOcHk1NUllUnUtNV8tTXJrYXdaVHFLencta3c3TzNzaDBFakU?oc=5"
+  },
+  {
+   "date": "2026-11-30",
+   "cat": "other",
+   "title": "ＪＲ東海",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0yVWNZd1ZRV3FKMzI3Y2haOHR3dEFDXzdHTElJTGRncEpSU1ItR2ZOT1F6MVl6RFM1a3ByejRHWWhpVnJnbWpQNHdhYVFvMDFURjVxYkl4SDYwaF9RM0JxOFN1TjBzNm1lM3c?oc=5",
+   "src": "日本経済新聞",
+   "auto": true,
+   "added": "2026-11-30T20:55+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0yVWNZd1ZRV3FKMzI3Y2haOHR3dEFDXzdHTElJTGRncEpSU1ItR2ZOT1F6MVl6RFM1a3ByejRHWWhpVnJnbWpQNHdhYVFvMDFURjVxYkl4SDYwaF9RM0JxOFN1TjBzNm1lM3c?oc=5"
+  },
+  {
+   "date": "2026-11-30",
+   "cat": "shinkansen",
+   "title": "“新幹線のお医者さん”「ドクターS」静岡駅で公開 ドクターイエローの後継 営業運転しながら点検＝JR東海",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1NempnVlB1YnVjT1JNMlgzdVBEYV9jTkRWRTBhdWJDeElBVlN0elNsVjdXNjY0MXplaG1mMWp5aEhTeGJyemNnWjJURHp6WG1xWEx0OHJCZw?oc=5",
+   "src": "TBS NEWS DIG",
+   "auto": true,
+   "added": "2026-11-30T20:55+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5PcUJWS1JIMW4zeVdaQi01N2FHMEJmVUx5d0VjbC1LSzFwSlB1aDRvZXltSFRIZDlmbVVLdnNpdjg1dkQzaEtqU3FlWVhWMFR4b0hVcQ?oc=5"
+  },
+  {
+   "date": "2026-11-30",
+   "cat": "shinkansen",
+   "title": "“新幹線のお医者さん”「ドクターS」静岡駅で公開 ドクターイエローの後継 営業運転しながら点検=JR東海（静岡放送（SBS））",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBoQlRRX0R1Mng2WHk0elBLcFN3dFBNbDhWZWFrMktTRGhjR0owX085eFczUFNGUnRyUjhLcUpwTmktTEZyVy11bVQxeE1mdjJ2aWVfenI1QzZpUDZnUlBpQU9CU0lId2x6a3VLUHhOak1hVmM5WmtwX2dLdU0xMDA?oc=5",
+   "src": "Yahoo!ニュース",
+   "auto": true,
+   "added": "2026-11-30T20:55+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5PcUJWS1JIMW4zeVdaQi01N2FHMEJmVUx5d0VjbC1LSzFwSlB1aDRvZXltSFRIZDlmbVVLdnNpdjg1dkQzaEtqU3FlWVhWMFR4b0hVcQ?oc=5"
+  },
+  {
+   "date": "2026-11-30",
+   "cat": "event",
+   "title": "JR6社、「マルス」で発券する切符をQR化 2031年春めど",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9BaEUxS2E3endhTVZwcWQ4TWpWN0lVakdScjZ1Ykt0MTBqdzNNNFdWWjk2WFpBNHBMTXZFMmJIMEswQW5LQzBQYTgzQUR3SnpnWkdlWC1EbDR1TzM4WkRLYUQxZjJBcHVwdDdleVRoSGRtZDNmRURkbzFWWW9OcVk?oc=5",
+   "src": "Yahoo!ニュース",
+   "auto": true,
+   "added": "2026-11-30T20:55+09:00",
+   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9BaEUxS2E3endhTVZwcWQ4TWpWN0lVakdScjZ1Ykt0MTBqdzNNNFdWWjk2WFpBNHBMTXZFMmJIMEswQW5LQzBQYTgzQUR3SnpnWkdlWC1EbDR1TzM4WkRLYUQxZjJBcHVwdDdleVRoSGRtZDNmRURkbzFWWW9OcVk?oc=5"
+  },
+  {
+   "date": "2026-11-30",
+   "cat": "shinkansen",
+   "title": "北陸新幹線「敦賀－新大阪」JR西日本へヒアリング",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB1bElYOWJfVGRuRGIxbjRRNEUzNldnRzRVbVlzb2N1TnljbEd5a2I1NU01S3FmS3h4X0JaYUZFQ3liMWRVVUZoY3VMU3l0OU9yc2xqZlVB?oc=5",
+   "src": "KSBニュース",
+   "auto": true,
+   "added": "2026-11-30T20:55+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB1bElYOWJfVGRuRGIxbjRRNEUzNldnRzRVbVlzb2N1TnljbEd5a2I1NU01S3FmS3h4X0JaYUZFQ3liMWRVVUZoY3VMU3l0OU9yc2xqZlVB?oc=5"
+  },
+  {
+   "date": "2026-11-30",
+   "cat": "event",
+   "title": "JR6社、長距離の磁気切符を2031年春廃止 「QRきっぷ」へ移行（Impress Watch）",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE41UDk3d3lCSFdwUXFGTlZtTUE5M2ZKTUg0X2RNQ0FvQVdQSzh4MlZaR3labDkyWVI0OWlPU1ZEbDcweDRxWURCT29DYnZyYU1GLVJjT2lxRVIweUNJTDF4NGRNSldRUVBZQzF1Z0Z6Z3NscWlLQUM0aWhkTUtMZmM?oc=5",
+   "src": "Yahoo!ニュース",
+   "auto": true,
+   "added": "2026-11-30T20:55+09:00",
+   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE41UDk3d3lCSFdwUXFGTlZtTUE5M2ZKTUg0X2RNQ0FvQVdQSzh4MlZaR3labDkyWVI0OWlPU1ZEbDcweDRxWURCT29DYnZyYU1GLVJjT2lxRVIweUNJTDF4NGRNSldRUVBZQzF1Z0Z6Z3NscWlLQUM0aWhkTUtMZmM?oc=5"
+  },
+  {
+   "date": "2026-11-30",
+   "cat": "shinkansen",
+   "title": "「なぜ新幹線に女性専用車両がないのか？」SNSで要望相次ぐ…JR東海が語った「見解」",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB0VlJFNE1HcFJxQjBXMjN3M0loZkF6akZrSjdHdG5RbTRvVTlqejdRRlV2RFBVbGJTLVdFN1NWU0NaQnU5NndUbDZUTkdsWVhT?oc=5",
+   "src": "女性自身",
+   "auto": true,
+   "added": "2026-11-30T20:55+09:00",
+   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0Umd1Z0pBM3l1RFVEajBxYkRKQjF3UHoxOWFVZ3hJLUw5V203RGJiMlF2Q2sxMWprMmpmNlJMQXJ5SkY4X19XWjJtTFBsRmNsUFNBVFU2UGwwZ2VOcHk1NUllUnUtNV8tTXJrYXdaVHFLencta3c3TzNzaDBFakU?oc=5"
+  },
+  {
+   "date": "2026-11-30",
+   "cat": "event",
+   "title": "新幹線や在来線特急券の磁気切符、ＱＲ乗車券に…普通乗車券も順次切り替えへ",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5EMFc1SmxGVEVtU3FwbldSdkpQeVdQcThFUWk3RUk2SUpJMDhOaE41TndYTlZXaTdXOVVrLWtjaGc1aUFPZnlkZ1BuRnE3dUc3OFNSTVBBUHdsQU5VV01mRm5Jd0I?oc=5",
+   "src": "読売新聞",
+   "auto": true,
+   "added": "2026-11-30T20:55+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5EMFc1SmxGVEVtU3FwbldSdkpQeVdQcThFUWk3RUk2SUpJMDhOaE41TndYTlZXaTdXOVVrLWtjaGc1aUFPZnlkZ1BuRnE3dUc3OFNSTVBBUHdsQU5VV01mRm5Jd0I?oc=5"
+  },
+  {
+   "date": "2026-11-30",
+   "cat": "shinkansen",
+   "title": "欧州で「座席夜行列車」が増えている納得の理由。日本の新幹線でも広まるか",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HbTMtd3h5akJlVUZMRnF2SXAzTFNhbUl1UEJEYlRzbVNsWG9icUZUNV9QOEhDcnVXc3hXZjBBQkNXcTdORmpWLTdCZTAtc2x4d0hmQ3lzZzR2TDA?oc=5",
+   "src": "タビリス",
+   "auto": true,
+   "added": "2026-11-30T20:55+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HbTMtd3h5akJlVUZMRnF2SXAzTFNhbUl1UEJEYlRzbVNsWG9icUZUNV9QOEhDcnVXc3hXZjBBQkNXcTdORmpWLTdCZTAtc2x4d0hmQ3lzZzR2TDA?oc=5"
+  },
+  {
+   "date": "2026-11-30",
+   "cat": "shinkansen",
+   "title": "【画像】年末年始の期間にかけて「夜行新幹線」の運行が決定…期待の中不安の声も",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8yQ0pYbEdYNXNyN0NWZExNMUFLMm1qWG56OHlCWGVfSEFtVnh6Nm5MYlVuUkZqMnNmRDFRRHZHcXNZNnlCRkF3SkVaU0R5cFE5T1NLNW1KeWVZTnR3YVNtNnE0RkRMUWNTT1dlZU9LSGpxd2w2Tm1weElaaWg?oc=5",
+   "src": "ライブドアニュース",
+   "auto": true,
+   "added": "2026-11-30T20:55+09:00",
+   "g": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8yQ0pYbEdYNXNyN0NWZExNMUFLMm1qWG56OHlCWGVfSEFtVnh6Nm5MYlVuUkZqMnNmRDFRRHZHcXNZNnlCRkF3SkVaU0R5cFE5T1NLNW1KeWVZTnR3YVNtNnE0RkRMUWNTT1dlZU9LSGpxd2w2Tm1weElaaWg?oc=5"
+  },
+  {
+   "date": "2026-11-30",
+   "cat": "event",
+   "title": "新幹線や在来線特急券の磁気切符、ＱＲ乗車券に…３１年春までに順次切り替え",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14S0x2ajVUX253TFZsVFRYc0FtM2dJZVVmc2FDMENZb2gtS0RsVFpCYlRXa05kTjVZVm81dERsLUl2V3VIZlNOM2xLRURmMTdhejhTU0ZtVVdZVDlTQlhld1h5UC1LVDVfampwSldB?oc=5",
+   "src": "au Webポータル",
+   "auto": true,
+   "added": "2026-11-30T20:55+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5EMFc1SmxGVEVtU3FwbldSdkpQeVdQcThFUWk3RUk2SUpJMDhOaE41TndYTlZXaTdXOVVrLWtjaGc1aUFPZnlkZ1BuRnE3dUc3OFNSTVBBUHdsQU5VV01mRm5Jd0I?oc=5"
+  },
+  {
+   "date": "2026-11-30",
+   "cat": "shinkansen",
+   "title": "THE ROYAL EXPRESS、初の身延線へ！2027年春は富士山周遊 横浜〜名古屋1泊2日プランも",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE93OE9DOE5qbWxVbThFUGF1RnRsaWNnMlBrU3BlNnRzN0FMSTBaN25XcFNCVVR6VW03aVRIbWdaNXdTM1pJMWNKVzZ5TVVTQQ?oc=5",
+   "src": "レイルラボ",
+   "auto": true,
+   "added": "2026-11-30T20:55+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE93OE9DOE5qbWxVbThFUGF1RnRsaWNnMlBrU3BlNnRzN0FMSTBaN25XcFNCVVR6VW03aVRIbWdaNXdTM1pJMWNKVzZ5TVVTQQ?oc=5"
+  },
+  {
+   "date": "2026-11-30",
+   "cat": "shinkansen",
+   "title": "新横浜から新幹線、乗り換えなしでどこまで行けるの？",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0yQV9vdDVCLXNfdGM5dlRxOHVuSjRtQ1RGWHVNd0k5NFJ2VDltcXpzZU9hNlBPS0ZzUFNOTEJGRXZvVjZyQ2I1aEt3elA1NWtlbEhDWmdFNA?oc=5",
+   "src": "はまれぽ.com",
+   "auto": true,
+   "added": "2026-11-30T20:55+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0yQV9vdDVCLXNfdGM5dlRxOHVuSjRtQ1RGWHVNd0k5NFJ2VDltcXpzZU9hNlBPS0ZzUFNOTEJGRXZvVjZyQ2I1aEt3elA1NWtlbEhDWmdFNA?oc=5"
+  },
+  {
+   "date": "2026-11-30",
+   "cat": "event",
+   "title": "上越新幹線 車内販売 Suicaのペンギンクリアファイル 配布キャンペーン（2026年12月1日～）",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1aalBJRU9KSG5GZmJ2bWxZQ3NPVTRjZGhRa0NtMVZtQzRxMjBfbDZlanFkNXQyME9Jd1RONTRkSmZzVkxmVkwxM1RJM28?oc=5",
+   "src": "Tetsudo.com（鉄道コム）",
+   "auto": true,
+   "added": "2026-11-30T20:55+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1aalBJRU9KSG5GZmJ2bWxZQ3NPVTRjZGhRa0NtMVZtQzRxMjBfbDZlanFkNXQyME9Jd1RONTRkSmZzVkxmVkwxM1RJM28?oc=5"
+  },
+  {
+   "date": "2026-11-30",
+   "cat": "other",
+   "title": "年末年始は過去最多140本…子連れ利用者への“朗報”に「知らなかった」「穏やかに過ごせそう」",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBBWUcxSDExazVtU3FuVU1HWlpubU10a2hCM2Q3Y3l4bFBEZlVreGVia05TNGplVnV3Si03ZXlRMUt6UlozelZYUlcwNm16clE?oc=5",
+   "src": "TRILL",
+   "auto": true,
+   "added": "2026-11-30T20:55+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBBWUcxSDExazVtU3FuVU1HWlpubU10a2hCM2Q3Y3l4bFBEZlVreGVia05TNGplVnV3Si03ZXlRMUt6UlozelZYUlcwNm16clE?oc=5"
+  },
+  {
+   "date": "2026-11-30",
+   "cat": "shinkansen",
+   "title": "幻の新幹線「南びわ湖駅」はなぜ中止されたのか？ 訪日客が約6倍になった時代に、滋賀の入口はどこにあるか",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE43aWN5OHhUcUd0cHFRQmxyX1dBMlo4dl9qdXpYOU1zeWE4UjFEVzNwNnhvaU5KVUxoeFp3d1R6cFc5UU5WUlJTVE5XeXF4Zko2LTlabjJsUVBMZThISFE?oc=5",
+   "src": "再都市化",
+   "auto": true,
+   "added": "2026-11-30T20:55+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE43aWN5OHhUcUd0cHFRQmxyX1dBMlo4dl9qdXpYOU1zeWE4UjFEVzNwNnhvaU5KVUxoeFp3d1R6cFc5UU5WUlJTVE5XeXF4Zko2LTlabjJsUVBMZThISFE?oc=5"
+  },
+  {
+   "date": "2026-11-30",
+   "cat": "linear",
+   "title": "リニア開業に向け地下水問題や「新駅」周辺の整備など岐阜県と沿線自治体がJR東海に要望（メ〜テレ（名古屋テレビ））",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZlBiVXNQY3ItbjdzNS00cElRVjdNQ3AxZjBzejdyUjMxYThxZ2hGbXlQVnBMZUxIU3dwcGp0UnB5QVJKVUtBelZZWVFxZjVSOGRyTk8wUFR1eDVLU1JrcGpwU3NpTnY0NGpSYzdwZ0I2bDV1d3hMWTJqUjdyQlRYVXVoM0c2YUV2djdLUWp3?oc=5",
+   "src": "Yahoo!ニュース",
+   "auto": true,
+   "added": "2026-11-30T20:55+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ka09Rc2JTTDZYZ0Q2ZmtRemFzTWFWYjI5dUl0dEdhWURGSnpLUGcyVFZCZmY2Y2gxU1BydjBCdUtXYWZhWHlnTXh4ZWRsb0t6OGfSAWRBVV95cUxQNzdJZFNzdy1sek1iMlJhdTFPa3RwT0ZhR1hDVVdPVjF0T2pCQkFWVzZ4WkN2eU53eWJRQmZqNHNVaDFsNXUyWkN5QUFTUUZMZi1qTTFZZUZZYlVWc1ExcVdPdGZT?oc=5"
+  },
+  {
+   "date": "2026-11-30",
+   "cat": "linear",
+   "title": "テノックス、リニア中央新幹線関連工事の受注が始動 データセンターや半導体関連工場の大型案件も取り込む",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9zRDlvdGRPSHIxaWZ1OENwUWozYzhINUNkNklpY2xnUEhKY1h2UndnTm1xazdCbWpqXy14Q00wZVFkeWFyajlvUQ?oc=5",
+   "src": "みんかぶ",
+   "auto": true,
+   "added": "2026-11-30T20:55+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9zRDlvdGRPSHIxaWZ1OENwUWozYzhINUNkNklpY2xnUEhKY1h2UndnTm1xazdCbWpqXy14Q00wZVFkeWFyajlvUQ?oc=5"
+  },
+  {
+   "date": "2026-11-30",
+   "cat": "linear",
+   "title": "水位低下、被害防止策を リニア工事で岐阜の自治体",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5OYnRBT1ZZcEdFa1BtZTZLMGw1QWhvTUhacWlNRXFxdTRrZ09KWnR5elo4bEFqdFZtZDczMzAtUEV2SzgzelowMFJRNDMzZw?oc=5",
+   "src": "NEWSjp",
+   "auto": true,
+   "added": "2026-11-30T20:55+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1yMWNUcW9sV241c3VXTVdUVzRpYUlHSlZYYzVybFhvN1BSMjVleFpLemNLbi0xdU51MGxUbmdRd1EtYnFjTF85QUR4RnJwVTFFSnlSb0RRZ3JKQ2owdWc?oc=5"
+  },
+  {
+   "date": "2026-11-30",
+   "cat": "linear",
+   "title": "｢10年我慢すればと思っていたが…｣狭い道に行き交うダンプ リニア工事続く大鹿村､緊張の日々",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5FOWRfOFFBMEtRYzJidUdKNzNoYWx3UmtUVExSbVQ3aERCbTRvLW5pM016dzUxdF9Fa1ZHVWVsRGI2LW5oZTlqVDZpYk9MbG90S2hpM21oQXJoUF8xZGlCbGpWbGF0ZFUxM0FnX0NTQzA?oc=5",
+   "src": "信濃毎日新聞デジタル",
+   "auto": true,
+   "added": "2026-11-30T20:55+09:00",
+   "g": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5FOWRfOFFBMEtRYzJidUdKNzNoYWx3UmtUVExSbVQ3aERCbTRvLW5pM016dzUxdF9Fa1ZHVWVsRGI2LW5oZTlqVDZpYk9MbG90S2hpM21oQXJoUF8xZGlCbGpWbGF0ZFUxM0FnX0NTQzA?oc=5"
+  },
+  {
+   "date": "2026-11-30",
+   "cat": "other",
+   "title": "あなたの声がチカラになります",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMilglBVV95cUxPRExIOTRDQU03R2lObkQzQnl5TjhWUnZ6UEVubkVMRU5JVzNERFFRMzZKbHlvaHNXN1Y4b2NpUV9PaE5pTlNHT2x6Z21VQ0lxdV9HMHBRVzlaNjFSZzhJSnREeGRHclp1ODRmaWw3d1Q2aVRaa2xNWnptQU56dXp0VnVYb1ZiQVdDX3RsaWdEcGdpcmZVdVIyOXJldzNmS0NPdlJub1BkVVcyVlBqSkJIeXpKMlpvWUo0clA1T1ZZMWZ1WllWdGRWTEZwM3dYZ2RLWktuZW1hTTl6aW93WWVkVGs5MHd3UktRSVh5OWM4SVBtTHVwYlZodWdULUpwRklzcHlPUzNSd3E4VFl5bVFqS2EzOFJNQWxTWjdqYWcyWFR5VzMzeVlsUHBCN29aMG9uTU1ralhpZzhWckhVaVpJMkhEYjFPT2hnbEkzUU1sZE0xSXBjWFBsbXlWYzhyNmNkVXlIQjNUX0RsWHhnbHdjZXI4MW5Rb3QydzM4V1lXaGRSRGZ6Si1qRkNUbG1wMjR3Yzk0M2kyZGlILXNjenplaGQ1Wk1sLXY0U0MyR3IyNkZVekxGZi11LUJYOGVuSkp5M1VZVjJ2NVh4TjdkQ0lnWTBZa2tXQ2YyZlBVdzdRNEN2dzFRUF9BVlhIVkdDNlQtZlhqVjdmQ2d3Tkl6eVNtMlJYclN2YnJoc1lLX1lnTkY0dWNSemZDNHd0bFVRMEhuaHM5MXFld1lhTjZ1aG1uWFdHUkZnZ2RnN0g1QVljMVZjQ3M1VEZlMEZaQldldTloVWV4UjF2NS1GTXNOaG1RWkxpUlc2QlFUdVIyRW80TGxLOFp2czJPQ21aVWdIdngzcUpnb18wcDBhSXRVc0FlTi1DMmZiUnZpTEIyZHR0ejlRSzkxekdGMUlhTnRnS3IwdFVDWmhjaTlvbFBQRVhiMUhLUkVYcF9mMDNWYWY1NFNpcnZRM1JFQlFKdXROUURCRUh6a2NfQ3NnQ1pCSW56M0lrU0h2Ry1UOWJDQ3lacWJQUUJ6Wk5xN0thMmM4bXBhVk9uMTg0bzJNSUxFYzJFUHd1S3ZtUGViSm4wa2x0ZFRaeFE0ZDBLdVctSld6M0xvck5ia19TM1ZpaVUwRWdQbUc4cHc5bDM3NURvcTA0eE9jUV84VVQ0M0pEOTczTy1VOUdlaEFLVEFTNnBKM1FPM2xmMzRJYjNYQ09DQlFjdlNGNFJzZmZjS2RzYzhTcU1GcXRxVy1taGsyWXJZUHZRX3VMT3BBWHowUk5lRC1qdTVCNHVkbUw2RGhwd05lZ3VkeWxDMGpoLXhHX1RRQ1BpOVRzX2gwSW55Yi0zQURjSkFYVzEyM0VYamlrclN2WjljR0I2M0x4UmJqeTVDTlM3a2MydDVnWENsWTIzUS1ocjRvSDFJcjZESjFuVWVGZG16X0hCNjItanNrdDlQMTZNQ3R0emU3bUJJU3dZTWFBRWZiVGRXN3lBRWxOMFlfRVFQZzB4bjVOcTlDaUo1X3R1alhRaDV6M25YdXRPNmpxSkk4eXZqN1dZek5SX3E4V1psTDZoSXhn?oc=5",
+   "src": "Change.org",
+   "auto": true,
+   "added": "2026-11-30T20:55+09:00",
+   "g": "https://news.google.com/rss/articles/CBMilglBVV95cUxPRExIOTRDQU03R2lObkQzQnl5TjhWUnZ6UEVubkVMRU5JVzNERFFRMzZKbHlvaHNXN1Y4b2NpUV9PaE5pTlNHT2x6Z21VQ0lxdV9HMHBRVzlaNjFSZzhJSnREeGRHclp1ODRmaWw3d1Q2aVRaa2xNWnptQU56dXp0VnVYb1ZiQVdDX3RsaWdEcGdpcmZVdVIyOXJldzNmS0NPdlJub1BkVVcyVlBqSkJIeXpKMlpvWUo0clA1T1ZZMWZ1WllWdGRWTEZwM3dYZ2RLWktuZW1hTTl6aW93WWVkVGs5MHd3UktRSVh5OWM4SVBtTHVwYlZodWdULUpwRklzcHlPUzNSd3E4VFl5bVFqS2EzOFJNQWxTWjdqYWcyWFR5VzMzeVlsUHBCN29aMG9uTU1ralhpZzhWckhVaVpJMkhEYjFPT2hnbEkzUU1sZE0xSXBjWFBsbXlWYzhyNmNkVXlIQjNUX0RsWHhnbHdjZXI4MW5Rb3QydzM4V1lXaGRSRGZ6Si1qRkNUbG1wMjR3Yzk0M2kyZGlILXNjenplaGQ1Wk1sLXY0U0MyR3IyNkZVekxGZi11LUJYOGVuSkp5M1VZVjJ2NVh4TjdkQ0lnWTBZa2tXQ2YyZlBVdzdRNEN2dzFRUF9BVlhIVkdDNlQtZlhqVjdmQ2d3Tkl6eVNtMlJYclN2YnJoc1lLX1lnTkY0dWNSemZDNHd0bFVRMEhuaHM5MXFld1lhTjZ1aG1uWFdHUkZnZ2RnN0g1QVljMVZjQ3M1VEZlMEZaQldldTloVWV4UjF2NS1GTXNOaG1RWkxpUlc2QlFUdVIyRW80TGxLOFp2czJPQ21aVWdIdngzcUpnb18wcDBhSXRVc0FlTi1DMmZiUnZpTEIyZHR0ejlRSzkxekdGMUlhTnRnS3IwdFVDWmhjaTlvbFBQRVhiMUhLUkVYcF9mMDNWYWY1NFNpcnZRM1JFQlFKdXROUURCRUh6a2NfQ3NnQ1pCSW56M0lrU0h2Ry1UOWJDQ3lacWJQUUJ6Wk5xN0thMmM4bXBhVk9uMTg0bzJNSUxFYzJFUHd1S3ZtUGViSm4wa2x0ZFRaeFE0ZDBLdVctSld6M0xvck5ia19TM1ZpaVUwRWdQbUc4cHc5bDM3NURvcTA0eE9jUV84VVQ0M0pEOTczTy1VOUdlaEFLVEFTNnBKM1FPM2xmMzRJYjNYQ09DQlFjdlNGNFJzZmZjS2RzYzhTcU1GcXRxVy1taGsyWXJZUHZRX3VMT3BBWHowUk5lRC1qdTVCNHVkbUw2RGhwd05lZ3VkeWxDMGpoLXhHX1RRQ1BpOVRzX2gwSW55Yi0zQURjSkFYVzEyM0VYamlrclN2WjljR0I2M0x4UmJqeTVDTlM3a2MydDVnWENsWTIzUS1ocjRvSDFJcjZESjFuVWVGZG16X0hCNjItanNrdDlQMTZNQ3R0emU3bUJJU3dZTWFBRWZiVGRXN3lBRWxOMFlfRVFQZzB4bjVOcTlDaUo1X3R1alhRaDV6M25YdXRPNmpxSkk4eXZqN1dZek5SX3E4V1psTDZoSXhn?oc=5"
+  },
+  {
+   "date": "2026-11-30",
+   "cat": "event",
+   "title": "ＪＲ名古屋駅中央コンコースイベントスペースにおいて「愛知・名古屋の魅力がぎゅっと大集合！愛知・名古屋観光フェア」を開催",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1OY0pwUVBKMEMxYUo0eGhUTzNKdG5ERm5yLUtBQWZkakR2Tk5jS0k0WHdQbFo4X1lucF8yQVNndUpoU2J5S3VQbmMwZTBGeXQtc0ZQcVlMam83U3hRWHNkWW1mWnB3SVdw?oc=5",
+   "src": "ニコニコニュース",
+   "auto": true,
+   "added": "2026-11-30T20:55+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1OY0pwUVBKMEMxYUo0eGhUTzNKdG5ERm5yLUtBQWZkakR2Tk5jS0k0WHdQbFo4X1lucF8yQVNndUpoU2J5S3VQbmMwZTBGeXQtc0ZQcVlMam83U3hRWHNkWW1mWnB3SVdw?oc=5"
+  },
+  {
+   "date": "2026-11-30",
+   "cat": "kaisha",
+   "title": "丹羽俊介JR東海社長（左）に要望書を手渡す江崎禎英岐阜県知事＝30日午後、名古屋市のJR東海本社 - 水位低下、被害防止策を リニア工事で岐阜の自治体 - 写真・画像(1/1)",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE01N2MxcUhSZWcyejFsanNfeDI0VjVxeUd5aDRpUS1NZlh0dWRwWnc2ZUtzX2VYSWZtc1ZHOEU3a1JySlUxVnA3c1RSNGFVZkc3WkJRTTItaw?oc=5",
+   "src": "西日本新聞me",
+   "auto": true,
+   "added": "2026-11-30T20:55+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1yMWNUcW9sV241c3VXTVdUVzRpYUlHSlZYYzVybFhvN1BSMjVleFpLemNLbi0xdU51MGxUbmdRd1EtYnFjTF85QUR4RnJwVTFFSnlSb0RRZ3JKQ2owdWc?oc=5"
+  },
+  {
+   "date": "2026-11-30",
+   "cat": "kaisha",
+   "title": "【速報】北陸新幹線の大阪延伸 JR西日本社長「在来線の経営分離はしない」（読売テレビ）",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5UTUJyV21kOEtPVnJERWwxN3dJS3p0Q3NyaHEzOVZFQjRHMmNIZ0ZfT01mampiNGFNMVVkRHVjTHd6NHNoXzNmNkhGTk5TRGZWbUwtVXdVWnBNZzl4NS1pTm9QcW5UakF0ZG1MMms2YTdFNWh0NXM4U2hPVVlDZzQ?oc=5",
+   "src": "Yahoo!ニュース",
+   "auto": true,
+   "added": "2026-11-30T20:55+09:00",
+   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5UTUJyV21kOEtPVnJERWwxN3dJS3p0Q3NyaHEzOVZFQjRHMmNIZ0ZfT01mampiNGFNMVVkRHVjTHd6NHNoXzNmNkhGTk5TRGZWbUwtVXdVWnBNZzl4NS1pTm9QcW5UakF0ZG1MMms2YTdFNWh0NXM4U2hPVVlDZzQ?oc=5"
   },
   {
    "date": "2026-11-29",
@@ -1365,6 +1827,17 @@
    "auto": true,
    "added": "2026-11-29T19:41+09:00",
    "g": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ERkp6N3QtS2dESzl6SGJva3phQk13RkdnVVh4ZjFDRHduR2hPU0lhM0RpUHYxZ01tek1KbktUejJKZWphMExxYXdwZlNhRDdOSkJ1VjV5YjM?oc=5"
+  },
+  {
+   "date": "2026-11-27",
+   "cat": "event",
+   "title": "【アナリスト予想】東海旅客鉄道、27年3月期経常予想。対前週0.5%上昇。(アイフィス株予報)",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeDB5Z0JrMWtTZERvZF9hTk9KSTJwbGI0ZUx2ZUZwcEVURmNKQzVvdFA1NWd4RERZRnVoMUNvNEJERXJKcEtySHlzaDJHQVZUUnhBUE5sYWFTYmVtQk1tTDZjZktOd2pub0JmVzNBWVdhS0VadVljRzlReXcwVzNCVE5nTjE4bGs?oc=5",
+   "src": "Yahoo!ファイナンス",
+   "auto": true,
+   "added": "2026-11-30T20:55+09:00",
+   "g": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeDB5Z0JrMWtTZERvZF9hTk9KSTJwbGI0ZUx2ZUZwcEVURmNKQzVvdFA1NWd4RERZRnVoMUNvNEJERXJKcEtySHlzaDJHQVZUUnhBUE5sYWFTYmVtQk1tTDZjZktOd2pub0JmVzNBWVdhS0VadVljRzlReXcwVzNCVE5nTjE4bGs?oc=5"
   },
   {
    "date": "2026-11-26",
@@ -3061,6 +3534,28 @@
    "g": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5NSXhnR1FEdjI5bHFjY1dqV01xSzF0bnZySDV6dTZGNEs2ejNuTkxFYlc5b1FyQmJXZjRhMmFDeTJzYWFENHhvUWN3?oc=5"
   },
   {
+   "date": "2026-11-25",
+   "cat": "other",
+   "title": "名称は「e―LINE」 富士山新交通システム構想（共同通信）",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE93V2w2a3RVSlNUMnRHRDNXNjJLSDdYcTZuTndSU0tBckxZTTQyUW9IcllTZGJIellkd1BnbDBhbGZveVNpNkNmeFJQdy02SklpZWh5Nld2WFRvUWUwb1h5TFg2bEdKdzlCZmJ2RlB4eFlwbVFUOVZTc0t2aGhGWm8?oc=5",
+   "src": "Yahoo!ニュース",
+   "auto": true,
+   "added": "2026-11-30T20:55+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5jWnpyUHJLWGJ4R3A3cTFwRDFjOUpfSGdiWVZvWjhkRWVUVFdYSW0tWWFfRDVXcDlFQUJTWUxINDlUMmNlUjMwMUVGVFBYQQ?oc=5"
+  },
+  {
+   "date": "2026-11-25",
+   "cat": "zairai",
+   "title": "JR身延線の列車内で女性のスカート内をスマホで撮影か 23歳の男逮捕 被害女性が交番に相談=静岡県警",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5NOVBrd3ZXNlNxYmFyaFdPYWpRSTR4OGpabVk1ckRPVUVySlYzM1A2d29YOFlZZkNNME1US29UczA1R2ZoS0ltRzV4bjNQVld1b2sta2d3c3B0bDdnNGhkQw?oc=5",
+   "src": "アットエス",
+   "auto": true,
+   "added": "2026-11-30T20:55+09:00",
+   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ENFlZYkE1SGhXY3RjT0NIbmk3YkxPRXRiVXAwZGg4aUdFRTBpaWFTX3g2cHJHR25GdmVZcWc0TWU0UTBPS193ZjlYdkg0TWsydUl6SGRpUlZpMTEyYi04QWdFUU04RVVCM3JJNlNiM1dlYlBTUkRNSEdPcFNLLTQ?oc=5"
+  },
+  {
    "date": "2026-11-24",
    "cat": "shinkansen",
    "title": "JR東海｢新幹線ファースト｣ホテル展開の真の狙い ｢エリア外には作らない｣外資と組み京都や高山に",
@@ -3851,6 +4346,17 @@
    "auto": true,
    "added": "2026-11-29T06:05+09:00",
    "g": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9sVVd2TDhhV2UyOUFVdkZza3pXRWtVRTN1MW5jQ3FoYUtLbG5jVEFMa29JYVBnMEY0SDZkenlsdGFzcnp4UUxxMWhyenZoNy1BVzhzWHVzSlI1dzE3Zm1DaWRCVUMzMk16cHdvWlk4VU5XWlp3dFY2M0ZtTFRpdw?oc=5"
+  },
+  {
+   "date": "2026-11-24",
+   "cat": "kaisha",
+   "title": "「リニアを地方分散の契機に」 中部経済連の柘植会長（共同通信）",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5BeFI1cHJsS045ZTVzV0tua21MdUNseEV2LUVGTklleFVHVFZBTXJOeVJTd1prc0Q3OFQzMkJJTXlEaFRsOUwxX0FKYkpCVHhYMUVQR09QYXNXSlZDQm5fQlVhWDI3aE9qSURUNi1OTVcyUmZ0aE9TOExWV2YzU0E?oc=5",
+   "src": "Yahoo!ニュース",
+   "auto": true,
+   "added": "2026-11-30T20:55+09:00",
+   "g": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ua2NsVEM1OUFQY3hkaGhVNEx5T0k0MDVvbVR3LTJPbjJiMk5XaEFiN1JRNnNTMHVrcElRVGkzVjNhZ2xmcnF2MHVpN0hHTHU4T0JZRDJ0TUZEdEVvMi03VVdRVnNBNmp4ZTczWEZ3?oc=5"
   },
   {
    "date": "2026-11-23",
@@ -13145,7 +13651,7 @@
    "src": "レイルラボ",
    "auto": true,
    "added": "2026-11-09T08:49+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBobk5mR2tHbU1PTkh1dnRZMUVXY0JTSURfMWFkUEF6V0E0NlNfa1FhSzJ5NU9JeXhDdUJqQnVpUFYtbG0wQkk0b1Q1NkdJdw?oc=5"
+   "g": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9rS2xhbGswQ3FuLXVqYTdad0l4VG5jNUtmQ0JYTzh2eFhkeFVzM2JNMG91Ql9rdFZuU0c2b1RkN0dSWV9mY1pBVGJFRFF4ZjhFSW9sYXZBN2VFaEFPMW1N?oc=5"
   },
   {
    "date": "2026-11-09",
@@ -15147,7 +15653,7 @@
    "src": "毎日新聞",
    "auto": true,
    "added": "2026-11-07T11:56+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9rRkJrT0gtREM2R0lRbzR5MnV0ZS05N2tQclJyRENUUGI1SDgxZ25adlptZl9yRHF3ZERfc2ZJQXdXQnByMHRMNW51WVlodTRLOE1McGlHVHFrcUJ6TGc?oc=5"
+   "g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1SUVB3UmRZcVhFbHpxNi1ORnZmWFc4TXlMbHVBVXhoZFJvQk1uX091UmE1TlBCSUZGQVNsOXRhWW43d3ExaWh5a1V3Q3pIai0zVXFNeXM0SHNXRkNseTQ3b19EajRsZGJ4?oc=5"
   },
   {
    "date": "2026-11-07",
@@ -15213,7 +15719,7 @@
    "src": "Infoseek",
    "auto": true,
    "added": "2026-11-07T19:28+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8waDYtU0NzNktjakQzQ0JTMGY0aEVLRE83bTFGVzE5NmVPVkZ4MEZhMzN1Q2VxbmZnVmFlOTNPUlp3aGtvanZzbmQ4UnBUekN0Rk9aekNuRXFRWUVuNy1DNHNaaWIzZkFR?oc=5"
+   "g": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9rS2xhbGswQ3FuLXVqYTdad0l4VG5jNUtmQ0JYTzh2eFhkeFVzM2JNMG91Ql9rdFZuU0c2b1RkN0dSWV9mY1pBVGJFRFF4ZjhFSW9sYXZBN2VFaEFPMW1N?oc=5"
   },
   {
    "date": "2026-11-07",
@@ -15466,7 +15972,7 @@
    "src": "DXマガジン",
    "auto": true,
    "added": "2026-11-06T20:11+09:00",
-   "g": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB1OHFiLXRwTC1EcEhyeDBYOS1lclFyalNsM0Y1SEJ3Z0pXcGpXcUs2LUJROUVUajJ1RFg0NXc5bGhmOFBQOVAxWC1hcGprOTh6QzJoRXVOanNTMlVieU9tUjhwWGk4ZHBQdHlKX2JGeVp1ZnpE?oc=5"
+   "g": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9xd3B3cldhTVZvV3VpM0VaV1FZNGh2dVhvd3hwVThMZm4yLWhEMGlYU3JPWWNVblpyek94Y0VxUUU0TkRyNE5xR2dHbm1nTFJSemc?oc=5"
   },
   {
    "date": "2026-11-06",
@@ -15488,7 +15994,7 @@
    "src": "Excite エキサイト",
    "auto": true,
    "added": "2026-11-06T20:11+09:00",
-   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1uWGVicXJQTW9ZZjdSSjZTWWl2TmFZM0JSX0xFTDVtQWFNOG91dno5VGhyNWxIczNXUWp3QWtDYTFTRmpLS1pYQ1JaQ2lLa2N1TDFqRVhVNEVXeHNuYTZmTkxTdV9uUXlQNHdVbVJJWWJnbGV3eXB3d1o1T09PYkk?oc=5"
+   "g": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBFUElTaGxJX2duYllXaUlPbUVQOUFPdllkR0l2SnRBcEVWX2dxSGhWSEhCSGFVVWExQm5MUU9HaThyRTU5cE5PUmV4bEExRHJWdzd5MkQ0ODB2MEp0YnJiTWJHaVFNOUxpLUZ3WXh6TQ?oc=5"
   },
   {
    "date": "2026-11-06",
@@ -15995,512 +16501,6 @@
    "auto": true,
    "added": "2026-11-05T15:25+09:00",
    "g": "https://jr-central.co.jp/news/release/nws000001_00641.html"
-  },
-  {
-   "date": "2026-11-05",
-   "cat": "other",
-   "title": "JR東、「みせるモバイル定期券」27年3月開始 JR東海エリアでも定期・グリーン券",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBDdThBSE94dHo4YnhRaDhzbFc2TzdxMWRYemNMcVBJUjN2VTBUN3hwWkpxMjdyWjc4Vks1T2tZVTVlZHR1dlpfbWp6LWlXVk8tQ04yN2Z1RXA3YkpybThqdkYwa3I?oc=5",
-   "src": "Impress Watch",
-   "auto": true,
-   "added": "2026-11-05T15:25+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBDdThBSE94dHo4YnhRaDhzbFc2TzdxMWRYemNMcVBJUjN2VTBUN3hwWkpxMjdyWjc4Vks1T2tZVTVlZHR1dlpfbWp6LWlXVk8tQ04yN2Z1RXA3YkpybThqdkYwa3I?oc=5"
-  },
-  {
-   "date": "2026-11-05",
-   "cat": "shinkansen",
-   "title": "ありがとう、幸せの黄色い新幹線。BRUNO×JR-PLUS限定デザインマグカップを発売",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE81ODYtajduR3hJWTZoNDNYeFA2VkhkbExETldCdUMxZ1BYYW5IbnRsMV9sbFA4QkNvZ3kxQmM1RUFjRFFVbzZfSGpxQXc2WnIxNWtJ?oc=5",
-   "src": "ZDNET Japan",
-   "auto": true,
-   "added": "2026-11-05T15:25+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE81ODYtajduR3hJWTZoNDNYeFA2VkhkbExETldCdUMxZ1BYYW5IbnRsMV9sbFA4QkNvZ3kxQmM1RUFjRFFVbzZfSGpxQXc2WnIxNWtJ?oc=5"
-  },
-  {
-   "date": "2026-11-05",
-   "cat": "other",
-   "title": "モバイルSuicaグリーン券で“熱海を越えて” 東京方面から三島や沼津へJR東海エリアまで購入可能に 相互区間で対応⋯2027年春から予定=JR東日本 | 静岡のニュース | SBSNEWS | 静岡放送",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE51blhQS3VhMFpyZXBvSm1qa1dLc1ZSY2tVUDN4bW03WjJUUG10LTYtOU1UOFFEcEoyMlRMb0Vlc1d4M0lRUjFLN0M1cXdwUTllQzQxTlhqbV9VUQ?oc=5",
-   "src": "TBS NEWS DIG",
-   "auto": true,
-   "added": "2026-11-05T17:30+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE51blhQS3VhMFpyZXBvSm1qa1dLc1ZSY2tVUDN4bW03WjJUUG10LTYtOU1UOFFEcEoyMlRMb0Vlc1d4M0lRUjFLN0M1cXdwUTllQzQxTlhqbV9VUQ?oc=5"
-  },
-  {
-   "date": "2026-11-05",
-   "cat": "other",
-   "title": "Suicaグリーン券で“熱海を越えて” 東京方面から三島や沼津へJR東海エリアまで購入可能に 相互区間で対応⋯2027年春から予定=JR東日本（静岡放送（SBS））",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE81d3pHMF9ZUmptNUNVNWp0cDlJaFNhUkdMNk1CZm1kME1kMXdhWjVScDlNUFR2V2dpVjJZdXhYN3Z5Nnl3M1pCeW9zdko4blFyVlRPdW9hVTlvSDFmbXFqNjF1aGVPa0RIdVNpOGZZT01GbE5NNmQ0b3B5c0gyQW8?oc=5",
-   "src": "Yahoo!ニュース",
-   "auto": true,
-   "added": "2026-11-05T17:30+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE51blhQS3VhMFpyZXBvSm1qa1dLc1ZSY2tVUDN4bW03WjJUUG10LTYtOU1UOFFEcEoyMlRMb0Vlc1d4M0lRUjFLN0M1cXdwUTllQzQxTlhqbV9VUQ?oc=5"
-  },
-  {
-   "date": "2026-11-05",
-   "cat": "zairai",
-   "title": "モバイルSuica定期券、IC非対応駅やJR東海線またぎに対応。2027年3月から新機能「みせるモバイル定期券」導入",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8waDYtU0NzNktjakQzQ0JTMGY0aEVLRE83bTFGVzE5NmVPVkZ4MEZhMzN1Q2VxbmZnVmFlOTNPUlp3aGtvanZzbmQ4UnBUekN0Rk9aekNuRXFRWUVuNy1DNHNaaWIzZkFR?oc=5",
-   "src": "トラベル Watch",
-   "auto": true,
-   "added": "2026-11-05T17:30+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8waDYtU0NzNktjakQzQ0JTMGY0aEVLRE83bTFGVzE5NmVPVkZ4MEZhMzN1Q2VxbmZnVmFlOTNPUlp3aGtvanZzbmQ4UnBUekN0Rk9aekNuRXFRWUVuNy1DNHNaaWIzZkFR?oc=5"
-  },
-  {
-   "date": "2026-11-05",
-   "cat": "other",
-   "title": "モバイルSuicaグリーン券で“熱海を越えて” 東京方面から三島や沼津へJR東海エリアまで購入可能に 相互区間で対応⋯2027年春から予定=JR東日本",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ZSm9EZmdYd3JiZUxYLUJKYXN0dW9kU2lPTnFKRHJnNE9CNHhqazBTZW5GS2dQY093ZnhGS1FGamhPbXYtWmtIdmI0R28zWGhCdmh2V0Y4ZzVyOWxTTU90VWtKNFR3YlVnV1NZend3?oc=5",
-   "src": "au Webポータル",
-   "auto": true,
-   "added": "2026-11-05T17:30+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE51blhQS3VhMFpyZXBvSm1qa1dLc1ZSY2tVUDN4bW03WjJUUG10LTYtOU1UOFFEcEoyMlRMb0Vlc1d4M0lRUjFLN0M1cXdwUTllQzQxTlhqbV9VUQ?oc=5"
-  },
-  {
-   "date": "2026-11-05",
-   "cat": "other",
-   "title": "モバイルSuica定期券、JR東海エリアまたがり対応へ 27年3月",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE81ZmNoX1pnSGZITGZ5MlNMM1ZXdlVyQUsycVhTUzhCY2FTWW9PaWpkZDZtNmctb245bktHbnVXaWJ4OG1wdG9SMVQtbWI3aVNYZkM5UG9nMUo0MWlRSEg2WGp6RHpURXZjejd1ZFFTSTExVF8xYmVQMw?oc=5",
-   "src": "Excite エキサイト",
-   "auto": true,
-   "added": "2026-11-05T17:30+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8waDYtU0NzNktjakQzQ0JTMGY0aEVLRE83bTFGVzE5NmVPVkZ4MEZhMzN1Q2VxbmZnVmFlOTNPUlp3aGtvanZzbmQ4UnBUekN0Rk9aekNuRXFRWUVuNy1DNHNaaWIzZkFR?oc=5"
-  },
-  {
-   "date": "2026-11-05",
-   "cat": "event",
-   "title": "ミッツ 「あれよあれよと個室デビュー」ゴージャス新幹線旅報告「萌えポイント多し」に「凄ーい」の声（スポニチアネックス）",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9FR2Fra2s2NENXckJSWUJpNm93Vms3VjdsZG9jUjdUSVhYU3RYNExaSnE2cU1UOFV6MDVLMU41dEl6S1lYZzhJVXVXOWh1S1Z5RU0zbW9LX0Q3TFlrTVZDYkY4U1A2ZzNLYkx1RU1ZZ09DWTktVlJHX3hrV1lBajg?oc=5",
-   "src": "Yahoo!ニュース",
-   "auto": true,
-   "added": "2026-11-05T17:30+09:00",
-   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9FR2Fra2s2NENXckJSWUJpNm93Vms3VjdsZG9jUjdUSVhYU3RYNExaSnE2cU1UOFV6MDVLMU41dEl6S1lYZzhJVXVXOWh1S1Z5RU0zbW9LX0Q3TFlrTVZDYkY4U1A2ZzNLYkx1RU1ZZ09DWTktVlJHX3hrV1lBajg?oc=5"
-  },
-  {
-   "date": "2026-11-05",
-   "cat": "unko",
-   "title": "【飯田線/東海道本線/名鉄名古屋本線】豊橋/豊川市境区間で橋桁確認 運転見合わせ（5日14:40現在）",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE43eWtOTlppZXVQTWhRSS04cXZhYlZCMGxXbmRGQWY5MDZVNTE2V0hVeFhoN2R5ekRIWFBpTW5ETExxS3c0VUVhdjdsZTFYallHSjA1SWNNazN4cy1VaDEw?oc=5",
-   "src": "千葉テレビ放送株式会社",
-   "auto": true,
-   "added": "2026-11-05T17:30+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE43eWtOTlppZXVQTWhRSS04cXZhYlZCMGxXbmRGQWY5MDZVNTE2V0hVeFhoN2R5ekRIWFBpTW5ETExxS3c0VUVhdjdsZTFYallHSjA1SWNNazN4cy1VaDEw?oc=5"
-  },
-  {
-   "date": "2026-11-05",
-   "cat": "unko",
-   "title": "JR東海 大規模地震に備え新幹線復旧訓練 脱線車両の復旧にカメラ活用し安全性向上（静岡）",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE03TDFCVWNUcFVsOVRLSk01RU1kQXhfM3ZZZ2N2cThpYk5NUTk1NVctSkJEUUU1RGhaUDEzTXZtc1Fnd2Q3djFwV3NReGh1TG51WTNLVEZsV3l2NDJJWXJzcmxxVGdhWFJHMWJ6WW5TTjZ2V2tsUl9jdVZTZlFacWM?oc=5",
-   "src": "日テレNEWS NNN",
-   "auto": true,
-   "added": "2026-11-05T19:25+09:00",
-   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE03TDFCVWNUcFVsOVRLSk01RU1kQXhfM3ZZZ2N2cThpYk5NUTk1NVctSkJEUUU1RGhaUDEzTXZtc1Fnd2Q3djFwV3NReGh1TG51WTNLVEZsV3l2NDJJWXJzcmxxVGdhWFJHMWJ6WW5TTjZ2V2tsUl9jdVZTZlFacWM?oc=5"
-  },
-  {
-   "date": "2026-11-05",
-   "cat": "unko",
-   "title": "脱線した新幹線 油圧ジャッキで線路上に戻す手順も JR東海700人参加した新幹線事故を想定した訓練実施 静岡",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9kWjdVT0VOQ29TdjM3WXZfdEZYampzTWNDWWRyY3o2ZUNhanlZd2NQTDkwb2NrM0tSeUs1V2ZVbTI2dk16N2tWSF8wX0d1dw?oc=5",
-   "src": "FNNプライムオンライン",
-   "auto": true,
-   "added": "2026-11-05T19:25+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9kWjdVT0VOQ29TdjM3WXZfdEZYampzTWNDWWRyY3o2ZUNhanlZd2NQTDkwb2NrM0tSeUs1V2ZVbTI2dk16N2tWSF8wX0d1dw?oc=5"
-  },
-  {
-   "date": "2026-11-05",
-   "cat": "unko",
-   "title": "スペイン列車事故受け国内でも安全管理体制を確認... 静岡鉄道が通常運行の列車で訓練 JR東海は新幹線脱線からの復旧訓練実施",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9EclFDVUZ0TGxFZ0NOa2Q0NG05RmsxUk1WQzZGUk9VWHdodnNxNml4bDcyVGtqRkxIX0NiWXF2SEgyeWhhMmdQdXg4N0VwRmtqYjBUWVNnaUtDdl9jWUJNWXh1bmY?oc=5",
-   "src": "TBS NEWS DIG",
-   "auto": true,
-   "added": "2026-11-05T19:25+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9EclFDVUZ0TGxFZ0NOa2Q0NG05RmsxUk1WQzZGUk9VWHdodnNxNml4bDcyVGtqRkxIX0NiWXF2SEgyeWhhMmdQdXg4N0VwRmtqYjBUWVNnaUtDdl9jWUJNWXh1bmY?oc=5"
-  },
-  {
-   "date": "2026-11-05",
-   "cat": "eki",
-   "title": "JR東日本、IC非対応駅でもスマホ定期券 27年3月開始",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB1OHFiLXRwTC1EcEhyeDBYOS1lclFyalNsM0Y1SEJ3Z0pXcGpXcUs2LUJROUVUajJ1RFg0NXc5bGhmOFBQOVAxWC1hcGprOTh6QzJoRXVOanNTMlVieU9tUjhwWGk4ZHBQdHlKX2JGeVp1ZnpE?oc=5",
-   "src": "BigGo ファイナンス",
-   "auto": true,
-   "added": "2026-11-05T19:25+09:00",
-   "g": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB1OHFiLXRwTC1EcEhyeDBYOS1lclFyalNsM0Y1SEJ3Z0pXcGpXcUs2LUJROUVUajJ1RFg0NXc5bGhmOFBQOVAxWC1hcGprOTh6QzJoRXVOanNTMlVieU9tUjhwWGk4ZHBQdHlKX2JGeVp1ZnpE?oc=5"
-  },
-  {
-   "date": "2026-11-05",
-   "cat": "eki",
-   "title": "モバイルSuicaの普通列車グリーン券、2027年3月に沼津駅まで拡大",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8wVjlTb2VuM3RlckRqYVl6T0ZCWl9LZmFNZEJBVW5WVkNha1ozY2lmSWlRVThaMVpCNU5IVlJyZERHTUw1V0dUOXJ5MVNfUjJfV21jSGVsaVB6eWxJYkJkRVJJVk1lTDZuNzBtX241aF91UW_SAXhBVV95cUxQTTFHbmpyS2JnYWVkdVFfUURsSTZwMi1EUmZ5Nmc4ZHNHZ244bTNvaW5lSnhlU29SbXNmQUN4Q2ROSXVoYWJzcDFiR3NyeVQzSWFnS05lNWY1ejM4YWRQSnJYTjRzbVpmTXlNT1A2ZE9MeEpONjJreWY?oc=5",
-   "src": "ｄメニューニュース",
-   "auto": true,
-   "added": "2026-11-05T19:25+09:00",
-   "g": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8wVjlTb2VuM3RlckRqYVl6T0ZCWl9LZmFNZEJBVW5WVkNha1ozY2lmSWlRVThaMVpCNU5IVlJyZERHTUw1V0dUOXJ5MVNfUjJfV21jSGVsaVB6eWxJYkJkRVJJVk1lTDZuNzBtX241aF91UW_SAXhBVV95cUxQTTFHbmpyS2JnYWVkdVFfUURsSTZwMi1EUmZ5Nmc4ZHNHZ244bTNvaW5lSnhlU29SbXNmQUN4Q2ROSXVoYWJzcDFiR3NyeVQzSWFnS05lNWY1ejM4YWRQSnJYTjRzbVpmTXlNT1A2ZE9MeEpONjJreWY?oc=5"
-  },
-  {
-   "date": "2026-11-05",
-   "cat": "other",
-   "title": "モバイルSuica定期券、JR東海エリアまたがり対応へ 27年3月 (2026年11月5日掲載)",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5NR0RQd0Y3cjlBSVFjaXd0MlVtcjZLNWRmalBTZmRvZlM3SFR4S3hQTURvTEw0aDhSQUtmQTEyZ2dsUVh5Ml9VelJMOUtNc0hUU1h6WXNrb052VjREdXc?oc=5",
-   "src": "ライブドアニュース",
-   "auto": true,
-   "added": "2026-11-05T19:25+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8waDYtU0NzNktjakQzQ0JTMGY0aEVLRE83bTFGVzE5NmVPVkZ4MEZhMzN1Q2VxbmZnVmFlOTNPUlp3aGtvanZzbmQ4UnBUekN0Rk9aekNuRXFRWUVuNy1DNHNaaWIzZkFR?oc=5"
-  },
-  {
-   "date": "2026-11-05",
-   "cat": "unko",
-   "title": "JR東海 大規模地震に備え新幹線復旧訓練 脱線車両の復旧にカメラ活用し安全性向上（静岡）（Daiichi-TV（静岡第一テレビ））",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBWbHNwdHlBZWFoTm1fSDhTVkJTcUV4OGxOLVEtQ1FHNmRFekhSYmpCMGVLbl9iYUFVS2ZTbUFTdVE0cl80T2lXSjJUQnVuTWZoeHk1MHBGR0k2b0owSS1SVnlMZWZCQWRha2U5QkJOdmlYd2RrVWxJbFF6QjR4WnM?oc=5",
-   "src": "Yahoo!ニュース",
-   "auto": true,
-   "added": "2026-11-05T19:25+09:00",
-   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE03TDFCVWNUcFVsOVRLSk01RU1kQXhfM3ZZZ2N2cThpYk5NUTk1NVctSkJEUUU1RGhaUDEzTXZtc1Fnd2Q3djFwV3NReGh1TG51WTNLVEZsV3l2NDJJWXJzcmxxVGdhWFJHMWJ6WW5TTjZ2V2tsUl9jdVZTZlFacWM?oc=5"
-  },
-  {
-   "date": "2026-11-05",
-   "cat": "unko",
-   "title": "南海トラフ巨大地震想定 新幹線の訓練 復旧手順確認 三島",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1uaFNsb2pWTmd3cldKX2lmNmxDZy1jQW0yWjlmcGc0WDY4UXRwcmdiQmxqblg5T3hxM280Rm5kNk01RnNlQTREY3kzMFJMa2VsYi1waG53ajlhWktsNFFj?oc=5",
-   "src": "NHKニュース",
-   "auto": true,
-   "added": "2026-11-05T19:25+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1uaFNsb2pWTmd3cldKX2lmNmxDZy1jQW0yWjlmcGc0WDY4UXRwcmdiQmxqblg5T3hxM280Rm5kNk01RnNlQTREY3kzMFJMa2VsYi1waG53ajlhWktsNFFj?oc=5"
-  },
-  {
-   "date": "2026-11-05",
-   "cat": "event",
-   "title": "ミッツ 「あれよあれよと個室デビュー」ゴージャス新幹線旅報告「萌えポイント多し」に「凄ーい」の声 (2026年11月5日掲載)",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9MMENVcG5ETnIzcEROWENWS18zemloNFhiRTl0RkR6REFINHZYQU15a0lHVDRuS0ZxeDFqaDZrb2lfODlPXzdyWUdSRm5xZ2pQZFNBaFM3T1hLemN6OXc?oc=5",
-   "src": "ライブドアニュース",
-   "auto": true,
-   "added": "2026-11-05T19:25+09:00",
-   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9FR2Fra2s2NENXckJSWUJpNm93Vms3VjdsZG9jUjdUSVhYU3RYNExaSnE2cU1UOFV6MDVLMU41dEl6S1lYZzhJVXVXOWh1S1Z5RU0zbW9LX0Q3TFlrTVZDYkY4U1A2ZzNLYkx1RU1ZZ09DWTktVlJHX3hrV1lBajg?oc=5"
-  },
-  {
-   "date": "2026-11-05",
-   "cat": "zairai",
-   "title": "山陰のローカル線厳しい経営続く JR西日本が最新の経営状況を公表 多くの区間で「収支率」悪化",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBfazREaG1tVU1IZXNfUkEyTklIU1YyU0RnMzEtWGNmNGhYY1NHM0tqT0c4VGRJUXlQNEl6NEJqanB1UHI4cl91bWpLTmctQQ?oc=5",
-   "src": "FNNプライムオンライン",
-   "auto": true,
-   "added": "2026-11-05T19:25+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBfazREaG1tVU1IZXNfUkEyTklIU1YyU0RnMzEtWGNmNGhYY1NHM0tqT0c4VGRJUXlQNEl6NEJqanB1UHI4cl91bWpLTmctQQ?oc=5"
-  },
-  {
-   "date": "2026-11-05",
-   "cat": "shinkansen",
-   "title": "大規模災害想定、ＪＲ東海訓練 東海道新幹線、停電や脱線",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9rRkJrT0gtREM2R0lRbzR5MnV0ZS05N2tQclJyRENUUGI1SDgxZ25adlptZl9yRHF3ZERfc2ZJQXdXQnByMHRMNW51WVlodTRLOE1McGlHVHFrcUJ6TGc?oc=5",
-   "src": "沖縄タイムス社",
-   "auto": true,
-   "added": "2026-11-05T21:14+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9rRkJrT0gtREM2R0lRbzR5MnV0ZS05N2tQclJyRENUUGI1SDgxZ25adlptZl9yRHF3ZERfc2ZJQXdXQnByMHRMNW51WVlodTRLOE1McGlHVHFrcUJ6TGc?oc=5"
-  },
-  {
-   "date": "2026-11-05",
-   "cat": "shinkansen",
-   "title": "大規模災害想定、JR東海訓練 東海道新幹線、停電や脱線",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1TZk45ZERxZE9oOEgzRm52WFlSb0hYN2pFVkRfQ1BUbDBMeEZJRVRIXzdZRUxMZmZPWExCZnpEbU5RcU53a25vRVFFZ0V5d2FITXYtWXZNYnhndw?oc=5",
-   "src": "北海道新聞デジタル",
-   "auto": true,
-   "added": "2026-11-05T21:14+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9rRkJrT0gtREM2R0lRbzR5MnV0ZS05N2tQclJyRENUUGI1SDgxZ25adlptZl9yRHF3ZERfc2ZJQXdXQnByMHRMNW51WVlodTRLOE1McGlHVHFrcUJ6TGc?oc=5"
-  },
-  {
-   "date": "2026-11-05",
-   "cat": "eki",
-   "title": "モバイルSuica、JR東海エリアにまたがる定期・グリーン券を購入可能に IC非対応駅に「みせるモバイル定期券」導入",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE96bUFiSmwzSGtrbXNsbXpkNU1aSHlpdjd6elZZRl9ZY0pVVFowQ0dvMFpuNTI2ZHJkNTloOEtBVG10QUlBbm1LUjB3OFN2SXZxZlUxSnhMX2FFVk1YVXRjRzN2aWU4YUpNSTcwNUo5UzF2bC1zeDVPX2k5Mm9OVHc?oc=5",
-   "src": "Yahoo!ニュース",
-   "auto": true,
-   "added": "2026-11-05T21:14+09:00",
-   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE96bUFiSmwzSGtrbXNsbXpkNU1aSHlpdjd6elZZRl9ZY0pVVFowQ0dvMFpuNTI2ZHJkNTloOEtBVG10QUlBbm1LUjB3OFN2SXZxZlUxSnhMX2FFVk1YVXRjRzN2aWU4YUpNSTcwNUo5UzF2bC1zeDVPX2k5Mm9OVHc?oc=5"
-  },
-  {
-   "date": "2026-11-05",
-   "cat": "other",
-   "title": "大規模災害想定、ＪＲ東海訓練",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE10bFRkb3gwQTZQWUNSbGVveTRwOFpXeVd5OGNXbmw5VVdHZmsyQUVmdnVPLWY5UFhKSGo2UkJiVE02Qi1MUm5zSEZ5cG1OTW0zQV9SWnRjVEZXZw?oc=5",
-   "src": "中国新聞デジタル",
-   "auto": true,
-   "added": "2026-11-05T21:14+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9rRkJrT0gtREM2R0lRbzR5MnV0ZS05N2tQclJyRENUUGI1SDgxZ25adlptZl9yRHF3ZERfc2ZJQXdXQnByMHRMNW51WVlodTRLOE1McGlHVHFrcUJ6TGc?oc=5"
-  },
-  {
-   "date": "2026-11-05",
-   "cat": "eki",
-   "title": "モバイルSuica、JR東海エリアにまたがる定期・グリーン券を購入可能に IC非対応駅に「みせるモバイル定期券」導入 - ITmedia Mobile",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBxLWZibEdEc1o2WTgxUzJOcnhUMng0aS1vd3pGYjY2SjVrZXpwVFA2dHpiOEo4c3B0Y3RYeHpla0lIUVd5ak1XN2w4aG52N3l0U2h4MlBLN2pfaXpnMENEM3F2M2ZyeU0zM2dGeW50b9IBaEFVX3lxTE50OGxwTmx3ejlESkc0Si1PWGhYbzVVS2U5M1FsVkdEWUhUQThvQkpBSUVjdEYtTFRVR1g3NDhPRElsVDNINHc1ZWN6S1AwdlpCUmRhX25XQXZTNEdlblpDa2wzbWlXZVJx?oc=5",
-   "src": "ITmedia",
-   "auto": true,
-   "added": "2026-11-05T21:14+09:00",
-   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE96bUFiSmwzSGtrbXNsbXpkNU1aSHlpdjd6elZZRl9ZY0pVVFowQ0dvMFpuNTI2ZHJkNTloOEtBVG10QUlBbm1LUjB3OFN2SXZxZlUxSnhMX2FFVk1YVXRjRzN2aWU4YUpNSTcwNUo5UzF2bC1zeDVPX2k5Mm9OVHc?oc=5"
-  },
-  {
-   "date": "2026-11-05",
-   "cat": "unko",
-   "title": "スペイン列車事故受け国内でも安全管理体制を確認... 静岡鉄道が通常運行の列車で訓練 JR東海は新幹線脱線からの復旧訓練実施（静岡放送（SBS））",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1fd3RYajV4ZzBTQUE5UVRIRXdXb0RVVzVxLXgwelFLdWk1UWRjNTE0WW9mZDk2dVRaYnBJckRjTFlEWHVTLWp2TnNFRGJzMU9uUlJNNFF6Y09TaEpCS3ZvM2NjVDJmekk0ZjFkVXM1aWVqR0lLT1A2NUlOMEJpTVE?oc=5",
-   "src": "Yahoo!ニュース",
-   "auto": true,
-   "added": "2026-11-05T21:14+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9EclFDVUZ0TGxFZ0NOa2Q0NG05RmsxUk1WQzZGUk9VWHdodnNxNml4bDcyVGtqRkxIX0NiWXF2SEgyeWhhMmdQdXg4N0VwRmtqYjBUWVNnaUtDdl9jWUJNWXh1bmY?oc=5"
-  },
-  {
-   "date": "2026-11-05",
-   "cat": "shinkansen",
-   "title": "新幹線予約、流出は17万件 JR3社、ユミルリンクで（共同通信）",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1paDB3dDVWMVRXWnlPMkVUemNUc1I4WkppRFQxemdDVU5fSlJIMFZJUDEwMXpPTXVGdlNab1RBSVBZTV9ZRHhZeTNXSzB1eHNTZnAzcHE0NVN1YW1yZTVUM1JhRUV5YVFpVFI1NkdPOFB1cURsMzZwZjRJa2E5RDg?oc=5",
-   "src": "Yahoo!ニュース",
-   "auto": true,
-   "added": "2026-11-05T21:14+09:00",
-   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1paDB3dDVWMVRXWnlPMkVUemNUc1I4WkppRFQxemdDVU5fSlJIMFZJUDEwMXpPTXVGdlNab1RBSVBZTV9ZRHhZeTNXSzB1eHNTZnAzcHE0NVN1YW1yZTVUM1JhRUV5YVFpVFI1NkdPOFB1cURsMzZwZjRJa2E5RDg?oc=5"
-  },
-  {
-   "date": "2026-11-05",
-   "cat": "other",
-   "title": "JR東日本、モバイルSuicaの定期券とグリーン券発売範囲を拡大",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1wbUJHdDhoclA2WnBEOXlNRVBLR21fbnI3V2pqcWRqZnE3UFBVMDQ3TExSRGRPekVjZUJmbHp1WDVIWklRZm10eEhKVlFrRjNZZjBuS29XWQ?oc=5",
-   "src": "TRAICY（トライシー）",
-   "auto": true,
-   "added": "2026-11-05T21:14+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1wbUJHdDhoclA2WnBEOXlNRVBLR21fbnI3V2pqcWRqZnE3UFBVMDQ3TExSRGRPekVjZUJmbHp1WDVIWklRZm10eEhKVlFrRjNZZjBuS29XWQ?oc=5"
-  },
-  {
-   "date": "2026-11-05",
-   "cat": "shinkansen",
-   "title": "新幹線予約、流出は17万件 JR3社、ユミルリンクで",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5LVDM0SnBUenY3d3RNUU9Qc09lc2RPWl9mS2VJa3RXMURzbGZvbkdJT2dEZHZiSFNvMWF4cW11U180MVQ0T2NSX2laWkVOYy1VRUpILW5sOGdWSTd4c0xGem1fUHh1dnZiTE5kM3pCNDc?oc=5",
-   "src": "Excite エキサイト",
-   "auto": true,
-   "added": "2026-11-05T21:14+09:00",
-   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1paDB3dDVWMVRXWnlPMkVUemNUc1I4WkppRFQxemdDVU5fSlJIMFZJUDEwMXpPTXVGdlNab1RBSVBZTV9ZRHhZeTNXSzB1eHNTZnAzcHE0NVN1YW1yZTVUM1JhRUV5YVFpVFI1NkdPOFB1cURsMzZwZjRJa2E5RDg?oc=5"
-  },
-  {
-   "date": "2026-11-05",
-   "cat": "unko",
-   "title": "JR東海 大規模地震に備え新幹線復旧訓練 脱線車両の復旧にカメラ活用し安全性向上（静岡） (2026年11月5日掲載)",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBxUUNhX1ViZ1FNc3FEX2Q0MkRBcHNDREVrTmpwVmk4MUQ1ZXNNbllDSmlmbTVoNnRXY2RwY3Z0Y2NsZUhSNXBtVzZRZ2w3cWFxR3V6LV9IaFdwRXljamc?oc=5",
-   "src": "ライブドアニュース",
-   "auto": true,
-   "added": "2026-11-05T21:14+09:00",
-   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE03TDFCVWNUcFVsOVRLSk01RU1kQXhfM3ZZZ2N2cThpYk5NUTk1NVctSkJEUUU1RGhaUDEzTXZtc1Fnd2Q3djFwV3NReGh1TG51WTNLVEZsV3l2NDJJWXJzcmxxVGdhWFJHMWJ6WW5TTjZ2V2tsUl9jdVZTZlFacWM?oc=5"
-  },
-  {
-   "date": "2026-11-05",
-   "cat": "shinkansen",
-   "title": "【JR東日本初】夜行新幹線「アマネセルこまち」12/27運行！東京夜発で翌朝の東北へ、東京〜秋田のダイヤ･料金･E6系夜間停車の注意点まとめ",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1tVkNqUHZBN3Fod0JSb1VMMF9jTGE0NjBUU0JuOWFLTzNmRUR4bXlmcFB0aFo1WU9LdkpGX2R3RHlzYkI5eU9KRU5WRkI?oc=5",
-   "src": "旅とおでかけ 鉄道チャンネル",
-   "auto": true,
-   "added": "2026-11-05T21:14+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1tVkNqUHZBN3Fod0JSb1VMMF9jTGE0NjBUU0JuOWFLTzNmRUR4bXlmcFB0aFo1WU9LdkpGX2R3RHlzYkI5eU9KRU5WRkI?oc=5"
-  },
-  {
-   "date": "2026-11-05",
-   "cat": "zairai",
-   "title": "山陰のローカル線厳しい経営続く JR西日本が最新の経営状況を公表 多くの区間で「収支率」悪化（TSKさんいん中央テレビ）",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9RZUZneV82QVlna2RqRVptSzNQeWtWWWVYWjhkVG82ZThoMk5xVHY0YzRLV0tSeG5QTVprMUpjdnpORmpHMHA2TDNCQ0Jid2x0Q2pZMUJ6TWlZOEwyUnYwbTVCYnF5QnUxWTB6dHJvajJfSXV4aWpJRmM0STlqQ1k?oc=5",
-   "src": "Yahoo!ニュース",
-   "auto": true,
-   "added": "2026-11-05T21:14+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBfazREaG1tVU1IZXNfUkEyTklIU1YyU0RnMzEtWGNmNGhYY1NHM0tqT0c4VGRJUXlQNEl6NEJqanB1UHI4cl91bWpLTmctQQ?oc=5"
-  },
-  {
-   "date": "2026-11-05",
-   "cat": "other",
-   "title": "モバイルSuicaグリーン券で“熱海を越えて” 東京方面から三島や沼津へJR東海エリアまで購入可能に 相互区間で対応⋯2027年春から予定=JR東日本 | 静岡のニュース | SBSNEWS | 静岡放送 (1ページ)",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1TRWtYM3NUZ1M0OVRxcGU4ZWJmZF9mNVhhMnViX28xR28zcEVTMTRxUlJ4UEtmX2lCSThmQkNzdE04MG4zb1NqMEI2VC1NXzdKdlhrUUFUQlJrMEtwTkRYOWlpNDZudVE?oc=5",
-   "src": "TBS NEWS DIG",
-   "auto": true,
-   "added": "2026-11-05T22:38+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE51blhQS3VhMFpyZXBvSm1qa1dLc1ZSY2tVUDN4bW03WjJUUG10LTYtOU1UOFFEcEoyMlRMb0Vlc1d4M0lRUjFLN0M1cXdwUTllQzQxTlhqbV9VUQ?oc=5"
-  },
-  {
-   "date": "2026-11-05",
-   "cat": "unko",
-   "title": "大規模地震を想定し新幹線復旧訓練…脱線車両を持ち上げて線路上に JR東海「作業の安全確保し速やかな再開目指す」 静岡・三島市（静岡朝日テレビ）",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1uWGVicXJQTW9ZZjdSSjZTWWl2TmFZM0JSX0xFTDVtQWFNOG91dno5VGhyNWxIczNXUWp3QWtDYTFTRmpLS1pYQ1JaQ2lLa2N1TDFqRVhVNEVXeHNuYTZmTkxTdV9uUXlQNHdVbVJJWWJnbGV3eXB3d1o1T09PYkk?oc=5",
-   "src": "Yahoo!ニュース",
-   "auto": true,
-   "added": "2026-11-05T22:38+09:00",
-   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1uWGVicXJQTW9ZZjdSSjZTWWl2TmFZM0JSX0xFTDVtQWFNOG91dno5VGhyNWxIczNXUWp3QWtDYTFTRmpLS1pYQ1JaQ2lLa2N1TDFqRVhVNEVXeHNuYTZmTkxTdV9uUXlQNHdVbVJJWWJnbGV3eXB3d1o1T09PYkk?oc=5"
-  },
-  {
-   "date": "2026-11-05",
-   "cat": "shinkansen",
-   "title": "JR東日本も「夜行新幹線」東京→秋田で運行 途中駅で「問題回避」の長時間停車",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1EMlFmM2RKNEtEb2hRQ3BVcmhOSkVFUUVlME9hYWNIQnhIM2FSWVFwS1FudERFZWNxZGdmYUg3Qk51YW5IRDdmYW9NVU9XMnN0SUtEMVJFZGVsdFhU?oc=5",
-   "src": "鉄道プレスネット",
-   "auto": true,
-   "added": "2026-11-05T22:38+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1EMlFmM2RKNEtEb2hRQ3BVcmhOSkVFUUVlME9hYWNIQnhIM2FSWVFwS1FudERFZWNxZGdmYUg3Qk51YW5IRDdmYW9NVU9XMnN0SUtEMVJFZGVsdFhU?oc=5"
-  },
-  {
-   "date": "2026-11-05",
-   "cat": "shinkansen",
-   "title": "長時間の停電で走れない新幹線を想定…ＪＲ東海が救出訓練を三島市で公開 総延長８００メートルの車両で移動",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBCVGZBd3ZrUTU5OXFMdk9FdWd2MWVDVGNIb01HUFJ1Q1l2NVEwTUxXSVdQbTlWbEVkTDdqRmFYdFBDVzU5WUVieFA3UTM4UQ?oc=5",
-   "src": "静岡新聞DIGITAL",
-   "auto": true,
-   "added": "2026-11-05T22:38+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBCVGZBd3ZrUTU5OXFMdk9FdWd2MWVDVGNIb01HUFJ1Q1l2NVEwTUxXSVdQbTlWbEVkTDdqRmFYdFBDVzU5WUVieFA3UTM4UQ?oc=5"
-  },
-  {
-   "date": "2026-11-05",
-   "cat": "shinkansen",
-   "title": "日本の新幹線の4分の1で建設も、利用実績は9分の1…「スペイン高速鉄道」が抱える“深刻な問題”",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBwd1Y4RTFmZ3RxR3prSlctSFhEcEFNcUp1Vm9zZUdIYVBvd2I2TjNHRDg0cjNxMkxOVFA2Tm9BQTlVZjJXOW9LVmliSE5PQUl0WTNqc2tn?oc=5",
-   "src": "ダイヤモンド・オンライン",
-   "auto": true,
-   "added": "2026-11-05T22:38+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBwd1Y4RTFmZ3RxR3prSlctSFhEcEFNcUp1Vm9zZUdIYVBvd2I2TjNHRDg0cjNxMkxOVFA2Tm9BQTlVZjJXOW9LVmliSE5PQUl0WTNqc2tn?oc=5"
-  },
-  {
-   "date": "2026-11-05",
-   "cat": "shinkansen",
-   "title": "走行不能の新幹線（右）を別の車両に連結する訓練＝5日午前、静岡県三島市 - 大規模災害想定、JR東海訓練 東海道新幹線、停電や脱線 - 写真・画像(1/1)",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9sNVJuVXk5M0JoaDU4aE5FNFVUcHVlMHc5WHlpejVfMWU3dVljUEV0Qk1IU3NVcHJSSFVjT0FBeS1UZVdSUHM1Ul9LbkJpal9SZjlQY05iSQ?oc=5",
-   "src": "西日本新聞me",
-   "auto": true,
-   "added": "2026-11-06T00:19+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9rRkJrT0gtREM2R0lRbzR5MnV0ZS05N2tQclJyRENUUGI1SDgxZ25adlptZl9yRHF3ZERfc2ZJQXdXQnByMHRMNW51WVlodTRLOE1McGlHVHFrcUJ6TGc?oc=5"
-  },
-  {
-   "date": "2026-11-05",
-   "cat": "shinkansen",
-   "title": "大規模災害想定、ＪＲ東海訓練 東海道新幹線、停電や脱線 | | 全国のニュース",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAtTnYxdExZU1lpc3AyclJVejU4N2o4Z2dWaUtXZ05nQUlrUEs3a093Qk5zY0twSm01cGhVUDFJQ0JxTU45TUJGQXd4aVR3UnVBSHRSWGJn?oc=5",
-   "src": "佐賀新聞",
-   "auto": true,
-   "added": "2026-11-06T06:30+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9rRkJrT0gtREM2R0lRbzR5MnV0ZS05N2tQclJyRENUUGI1SDgxZ25adlptZl9yRHF3ZERfc2ZJQXdXQnByMHRMNW51WVlodTRLOE1McGlHVHFrcUJ6TGc?oc=5"
-  },
-  {
-   "date": "2026-11-05",
-   "cat": "other",
-   "title": "モバイルSuicaで購入できる定期券・Suicaグリーン券の範囲を拡大します！",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE02cVBaSG9Oa3poeDJ1T1dGWXFqY2s5N3hzUU8xeFI4cHJqU2VGYjlFaEpmUmlkT3h5RU52dHpVX3VmWUliMDZuRGttLW5fTjcyLVBwMQ?oc=5",
-   "src": "ASCII.jp",
-   "auto": true,
-   "added": "2026-11-06T06:30+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1wbUJHdDhoclA2WnBEOXlNRVBLR21fbnI3V2pqcWRqZnE3UFBVMDQ3TExSRGRPekVjZUJmbHp1WDVIWklRZm10eEhKVlFrRjNZZjBuS29XWQ?oc=5"
-  },
-  {
-   "date": "2026-11-05",
-   "cat": "other",
-   "title": "JR東日本、モバイルSuicaの定期券とSuicaグリーン券の発売範囲拡大",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1YZko1THB0OFM3QnkxMDBsS0xCcmd3YWo2Vjdwa2xYX21pNGE0OElueFBHSEw2MlhsWU9HQmp3T1JDVUlmLWFlLUxLNFpvZ3RVbEtsdjhNblg5djFO?oc=5",
-   "src": "マイナビニュース",
-   "auto": true,
-   "added": "2026-11-06T06:30+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1wbUJHdDhoclA2WnBEOXlNRVBLR21fbnI3V2pqcWRqZnE3UFBVMDQ3TExSRGRPekVjZUJmbHp1WDVIWklRZm10eEhKVlFrRjNZZjBuS29XWQ?oc=5"
-  },
-  {
-   "date": "2026-11-05",
-   "cat": "shinkansen",
-   "title": "大規模災害想定、JR東海訓練 東海道新幹線、停電や脱線（共同通信）",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4wUUVQNTV5X29reVRCM1dvZU9xQTJNWjc1NW84aUYtUFpURlVoMnA3djdnTE16NkhNbmwtZ25RQnFyamc4aEdvdUFmdGlpakd5VXpUdkdOMlRvWTJIWjRUZnhQX3I4ajJobmJHczNKV3lIZ19lRlRKQzVteUpHQ0U?oc=5",
-   "src": "Yahoo!ニュース",
-   "auto": true,
-   "added": "2026-11-06T06:30+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9rRkJrT0gtREM2R0lRbzR5MnV0ZS05N2tQclJyRENUUGI1SDgxZ25adlptZl9yRHF3ZERfc2ZJQXdXQnByMHRMNW51WVlodTRLOE1McGlHVHFrcUJ6TGc?oc=5"
-  },
-  {
-   "date": "2026-11-05",
-   "cat": "other",
-   "title": "推し活の関連画像",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5EeDlVWVc3ZDh6TWcwcHlqcXFjNWx2b2pvb3ZSUFpJaFRBeXh0Y2Etb0xmS1hYU01pUHBSY0Nwek1KUkp2NE9ua29kUDVCN2RrQXpPcXZPRUMtR3lmcG96N0Vwcw?oc=5",
-   "src": "推し楽",
-   "auto": true,
-   "added": "2026-11-06T11:35+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5EeDlVWVc3ZDh6TWcwcHlqcXFjNWx2b2pvb3ZSUFpJaFRBeXh0Y2Etb0xmS1hYU01pUHBSY0Nwek1KUkp2NE9ua29kUDVCN2RrQXpPcXZPRUMtR3lmcG96N0Vwcw?oc=5"
-  },
-  {
-   "date": "2026-11-05",
-   "cat": "event",
-   "title": "JR東海、浜松工場ツアーを10月開催へ 引退ドクターイエロー一部展示など",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5Pb21pWjFYczBLX0lva3h0V2dtc1hpSVVwMzBvRVRYZkVlcGJwRHRjQVhPTTdjcmZLYktWNU5paXVyQ2xnd0E?oc=5",
-   "src": "Dellows News",
-   "auto": true,
-   "added": "2026-11-06T11:35+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5Pb21pWjFYczBLX0lva3h0V2dtc1hpSVVwMzBvRVRYZkVlcGJwRHRjQVhPTTdjcmZLYktWNU5paXVyQ2xnd0E?oc=5"
-  },
-  {
-   "date": "2026-11-05",
-   "cat": "zairai",
-   "title": "JR東日本、モバイルSuicaでの定期券・Suicaグリーン券の購入範囲拡大へ IC非対応駅やJR東海線を含む区間にも対応",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5USTNZMDh5MVFBV1l0RVoteDUyMkJybV9zWWdzb1paTFBLQzd2dlF6di1yd21EdVhFVktlbFBPd3lJRXphYWF3TlRMVXhzUERGWU9JTDQ1Ukk?oc=5",
-   "src": "AMP[アンプ]",
-   "auto": true,
-   "added": "2026-11-06T20:11+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1wbUJHdDhoclA2WnBEOXlNRVBLR21fbnI3V2pqcWRqZnE3UFBVMDQ3TExSRGRPekVjZUJmbHp1WDVIWklRZm10eEhKVlFrRjNZZjBuS29XWQ?oc=5"
-  },
-  {
-   "date": "2026-11-05",
-   "cat": "shinkansen",
-   "title": "新幹線予約、流出は１７万件",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE90cU9hTEQ2eG5SWmJXVEtOVUZVRGk1RXZLODgyWkJMSk15RElEcDVEWUhTUTg4R2laN2hwOU1hWWFCVU9BeG9sa0Z4Y2ZNc1BxWG9tbFZDb3Q5WmVQbjRrTVVSa0h3Zw?oc=5",
-   "src": "愛媛新聞",
-   "auto": true,
-   "added": "2026-11-06T20:11+09:00",
-   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1paDB3dDVWMVRXWnlPMkVUemNUc1I4WkppRFQxemdDVU5fSlJIMFZJUDEwMXpPTXVGdlNab1RBSVBZTV9ZRHhZeTNXSzB1eHNTZnAzcHE0NVN1YW1yZTVUM1JhRUV5YVFpVFI1NkdPOFB1cURsMzZwZjRJa2E5RDg?oc=5"
-  },
-  {
-   "date": "2026-11-05",
-   "cat": "event",
-   "title": "ミッツ 「あれよあれよと個室デビュー」ゴージャス新幹線旅報告「萌えポイント多し」に「凄ーい」の声",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNWdUTzRTVllWcDF1OW5ONFcxSVhxR01oZ1I5T1Jva1kzN2ZLOVRJdkNIZ05mUUpIamNGWC1Kd3hKNzRwZ2JLQVRoVHNvZFlMSk5fRTNoQ3ZtQ2ZwcEt0QjJoenVXcjJiVUpvQm56V1JpWVo2U1Y2eWdoZXFSczA4d1dpb1YtUUp2N3FnYkdKZEFrSWg5cUE?oc=5",
-   "src": "スポニチ Sponichi Annex",
-   "auto": true,
-   "added": "2026-11-06T20:11+09:00",
-   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9FR2Fra2s2NENXckJSWUJpNm93Vms3VjdsZG9jUjdUSVhYU3RYNExaSnE2cU1UOFV6MDVLMU41dEl6S1lYZzhJVXVXOWh1S1Z5RU0zbW9LX0Q3TFlrTVZDYkY4U1A2ZzNLYkx1RU1ZZ09DWTktVlJHX3hrV1lBajg?oc=5"
   },
   {
    "date": "2026-10-02",
