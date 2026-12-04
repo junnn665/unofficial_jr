@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T19:21+09:00",
- "checked": "2026-12-04T19:21+09:00",
+ "updated": "2026-12-05T04:17+09:00",
+ "checked": "2026-12-05T04:17+09:00",
  "items": [
   {
    "date": "2026-12-18",
@@ -375,6 +375,160 @@
    "auto": true,
    "added": "2026-12-04T19:21+09:00",
    "g": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBPd09USEFJUV9HcFA1UWlMSjZfa2dELWhBNF9CNm94OGIwRUlwOUVwZE5DSXl5T0QzcndTTmNKOHJnTGRZNHJrZDZaODZma28xT09QS3NmWQ?oc=5"
+  },
+  {
+   "date": "2026-12-04",
+   "cat": "event",
+   "title": "にじさんじとJR東海のコラボがスタート！しかしコラボ動画が差し替えに…",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5wRU1yQnZSTUw3S3MtTE9aMWItNUloUnZCUE5ua19PaS12YURzSklTdUFHS0x0RF9FSlhNX1c4SDlQWUpVbjFtS1VLRQ?oc=5",
+   "src": "モデルプレス",
+   "auto": true,
+   "added": "2026-12-05T04:17+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5wRU1yQnZSTUw3S3MtTE9aMWItNUloUnZCUE5ua19PaS12YURzSklTdUFHS0x0RF9FSlhNX1c4SDlQWUpVbjFtS1VLRQ?oc=5"
+  },
+  {
+   "date": "2026-12-04",
+   "cat": "shinkansen",
+   "title": "宇多田ヒカルが鉄道関係者にインタビュー！東海道新幹線内で音声コンテンツ聞ける",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBhcWhLZnFMelVPQlpIdk9YX1h1bXB4d3ZTZXVlM0w3OHh0NlBoeDJZblF2ejVNU250QlpMZk40SEw2cFpwdTk2TlAzZkY?oc=5",
+   "src": "ナタリー",
+   "auto": true,
+   "added": "2026-12-05T04:17+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1JNkg3TFA2VUdiYWt0OXBmbVZ1dl9FZHdRaHhCNjJXdk15OW5Bd05mTWNzRnN2Yl9WcThJYWxkcnczZWlRZmVLMms3T3ZfTno1WTM2bmRZWC0?oc=5"
+  },
+  {
+   "date": "2026-12-04",
+   "cat": "kaisha",
+   "title": "リニア新幹線の事業性はどうなったのか？ 工事費11兆円、利益9割減、開業延期と金利上昇のリスク",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5TcjZDdmtndGc2bkxjOTRXWGh2NWdpRV9fWlRMSzRtWnhKS2FsZDB4dzNKeU9zM2VnYmhFU1I4TjQ2WHJiT211TnNEOWU1UQ?oc=5",
+   "src": "岡高志",
+   "auto": true,
+   "added": "2026-12-05T04:17+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5TcjZDdmtndGc2bkxjOTRXWGh2NWdpRV9fWlRMSzRtWnhKS2FsZDB4dzNKeU9zM2VnYmhFU1I4TjQ2WHJiT211TnNEOWU1UQ?oc=5"
+  },
+  {
+   "date": "2026-12-04",
+   "cat": "shinkansen",
+   "title": "年末年始も「夜行新幹線」が走る！ 東京～大阪を夜に出発して翌朝到着 “車中泊”できる特別な夜行列車「東海道ルミエールエクスプレス」をどう使う？",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5RZC1UUVotS01zRlhCNllZZVhwRld4VndRMFhvNzMxckdBdU9XS01SRTY0MlgzOFRXaVdNQlZFRndsNGMwTmc?oc=5",
+   "src": "VAGUE(ヴァーグ)",
+   "auto": true,
+   "added": "2026-12-05T04:17+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5RZC1UUVotS01zRlhCNllZZVhwRld4VndRMFhvNzMxckdBdU9XS01SRTY0MlgzOFRXaVdNQlZFRndsNGMwTmc?oc=5"
+  },
+  {
+   "date": "2026-12-04",
+   "cat": "shinkansen",
+   "title": "宇多田ヒカルによるスペシャルトーク、東海道新幹線車内で順次公開",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1pZU00eGRkMHI4LS1PMU5GdUlxbXRYdFU4RVhwLTRiVk1LdW02bHU1MHoyMlVhaTZtc0hrUjdEUXBmUmx5Wi1aY2dvRjRKdDFReWszYW1wMnlzbFVMZU44ZXJDbXpaalE0bmg0ZXlpTnJKTlpVNl9TNWF3SWpNTTQ?oc=5",
+   "src": "Yahoo!ニュース",
+   "auto": true,
+   "added": "2026-12-05T04:17+09:00",
+   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1pZU00eGRkMHI4LS1PMU5GdUlxbXRYdFU4RVhwLTRiVk1LdW02bHU1MHoyMlVhaTZtc0hrUjdEUXBmUmx5Wi1aY2dvRjRKdDFReWszYW1wMnlzbFVMZU44ZXJDbXpaalE0bmg0ZXlpTnJKTlpVNl9TNWF3SWpNTTQ?oc=5"
+  },
+  {
+   "date": "2026-12-04",
+   "cat": "shinkansen",
+   "title": "「新幹線の生みの親」なのに、開業式に姿はなかった…日本の大動脈をつくった国鉄の「かみなりおやじ」の執念",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMilwVBVV95cUxOX2ZWOHRKaVFuVTlZbEpsVDQ2UGJMV1VtdDQ5aV9IdDZfNHhCeXgtQjZwR2x3NE5vR1Y1dEdYSXJ2UTBKU2p0X1BHLVYyT0pHUlp2OE9uYXBCQk1PZUZqQ1pRdFB1ZU13MXJEMHNzR0Y5TnVFZ0ZCWFBJQ2tzbF9yWFhKcVVvMm5LYWJ6LUFGaG9BalU0NXBMemZxRFQ2NVg2RTFFQjZfVkZQeWhLbEMteEF2ODZhd3Q1dm5MWWI5MWxvVkJaRHU2T2NvelhnLXNIR0ZvYWxKZDV4by1PMXh6TFFUMHhoTmJ2My1jc2VLdnVRWnk3SThzX09KbFdYVWhMREVycjRKSlQ4Qm12TmZ3NmFvZ1N5bzlka1g2enZpaVV4eUJwYlVQZDBXckZ4bzlleEwzc3g1TTUyVEk4NkZXMlVIaHlYbHFZWkpqWkJfNDFaZi1nUW5PbFRvdDJTSDEwQWg0N1BBV0RNSzlwUkZEQ1Q0b01FMXd4dGItZG1iVnpMOVZKYWIwamFNSF9kX3dncGkyTGtzazNRcmdRTzFUZnhwNEp0SUFNM2lMLXRQOE53TzU4Zy1wUjY3dF9zSTREV2I2Y3loaERwVnl1WE1fOFl1YWNKLTYwWk92NzhmTW43RmduSkJZNlc4MmRPdm45Zm9IcDQ2cXRwaTJialdWb3JPQzBRaHdqU1pqeFdCMElwVmQ5cFVtb1NuTlk5QWpyOVZEaHF1Z3Y5R3JqdnJvYmFtaDhfeXJJWVFEZjVQcXR5UHE3cjMySUNlRmRZWUI0ODJxaUxNRlpHRV9hUWVrUjFHMkI1VUxtd0RDQlo5U0dNN2JQNFBWZloyakhxSV8zZzFYX04zajJSYWo5YkllYzNLLXpVd3c?oc=5",
+   "src": "MSN",
+   "auto": true,
+   "added": "2026-12-05T04:17+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE44RFBIc1FSeXpnekU5QlVhSnoya1J3aXVWamtBd1lESG1DUW1RcEh3RWZ4dDVKQ2VaaDRBUktxWGJ4aGxXSTFXWFhfNGktam5TREtlRFZ1aHFpOFFhTG1uX3lhZw?oc=5"
+  },
+  {
+   "date": "2026-12-04",
+   "cat": "shinkansen",
+   "title": "＜ケイウノ＞ジュエリー職人の技術で新幹線の機能美を純金で表現「新幹線 純金ミニフィギュア」第3弾を製作",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE43dlI3Z0NLU1BzNEcwMklYTXlWNnNUaTJ4YVJPZTA2QzFvRFRqUnRwOGtKeUFWMlNMV2x5MjN0eF90ck5NYU9PUTdIR2hZbjlOejQyZmtWWmRXbXp4WnFnag?oc=5",
+   "src": "Infoseek",
+   "auto": true,
+   "added": "2026-12-05T04:17+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE43dlI3Z0NLU1BzNEcwMklYTXlWNnNUaTJ4YVJPZTA2QzFvRFRqUnRwOGtKeUFWMlNMV2x5MjN0eF90ck5NYU9PUTdIR2hZbjlOejQyZmtWWmRXbXp4WnFnag?oc=5"
+  },
+  {
+   "date": "2026-12-04",
+   "cat": "shinkansen",
+   "title": "「もしかして子ども、苦手ですか？」新幹線の指定席でマナー違反を注意したらまさかの返答。41歳女性が体験した「迷惑すぎる行為」【専門家助言】（FORZA STYLE）",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4tMXV3S1JhYXJQcnRLaHJ1Rk50QVhNYTNGeTFWS2E2RzZ3bkVTQW9jWGpkRlZSZVRoOHVsUFRZeFFkdTBLY19LV3R6Z0JGZC1aVThjUU0zWkZDSVc5dUMwVUZ1Z1EweUV6b2U2N0ZVcGtrclFIc0J6b1BxaGdSMm8?oc=5",
+   "src": "Yahoo!ニュース",
+   "auto": true,
+   "added": "2026-12-05T04:17+09:00",
+   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4tMXV3S1JhYXJQcnRLaHJ1Rk50QVhNYTNGeTFWS2E2RzZ3bkVTQW9jWGpkRlZSZVRoOHVsUFRZeFFkdTBLY19LV3R6Z0JGZC1aVThjUU0zWkZDSVc5dUMwVUZ1Z1EweUV6b2U2N0ZVcGtrclFIc0J6b1BxaGdSMm8?oc=5"
+  },
+  {
+   "date": "2026-12-04",
+   "cat": "linear",
+   "title": "リニア中央新幹線の開業に期待していますか？",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4tZjN3aGxvckpLLXloX2RzWFZyTWNRb1Y2bkhyNGloTXV6TUJydWF0Vm1XWHpuYVFmS28wYXBSdHhxSldfOTRfdmdaT2c?oc=5",
+   "src": "Yahoo!ニュース",
+   "auto": true,
+   "added": "2026-12-05T04:17+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4tZjN3aGxvckpLLXloX2RzWFZyTWNRb1Y2bkhyNGloTXV6TUJydWF0Vm1XWHpuYVFmS28wYXBSdHhxSldfOTRfdmdaT2c?oc=5"
+  },
+  {
+   "date": "2026-12-04",
+   "cat": "kaisha",
+   "title": "TBSHD株が上場来高値に接近 27年3月期純利益を上方修正、還元も強化",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1uMG8xUUY4MkJSajNTb19IRDlpbzlUVHU2Q1dzT3pTMUVDZ0V2YzkwZXg4M0hXaUZTVjN6N2o5OFZ6VW4zcHQwVHZKVjFZZUJvcFc2Yy03NUNfNE1aMEdmZWVKU2JJS2ZySlNfMA?oc=5",
+   "src": "日本経済新聞",
+   "auto": true,
+   "added": "2026-12-05T04:17+09:00",
+   "g": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1uMG8xUUY4MkJSajNTb19IRDlpbzlUVHU2Q1dzT3pTMUVDZ0V2YzkwZXg4M0hXaUZTVjN6N2o5OFZ6VW4zcHQwVHZKVjFZZUJvcFc2Yy03NUNfNE1aMEdmZWVKU2JJS2ZySlNfMA?oc=5"
+  },
+  {
+   "date": "2026-12-04",
+   "cat": "kaisha",
+   "title": "◎安藤ハザマ、２７年３月期業績予想を下方修正",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9vZzVsZ1VKcjg3TmxMM1p1eTFmc1VENUxoWjh5OUl4a08xOTczSnB6VzVhZS1QWHNFWFR3dE9XRmtCZTVmWlM3UXU1bUwtdWFjandMQg?oc=5",
+   "src": "時事通信ニュース",
+   "auto": true,
+   "added": "2026-12-05T04:17+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9vZzVsZ1VKcjg3TmxMM1p1eTFmc1VENUxoWjh5OUl4a08xOTczSnB6VzVhZS1QWHNFWFR3dE9XRmtCZTVmWlM3UXU1bUwtdWFjandMQg?oc=5"
+  },
+  {
+   "date": "2026-12-04",
+   "cat": "zairai",
+   "title": "中日新聞◇大工◇飯田線 中日BIZナビ今週の3本：ニュース",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAtbjFIeTdmcVlJUXZTcFpXeHAzdlNLS2hodFF0cTZ5ZmRjeWR2S05rckFhOVNRODVvT1RveWl1RjU1S2M5RU1JMHRzT0cxQUNIUXVGVDRoX0wzNEItNFNZ?oc=5",
+   "src": "中日BIZナビ",
+   "auto": true,
+   "added": "2026-12-05T04:17+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAtbjFIeTdmcVlJUXZTcFpXeHAzdlNLS2hodFF0cTZ5ZmRjeWR2S05rckFhOVNRODVvT1RveWl1RjU1S2M5RU1JMHRzT0cxQUNIUXVGVDRoX0wzNEItNFNZ?oc=5"
+  },
+  {
+   "date": "2026-12-04",
+   "cat": "other",
+   "title": "のびﾁｬﾝ｜お得ｽｷの男の子ﾏﾏ🦖 (@mama_no_hack) on X",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5BNHRsQ2ZHeXhNcEl1dVFUNlU3dEdoeDF3LW0yY1gtQXJYb256YlJxLU5mRDdyZE5PcS1F?oc=5",
+   "src": "Howl.Link",
+   "auto": true,
+   "added": "2026-12-05T04:17+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5BNHRsQ2ZHeXhNcEl1dVFUNlU3dEdoeDF3LW0yY1gtQXJYb256YlJxLU5mRDdyZE5PcS1F?oc=5"
+  },
+  {
+   "date": "2026-12-04",
+   "cat": "other",
+   "title": "あさかぜ (@0125asakaze1) on X",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1BQ3hrY1V0dTdMMl9rMnpvZFhaNFdhV3hlYlhWRmxORUtBOUtRNEZZS3A5SGlQdTN5VzVV?oc=5",
+   "src": "Howl.Link",
+   "auto": true,
+   "added": "2026-12-05T04:17+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1BQ3hrY1V0dTdMMl9rMnpvZFhaNFdhV3hlYlhWRmxORUtBOUtRNEZZS3A5SGlQdTN5VzVV?oc=5"
   },
   {
    "date": "2026-12-03",
@@ -1145,6 +1299,17 @@
    "auto": true,
    "added": "2026-12-04T04:43+09:00",
    "g": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaDlKR2lJOGc4d2llQU15Y2V1VnQ4dHNwdmpQLXhPemVYUUhEX2pLekVLR1Exbjh6X0U5WUlnUTlJTVN2VVF4bEN4S2EtRkdBbmNaSG03TGZ5a2dldElRMU5rV3VzQ3RGRU5BQy1nbWx4UXBKSVFBUzdrMlFBcHdYbFFtcXlPYVBZ?oc=5"
+  },
+  {
+   "date": "2026-12-02",
+   "cat": "linear",
+   "title": "大成・鹿島「120日営業停止」…リニア談合はなぜ起きた？ 建設業界の“特殊な構造”（ビジネス＋IT）",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE00OFc3Wk1YN2FQZnNabVd2NWx5SlZsdVV3RF9vbmk4bUtCbUw3N2JtUWx5M3dJYjdobGcxcE5NM3ZJRWtEWldXcDVFcG81bF9VRDZTc0c5Z1NrTkkwZVFJVUwzemtDUDZKa2cybERnc1FyblFFSzRZcW9oeXRXcUk?oc=5",
+   "src": "Yahoo!ニュース",
+   "auto": true,
+   "added": "2026-12-05T04:17+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5Ldl9mdlpqR29jYkpxcUJ6UGJSVGJUU1JGYlhEYmp5UHJaTGdHTDJ1YzhJUnJ2NUxmcnoyZnE4akgwU1dicVdJWUZxaDBrN1k?oc=5"
   },
   {
    "date": "2026-12-01",
@@ -2256,6 +2421,17 @@
    "auto": true,
    "added": "2026-12-04T04:43+09:00",
    "g": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE44VklGd1NBQjVkNTVTSzV3emJITXFWc1BQTkE0N2JUbGlodkdNRkVmYWpOcUMzM1lmdm9rWE1jaEx5QWpFUWhVWjRqaV92Zw?oc=5"
+  },
+  {
+   "date": "2026-11-30",
+   "cat": "event",
+   "title": "ＪＲ名古屋駅中央コンコースイベントスペースにおいて「愛知・名古屋の魅力がぎゅっと大集合！愛知・名古屋観光フェア」を開催します！ | 愛知県のプレスリリース",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9mREhYcHdWS0ZrcE1NMlI3d3JKaFp1TjBPZ0VGcE0tQjVXZlF3dWxSckJDVXo0U1hac2pYejdCTlBHYldUbHpfWnBEa3puSlpGNmVxeUtkOXFUS1NlYnFGMTkxN2xMRmdNOXc?oc=5",
+   "src": "PR TIMES",
+   "auto": true,
+   "added": "2026-12-05T04:17+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1OY0pwUVBKMEMxYUo0eGhUTzNKdG5ERm5yLUtBQWZkakR2Tk5jS0k0WHdQbFo4X1lucF8yQVNndUpoU2J5S3VQbmMwZTBGeXQtc0ZQcVlMam83U3hRWHNkWW1mWnB3SVdw?oc=5"
   },
   {
    "date": "2026-11-29",
@@ -16325,182 +16501,6 @@
    "auto": true,
    "added": "2026-11-08T09:47+09:00",
    "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBoTFVTSFB1aTZJbVl3aFFzak1yMGhGLUQ1WUZYS1ZOdThScHlBNXRCUUM1M1ZJdU5RNnpMYmFhNm12Ny1BWVlaYmJvMFlzUnlmZXVnSDN4QmRFWExneUoxY3F2b3QwOElCdE5Ybm9tOWM4aF8wbFdGYVJFbUJoX2c?oc=5"
-  },
-  {
-   "date": "2026-11-08",
-   "cat": "unko",
-   "title": "東北新幹線が運転見合わせ、支障物がある影響で運転再開は午前9時頃の見込み 東海道新幹線は一部に遅れ",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9GM0p0WXJlNXZYTWVjV2xBZUVjazVMaXo4dE1PNEFUN2ktc2RPWDNxX3N3NTNybjFUQ3dBNi1SZEgwYUlBQjkyYjlFQm8tbjhpN2ZESDFfSndhallUakh5TEJnWkN1bHdTYW1ua1VsRnpNYnVWSzd5RkUxbVJoNEk?oc=5",
-   "src": "Yahoo!ニュース",
-   "auto": true,
-   "added": "2026-11-08T09:47+09:00",
-   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9GM0p0WXJlNXZYTWVjV2xBZUVjazVMaXo4dE1PNEFUN2ktc2RPWDNxX3N3NTNybjFUQ3dBNi1SZEgwYUlBQjkyYjlFQm8tbjhpN2ZESDFfSndhallUakh5TEJnWkN1bHdTYW1ua1VsRnpNYnVWSzd5RkUxbVJoNEk?oc=5"
-  },
-  {
-   "date": "2026-11-08",
-   "cat": "unko",
-   "title": "【交通情報】東海道新幹線の一部区間で始発から遅れ 最大震度5強の地震で設備点検",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZZnBIYVdGcl9ISkJwMnlyclpnY21kcWxMWGxSdjJOTTJxenAySTRlY0ZqaTVjb2o1R0taV0VtNlJSTk5SU3N0VG5Vem9pLXhOYnIwNldaMmx0UEVuZjlOOGhoNl9rZzg?oc=5",
-   "src": "TBS NEWS DIG",
-   "auto": true,
-   "added": "2026-11-08T09:47+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZZnBIYVdGcl9ISkJwMnlyclpnY21kcWxMWGxSdjJOTTJxenAySTRlY0ZqaTVjb2o1R0taV0VtNlJSTk5SU3N0VG5Vem9pLXhOYnIwNldaMmx0UEVuZjlOOGhoNl9rZzg?oc=5"
-  },
-  {
-   "date": "2026-11-08",
-   "cat": "unko",
-   "title": "東海道新幹線が全線で運転再開 架線への飛来物で一時運転見合わせ JR東海（ANNニュース）",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ubDRtT1psZHdPNk1XaHduVVRlN05faGpfZU5Zc2JuczJLQTdCZlNQZFg0U3NOQmhBZ055M2hJdjVqOW9haFNaeXdIaGZualpGRmVvdllvNG5pSnZSNkpZbzVlYXc?oc=5",
-   "src": "www.nagoyatv.com",
-   "auto": true,
-   "added": "2026-11-08T09:47+09:00",
-   "g": "https://news.google.com/rss/articles/CBMickFVX3lxTFBLU0JvSWU2VERGVjk2dV9rX0lfLUpKZlYwc2w2S3JRbkg2YXJ1Y1VNZ0lPa3RyNDFPamRZUE9TcWxkeHQ5M2dEcHFVU2dEUkdMenE5U2pKZHlQWmdyUEswOTZ0WTlaUmxWM1BiaWcyazZodw?oc=5"
-  },
-  {
-   "date": "2026-11-08",
-   "cat": "shinkansen",
-   "title": "愛知県で最大震度5強 少なくとも21人がけが 東海道新幹線にも影響",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1XTkRhUUstMzFtZC14OWhkQVJUQk43dGtRUVJZT1R4QklpMGVaN0ZXN1dfU2lfTEdYWDdLNHhkWlQtSXBHRE4wSkFLcDdTSGVlbHlWUDY5bw?oc=5",
-   "src": "TBS NEWS DIG",
-   "auto": true,
-   "added": "2026-11-08T09:47+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1XTkRhUUstMzFtZC14OWhkQVJUQk43dGtRUVJZT1R4QklpMGVaN0ZXN1dfU2lfTEdYWDdLNHhkWlQtSXBHRE4wSkFLcDdTSGVlbHlWUDY5bw?oc=5"
-  },
-  {
-   "date": "2026-11-08",
-   "cat": "unko",
-   "title": "東北、東海道の両新幹線で架線に異物、ともに一時運転見合わせ",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5oQ1k0YWNtN2ZGVDQ5bXh3cFlNZEtwd1hZamstNFdUd1piZkJ3VUNEYlRRdFFUelRlY1NMelZIZWVJTzJ0dmlFdV9xZ1hqdk4xWXlMY2RVYUFmZXZGSzRVZlJrMnMydVFZQU9lZ3Fhak0yWGhjaEE?oc=5",
-   "src": "産経ニュース",
-   "auto": true,
-   "added": "2026-11-08T09:47+09:00",
-   "g": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5oQ1k0YWNtN2ZGVDQ5bXh3cFlNZEtwd1hZamstNFdUd1piZkJ3VUNEYlRRdFFUelRlY1NMelZIZWVJTzJ0dmlFdV9xZ1hqdk4xWXlMY2RVYUFmZXZGSzRVZlJrMnMydVFZQU9lZ3Fhak0yWGhjaEE?oc=5"
-  },
-  {
-   "date": "2026-11-08",
-   "cat": "unko",
-   "title": "地震 東海道新幹線 始発から遅れ見込み",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1wTkh2Q3pDUWtqSTU4WW95bGxDbERHRURweHdkcVVBenJhRTlEaXcxamRaZmZDQ1pVRklSQndsOWpUazZ0NVp0V291OTVFSDRrN2NzcnEyQnQwNFIwQWZv?oc=5",
-   "src": "NHKニュース",
-   "auto": true,
-   "added": "2026-11-08T09:47+09:00",
-   "g": "https://news.google.com/rss/articles/CBMic0FVX3lxTE05YkY4OXNRanpzcV9HWWRQS1dVNkZoUjFFbW95bVVxMXBaTlhsaE1vUUFELWVMb3ZMMmVrNDFTVk9zMzJqZERDOHlDel9NQWJjWFdyWXZ5Qi1UbU9nNXlPR1lRaWZSVTMwLVUxcXhMTmhPTTg?oc=5"
-  },
-  {
-   "date": "2026-11-08",
-   "cat": "unko",
-   "title": "【浜松市で震度５弱】東海道新幹線で遅れ（静岡）（Daiichi-TV（静岡第一テレビ））",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8xVzE3QWtaaHlFQjFIck1XOHl0MlFVZnRqSGlnZGJ1b2VtS3hHNnctVnRZV3ZER3VXWE5kUGhuUlZHZjNwV3N6VmF0ZnFnVm8tb1VfWEJDQ2JSVnRvN0VjNURHNDhES214eUpMYmRfS1VnbE4zaEFPdzZkNnVseFE?oc=5",
-   "src": "Yahoo!ニュース",
-   "auto": true,
-   "added": "2026-11-08T09:47+09:00",
-   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8xVzE3QWtaaHlFQjFIck1XOHl0MlFVZnRqSGlnZGJ1b2VtS3hHNnctVnRZV3ZER3VXWE5kUGhuUlZHZjNwV3N6VmF0ZnFnVm8tb1VfWEJDQ2JSVnRvN0VjNURHNDhES214eUpMYmRfS1VnbE4zaEFPdzZkNnVseFE?oc=5"
-  },
-  {
-   "date": "2026-11-08",
-   "cat": "unko",
-   "title": "【速報】東海道新幹線 運転再開 一時東京～新横浜で運転見合わせ 架線に飛来物",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5pWG1PUFpfbFN5VDV4VDNEcUl4N184b1FFNVdoemZLNDF5a1JiWHQ0RUJ6TldjV3h6OUhKOWd3WmlzSGs1TUxaUTJoSDl1d1kzU2p6UG5TcUlCOGNWSldn?oc=5",
-   "src": "TBS NEWS DIG",
-   "auto": true,
-   "added": "2026-11-08T09:47+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5pWG1PUFpfbFN5VDV4VDNEcUl4N184b1FFNVdoemZLNDF5a1JiWHQ0RUJ6TldjV3h6OUhKOWd3WmlzSGs1TUxaUTJoSDl1d1kzU2p6UG5TcUlCOGNWSldn?oc=5"
-  },
-  {
-   "date": "2026-11-08",
-   "cat": "unko",
-   "title": "【速報】東海道新幹線 東京ー新横浜間で運転見合わせ 架線に飛来物…未明の地震と関連なし",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5PaEFJLTMzQ1hvWW56ZmY0RTdlSzQ3VlJieXZUcVNjbUNQdk5tSHUxR3BTX0pPVWRMNENoTml1Zk41MEVjUkhaRk5SenphZmd5R2ppaHpVX0FwY3pQblZOMWVIemU4YnV4RTFoZ0MzVjBZYmx4b2t0SkhGRVE4b28?oc=5",
-   "src": "Yahoo!ニュース",
-   "auto": true,
-   "added": "2026-11-08T09:47+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5pWG1PUFpfbFN5VDV4VDNEcUl4N184b1FFNVdoemZLNDF5a1JiWHQ0RUJ6TldjV3h6OUhKOWd3WmlzSGs1TUxaUTJoSDl1d1kzU2p6UG5TcUlCOGNWSldn?oc=5"
-  },
-  {
-   "date": "2026-11-08",
-   "cat": "unko",
-   "title": "【鉄道影響】東海道新幹線 上下線遅れ 在来線一部運転見合わせ",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBpanY0aGVLUjZBVnlvVnpTYXZNcENwN1Zkc0tnSVNsYWU5T29XZGxfaTNzV0dHa2NjaUVSTUpiV0p3UmEyTGdDbUI4cW9UbDkwNUJ6NmpGelVNRWFadm9Z?oc=5",
-   "src": "NHKニュース",
-   "auto": true,
-   "added": "2026-11-08T09:47+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBpanY0aGVLUjZBVnlvVnpTYXZNcENwN1Zkc0tnSVNsYWU5T29XZGxfaTNzV0dHa2NjaUVSTUpiV0p3UmEyTGdDbUI4cW9UbDkwNUJ6NmpGelVNRWFadm9Z?oc=5"
-  },
-  {
-   "date": "2026-11-08",
-   "cat": "unko",
-   "title": "架線に飛来物…東海道新幹線が運転見合わせ 東京駅～新横浜駅間、11月8日朝",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1iSU1pMGxxUW9TME9NRnc5ME11VmdDSzVyXzVXcGhueE1SM0NHdXB2ZUZiby1zbnlSQ2pJZ3V6bTloaUtoOEhfYkYtZk1GYUxUWm5SREhQbk9OVVRteEE?oc=5",
-   "src": "福井新聞社",
-   "auto": true,
-   "added": "2026-11-08T09:47+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5pWG1PUFpfbFN5VDV4VDNEcUl4N184b1FFNVdoemZLNDF5a1JiWHQ0RUJ6TldjV3h6OUhKOWd3WmlzSGs1TUxaUTJoSDl1d1kzU2p6UG5TcUlCOGNWSldn?oc=5"
-  },
-  {
-   "date": "2026-11-08",
-   "cat": "unko",
-   "title": "【速報】東海道新幹線 運転再開 一時東京〜新横浜で運転見合わせ 架線に飛来物（CBCテレビ）",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5iWnU0NThFUzNBNzc1ZVMyMVVkYXpUZGEwcXUyaXpzNm5KQ3pjaWtnQ0NPMEpWSW03MEdHTDNUUTlyQXB1TkJ6cTZ0Y05oWGFWcGZ4WVh6SFlXOXZJRklQNURlekkwR2NwYVRPWF85UW1BV1E0eTYxUjd6U2F5RTg?oc=5",
-   "src": "Yahoo!ニュース",
-   "auto": true,
-   "added": "2026-11-08T09:47+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5pWG1PUFpfbFN5VDV4VDNEcUl4N184b1FFNVdoemZLNDF5a1JiWHQ0RUJ6TldjV3h6OUhKOWd3WmlzSGs1TUxaUTJoSDl1d1kzU2p6UG5TcUlCOGNWSldn?oc=5"
-  },
-  {
-   "date": "2026-11-08",
-   "cat": "unko",
-   "title": "【速報】東海道新幹線 一部区間で運転見合わせ 架線に飛来物 | 名古屋・愛知・岐阜・三重のニュース【CBC news】 | CBC web",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tNFEzS1J5azJwNVFDRk1QalMxY2IxVjA2amZ6N0tTZzFLWmZ6VkdETFJKYzJfRzU3MzhqdlBfZzN0Nk5LZTlVMnBBYmdGV05DenV4TFFfVzZ2dw?oc=5",
-   "src": "TBS NEWS DIG",
-   "auto": true,
-   "added": "2026-11-08T09:47+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tNFEzS1J5azJwNVFDRk1QalMxY2IxVjA2amZ6N0tTZzFLWmZ6VkdETFJKYzJfRzU3MzhqdlBfZzN0Nk5LZTlVMnBBYmdGV05DenV4TFFfVzZ2dw?oc=5"
-  },
-  {
-   "date": "2026-11-08",
-   "cat": "unko",
-   "title": "東海道新幹線 地震で最大60分遅れ",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1TZVBiRUdIMzFEZ05JMDZsQmgyUnBDU1Mtenl0amJDUWtlQ1Q0NFJ0OWc0V2RDbzdMcHBCaDU4dnMtY2NuSi15ZmhfVllja2cz?oc=5",
-   "src": "Yahoo!ニュース",
-   "auto": true,
-   "added": "2026-11-08T09:47+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1TZVBiRUdIMzFEZ05JMDZsQmgyUnBDU1Mtenl0amJDUWtlQ1Q0NFJ0OWc0V2RDbzdMcHBCaDU4dnMtY2NuSi15ZmhfVllja2cz?oc=5"
-  },
-  {
-   "date": "2026-11-08",
-   "cat": "unko",
-   "title": "【速報】東海道新幹線が運転再開 東京ー新横浜間で一時運転見合わせ 架線に飛来物…未明の地震と関連なし",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9MTDhnYmNpUXN4am1RbzNnNHhyaTF3U21lVzNZamtUUDNLWWo1WDBsTTBHaFREazlCU2l1YndIV0hFQUxfYWlUS0t3S0dnSlhHUnVldDlZb01RTjBYT3NzTWhNQS1PclE?oc=5",
-   "src": "TBS NEWS DIG",
-   "auto": true,
-   "added": "2026-11-08T09:47+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5pWG1PUFpfbFN5VDV4VDNEcUl4N184b1FFNVdoemZLNDF5a1JiWHQ0RUJ6TldjV3h6OUhKOWd3WmlzSGs1TUxaUTJoSDl1d1kzU2p6UG5TcUlCOGNWSldn?oc=5"
-  },
-  {
-   "date": "2026-11-08",
-   "cat": "unko",
-   "title": "【交通情報】東海道新幹線の一部区間で始発から遅れ 11月8日未明の最大震度5強の地震で設備点検",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5xMEpGQXpTUmZ3WXFUdmZGcm01VUlKRWJ5Q1pSZjl3Tk5pYU0xam5UYmdFWEhfa21PeHoxNjhDZElpX2JWaXQzbkpjQzFVUlVHUmhVX1lfTVcydw?oc=5",
-   "src": "TBS NEWS DIG",
-   "auto": true,
-   "added": "2026-11-08T09:47+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZZnBIYVdGcl9ISkJwMnlyclpnY21kcWxMWGxSdjJOTTJxenAySTRlY0ZqaTVjb2o1R0taV0VtNlJSTk5SU3N0VG5Vem9pLXhOYnIwNldaMmx0UEVuZjlOOGhoNl9rZzg?oc=5"
   },
   {
    "date": "2026-10-02",
