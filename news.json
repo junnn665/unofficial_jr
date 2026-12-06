@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06T04:24+09:00",
- "checked": "2026-12-06T04:24+09:00",
+ "updated": "2026-12-06T10:48+09:00",
+ "checked": "2026-12-06T10:48+09:00",
  "items": [
   {
    "date": "2026-12-18",
@@ -23,6 +23,72 @@
    "auto": true,
    "added": "2026-12-06T04:24+09:00",
    "g": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAyNW1sTzFRWmstWXowNFlVMEtLcEJJWDJINldtb2RDX1A0bWl4SXdCa0Z6ejBCOEhLeWNHX29hMV85OG1VMXliX3RubGFWR3VyR1NiUFhiUjZ5ZDdTeWc?oc=5"
+  },
+  {
+   "date": "2026-12-06",
+   "cat": "event",
+   "title": "JR東海 推し旅 コミックマーケット 出展（2026年12月29日）",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1va3A2RG5xVDktYWhTa2pJV0IwS1ROX05ENE4wWXFTV3NMZ1Jvb282S2ZHQ0FfNEEtV2ZnUVVic1hhMVBuMEQzS1AtZ2I?oc=5",
+   "src": "Tetsudo.com（鉄道コム）",
+   "auto": true,
+   "added": "2026-12-06T10:48+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1va3A2RG5xVDktYWhTa2pJV0IwS1ROX05ENE4wWXFTV3NMZ1Jvb282S2ZHQ0FfNEEtV2ZnUVVic1hhMVBuMEQzS1AtZ2I?oc=5"
+  },
+  {
+   "date": "2026-12-06",
+   "cat": "shinkansen",
+   "title": "東海道新幹線３％増 ＪＲ東海、10月輸送概況",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5vVG9NYzdET1JsU295cWltcUJZTkdKYlFtYU1sc0NZVnQxOG0wVVNYd2FidzhsRHBhcjdjazRZNXVLVTR4SjRrZFBfYllsa0NSRTlV?oc=5",
+   "src": "観光経済新聞",
+   "auto": true,
+   "added": "2026-12-06T10:48+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5vVG9NYzdET1JsU295cWltcUJZTkdKYlFtYU1sc0NZVnQxOG0wVVNYd2FidzhsRHBhcjdjazRZNXVLVTR4SjRrZFBfYllsa0NSRTlV?oc=5"
+  },
+  {
+   "date": "2026-12-06",
+   "cat": "event",
+   "title": "東海道・山陽新幹線で「年に1度」のビッグイベント！ 指令所機能が「大阪へ移管」、秘密の施設「第2総合指令所」とは（鉄道コム）",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBYbWIwUnMxSzlnMkMxaVFmQVVIZkZ0Sm0wS0NabDI0QVc2YWtEalFTS0l3NlVoUzVzdUFGWU1ZSVNfR3FxT0pXZVJKY1VpMWFBOTl1UF9BaFFtbVplZXNLTGk5SHo1aTJvY0FzN0NHM3BHaUN1T2w3OF9kUldOMGM?oc=5",
+   "src": "Yahoo!ニュース",
+   "auto": true,
+   "added": "2026-12-06T10:48+09:00",
+   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBYbWIwUnMxSzlnMkMxaVFmQVVIZkZ0Sm0wS0NabDI0QVc2YWtEalFTS0l3NlVoUzVzdUFGWU1ZSVNfR3FxT0pXZVJKY1VpMWFBOTl1UF9BaFFtbVplZXNLTGk5SHo1aTJvY0FzN0NHM3BHaUN1T2w3OF9kUldOMGM?oc=5"
+  },
+  {
+   "date": "2026-12-06",
+   "cat": "shinkansen",
+   "title": "開業から60年以上 「岐阜羽島駅」がびっくりするほど栄えてない理由――新幹線が停まるのになぜ？（Merkmal）",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBqRkxlNEQ3RnN3M05nSTBvOHVKSFNaY084MWFiNkVpVkFueVNoSmJMTlY4d1UwM0x0d0xObzA4b1dlZFgwLTVZcmVEMExKLUV2SEw2QmZvbjBXWDV6SjZVZUM1TnZoUERMMEtMdjVLaldTZzJKcnczc0dCbHNJdFU?oc=5",
+   "src": "Yahoo!ニュース",
+   "auto": true,
+   "added": "2026-12-06T10:48+09:00",
+   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBqRkxlNEQ3RnN3M05nSTBvOHVKSFNaY084MWFiNkVpVkFueVNoSmJMTlY4d1UwM0x0d0xObzA4b1dlZFgwLTVZcmVEMExKLUV2SEw2QmZvbjBXWDV6SjZVZUM1TnZoUERMMEtMdjVLaldTZzJKcnczc0dCbHNJdFU?oc=5"
+  },
+  {
+   "date": "2026-12-06",
+   "cat": "shinkansen",
+   "title": "開業から60年以上 「岐阜羽島駅」がびっくりするほど栄えてない理由――新幹線が停まるのになぜ？",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBNNmZpVURGdXptM2hkY0FHZWNXSzE4U2s1dTc0cm5FaDl6RFNZWjAweW04cDV1WEs0MVNtNHpkMENrVDRXbVJQRHlB?oc=5",
+   "src": "merkmal-biz.jp",
+   "auto": true,
+   "added": "2026-12-06T10:48+09:00",
+   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBqRkxlNEQ3RnN3M05nSTBvOHVKSFNaY084MWFiNkVpVkFueVNoSmJMTlY4d1UwM0x0d0xObzA4b1dlZFgwLTVZcmVEMExKLUV2SEw2QmZvbjBXWDV6SjZVZUM1TnZoUERMMEtMdjVLaldTZzJKcnczc0dCbHNJdFU?oc=5"
+  },
+  {
+   "date": "2026-12-06",
+   "cat": "other",
+   "title": "新旧ドクターイエロー共演 石川で来年展示 ＪＲ西",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE82ZFJMelNQU2tHeDQwVXU4TUI5SkpWeDdqQ1RZZzE0Sm9fRHlnWGxtbXZTTVp4VTFzZmpudkV1S3ctXzQwX29WRVQyNXFYLVRQMkFZdkln?oc=5",
+   "src": "岐阜新聞デジタル",
+   "auto": true,
+   "added": "2026-12-06T10:48+09:00",
+   "g": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTngtTmx1d1JTakdlTGNJYW95S3NWZG02TXlkc1JnZlF2R2RNdDVRaFBwNEMxMmVtVU1HMFo4VHI2bS1lZzRJRHFreERaLV9odXg0UDdQaEhIeVpKVWczbkJtRE44Nm91VzluMjFxajN5WHNfODVhSXFIN2tpbHptRjFfYXBXV0loeFBNbHRn?oc=5"
   },
   {
    "date": "2026-12-05",
@@ -188,6 +254,28 @@
    "auto": true,
    "added": "2026-12-06T04:24+09:00",
    "g": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAyNW1sTzFRWmstWXowNFlVMEtLcEJJWDJINldtb2RDX1A0bWl4SXdCa0Z6ejBCOEhLeWNHX29hMV85OG1VMXliX3RubGFWR3VyR1NiUFhiUjZ5ZDdTeWc?oc=5"
+  },
+  {
+   "date": "2026-12-05",
+   "cat": "event",
+   "title": "「鬼滅の刃」×JR東海リテイリング・プラス「東海道、無限のときめき旅」が12月1日から！東京駅〜新大阪駅で駅弁1,780円・グッズ・クリアカード全5種",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTVY5bkxXNlVtNXFxaXVfOGJTTVlsS2xkLXNxUWl4UGRkT3ZLaTVTal9fblBPNUVrNWxEbHlMc0VBS2lySVhhYWNGbXRQcGtqVG9XNTN1Ri0xSmdKWDdSaEs2SkRXdmZPdTM3aWNiX0M5eC0zSUxuZXh4SWtxUFZOZm5B0gGHAUFVX3lxTE5OUnpicEVWOVBTU1d4OWdzeExxWjJ0MWg4d0h0S1dLM0hMbndydDA0bU9mUFpQTGwzRHV4WndEaTh5bktxVTJkQlJzSU5YeUR0OTN1cjJMNzJxcElOZms4WkJGRl9UeEVJWEVhQUdhYTNzQ3NEZWZlNnprOGhFU3dvVGJkQzhFdw?oc=5",
+   "src": "ｄメニューニュース",
+   "auto": true,
+   "added": "2026-12-06T10:48+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTVY5bkxXNlVtNXFxaXVfOGJTTVlsS2xkLXNxUWl4UGRkT3ZLaTVTal9fblBPNUVrNWxEbHlMc0VBS2lySVhhYWNGbXRQcGtqVG9XNTN1Ri0xSmdKWDdSaEs2SkRXdmZPdTM3aWNiX0M5eC0zSUxuZXh4SWtxUFZOZm5B0gGHAUFVX3lxTE5OUnpicEVWOVBTU1d4OWdzeExxWjJ0MWg4d0h0S1dLM0hMbndydDA0bU9mUFpQTGwzRHV4WndEaTh5bktxVTJkQlJzSU5YeUR0OTN1cjJMNzJxcElOZms4WkJGRl9UeEVJWEVhQUdhYTNzQ3NEZWZlNnprOGhFU3dvVGJkQzhFdw?oc=5"
+  },
+  {
+   "date": "2026-12-05",
+   "cat": "event",
+   "title": "名古屋駅開業140周年を記念したオリジナルグッズが登場！～懐かしい「３代目名古屋駅ビル」、歴代名車や駅名標をデザイン～",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9sOVJPM0oxRFBULW9IR09Hbk5PZE0yYWczZVZZeGhueEpqa0o2Z3lMbWc0eEFCb2padGZvblY4VnJ6Sm8?oc=5",
+   "src": "Digital PR Platform",
+   "auto": true,
+   "added": "2026-12-06T10:48+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9sOVJPM0oxRFBULW9IR09Hbk5PZE0yYWczZVZZeGhueEpqa0o2Z3lMbWc0eEFCb2padGZvblY4VnJ6Sm8?oc=5"
   },
   {
    "date": "2026-12-04",
@@ -16413,94 +16501,6 @@
    "auto": true,
    "added": "2026-11-10T10:40+09:00",
    "g": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE80UmRZTGxGbHY0bEsyU0d0QU11UzNlb2kwNDBQcFY1SlZRQXFIU2JqTjFxanJITHVjZjZBQW5kRm5tdXJ0VVJkdDY0cTI?oc=5"
-  },
-  {
-   "date": "2026-11-09",
-   "cat": "kaisha",
-   "title": "JR3社の通期見通し、いずれも経常益上方修正…懸念の中東影響は？（ニュースイッチ）",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0dk9GUUdXMTRhWjRnS3ItbC10Z3JpZ3VOeWh2YUxZTkdBUkZYZkNkaml6alJ6ZTk3MnRIZmoycWZ3V1hEZGtvbjh2THFzY05YdVZGbWNUQnViVGpoTm5fME5tLXJuS2trRWpicEFhNExrdlVxVzVNN3JWSU96YW8?oc=5",
-   "src": "Yahoo!ニュース",
-   "auto": true,
-   "added": "2026-11-10T19:04+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE13bElKMlBNUFhkUFVFLVBzYVdMM1JXVGdLcGwzdWtmcnNLVWFMZGYtVXJnTkhGdTR2WEs0bFFuUmdodw?oc=5"
-  },
-  {
-   "date": "2026-11-09",
-   "cat": "linear",
-   "title": "リニア名古屋駅、３３年以降完成 一部工区で遅れ、ＪＲ東海 | | 全国のニュース",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE11RGZudEZxWHU3ZmpSejlGaHd0MjVFaENzR3YxRFNpRzRhX041cVhXLVhjR1NYU1YxZThtTF9obDUyTkd0LTVWaUFwa1d6a3ZQUEpzMEtR?oc=5",
-   "src": "佐賀新聞",
-   "auto": true,
-   "added": "2026-11-10T19:04+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5GYTVUeElWVHdjRHcweVFwUUk5RGRKUS1HX2JxbXBWMHN0QldWeGFHV0VyR2hpTjVsNTM5YVllTENPV0ZsN0ZBY3RVS3ZuaVlvNWF4SGdLUlNfUmEw?oc=5"
-  },
-  {
-   "date": "2026-11-09",
-   "cat": "event",
-   "title": "相模原市橋本駅を中心とした広域スタートアップ支援ネットワーク事業から生まれたイベントを開催します",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5MeXBrNkdtWmFDYy1FRmFQcUNaTXVYaWcwU19YbWlFRm1nc05XZFI2N0ExT0l1b1BIM01BX0VnM3FpVUNnT1Q3V3R0cmQ2ZXdmb1BZZTFQTlpRQUJ0VEFzU1h3?oc=5",
-   "src": "Koubo",
-   "auto": true,
-   "added": "2026-11-10T19:04+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5MeXBrNkdtWmFDYy1FRmFQcUNaTXVYaWcwU19YbWlFRm1nc05XZFI2N0ExT0l1b1BIM01BX0VnM3FpVUNnT1Q3V3R0cmQ2ZXdmb1BZZTFQTlpRQUJ0VEFzU1h3?oc=5"
-  },
-  {
-   "date": "2026-11-09",
-   "cat": "zairai",
-   "title": "特急「ひだ キハ85系」高山本線 打保～坂上",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1hc0wzcm0tU1pwQnRLRnQ5eGdqSDlZdjJtWTNnU3M4UnNza3FQZDNBUTdKckFMRFVRd2pxLTRVbWctaHhLelJfN0RvWlJ6Tk91THU5OTJwM0RlRjFS?oc=5",
-   "src": "YouTube",
-   "auto": true,
-   "added": "2026-11-10T19:04+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1hc0wzcm0tU1pwQnRLRnQ5eGdqSDlZdjJtWTNnU3M4UnNza3FQZDNBUTdKckFMRFVRd2pxLTRVbWctaHhLelJfN0RvWlJ6Tk91THU5OTJwM0RlRjFS?oc=5"
-  },
-  {
-   "date": "2026-11-09",
-   "cat": "event",
-   "title": "豪華観光列車「THE ROYAL EXPRESS」が三重県内を初運行 亀山駅で記念セレモニー（三重テレビ放送）",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBTWXMyb3pBOW9fS2R5N3RPMWZBVUFNNlNQOFBVcjZWTlJfdFRDVGtyYXFuZlVaOUo1V19acHBaZVpOeFZnTTM5NDRYc21TeU8ycGctdHIyWko3VDFoUHJpX0JoaWtLX3pFOF9lanR0Q25uemltM1ZaVklZbG9URTg?oc=5",
-   "src": "Yahoo!ニュース",
-   "auto": true,
-   "added": "2026-11-11T15:47+09:00",
-   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBTWXMyb3pBOW9fS2R5N3RPMWZBVUFNNlNQOFBVcjZWTlJfdFRDVGtyYXFuZlVaOUo1V19acHBaZVpOeFZnTTM5NDRYc21TeU8ycGctdHIyWko3VDFoUHJpX0JoaWtLX3pFOF9lanR0Q25uemltM1ZaVklZbG9URTg?oc=5"
-  },
-  {
-   "date": "2026-11-09",
-   "cat": "kaisha",
-   "title": "ＪＴ、ロシア現法全てが一時管理対象に 日本政府は前年度1560億円の配当受領",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTE9oc2RHcmVjVWwyRnJmeTRKTlFHWG1BVnJhcXhxenowSDN2bEJuWUNWRnRlTEZWX09XbHNUSUlCSUNLODU5M040UDZreUl6cjVucy1lQ190MFY1dWtXNy1lcVVxY0d0NkNMVWR6T2dBSEowSFV3TDduNF91WXJQbW130gGHAUFVX3lxTE9kcFhtdGF0MVVXYmJVa0tnLVJYVWxoaUtCR0VfMWhscHBESnAzU1pNaUlVanNyZnZrOVNzZjgzNDlGaXhabU51Y3JqdlRNX3ZQdUtMaFFnWUMyc2RLdThVeXZkVmRvM0w1MldIRWdBSy1Md3daNmN3S3A4MVpUUHNsQW5ySUhxTQ?oc=5",
-   "src": "ｄメニューニュース",
-   "auto": true,
-   "added": "2026-11-11T15:47+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTE9oc2RHcmVjVWwyRnJmeTRKTlFHWG1BVnJhcXhxenowSDN2bEJuWUNWRnRlTEZWX09XbHNUSUlCSUNLODU5M040UDZreUl6cjVucy1lQ190MFY1dWtXNy1lcVVxY0d0NkNMVWR6T2dBSEowSFV3TDduNF91WXJQbW130gGHAUFVX3lxTE9kcFhtdGF0MVVXYmJVa0tnLVJYVWxoaUtCR0VfMWhscHBESnAzU1pNaUlVanNyZnZrOVNzZjgzNDlGaXhabU51Y3JqdlRNX3ZQdUtMaFFnWUMyc2RLdThVeXZkVmRvM0w1MldIRWdBSy1Md3daNmN3S3A4MVpUUHNsQW5ySUhxTQ?oc=5"
-  },
-  {
-   "date": "2026-11-09",
-   "cat": "shinkansen",
-   "title": "JR東海、「EX推しチャンス」サービスを開始",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9lMXkxeDNaTDN5NGwwd1JLM01uRzFocEYxbG1sV3NWTE96WktaUEFQUGk5TG02NUZ3YWtUTkFLMkVOMDVrMUh0Q1J1VmtDNVR1NWYxNHBkb2FSeWhiQmNrSm5qNzE2OEhFbWl0Ug?oc=5",
-   "src": "日本経済新聞",
-   "auto": true,
-   "added": "2026-11-12T07:50+09:00",
-   "g": "https://jr-central.co.jp/news/release/nws000001_00646.html"
-  },
-  {
-   "date": "2026-11-09",
-   "cat": "eki",
-   "title": "三島市の特産品「三島甘藷」が「ぴよりん」に！ JR名古屋駅などで15日から期間限定販売",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5ZRTI1UTJRWFJrX2l0b0R5MUZSZ2wzMk0tV3Z6aGxDNnoxdlFIWTE5OHU4QVVxTkZNcmFlM1hrZjdmd3F5ZmpHX2o0enl4QQ?oc=5",
-   "src": "静岡新聞DIGITAL",
-   "auto": true,
-   "added": "2026-11-12T07:50+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5ZRTI1UTJRWFJrX2l0b0R5MUZSZ2wzMk0tV3Z6aGxDNnoxdlFIWTE5OHU4QVVxTkZNcmFlM1hrZjdmd3F5ZmpHX2o0enl4QQ?oc=5"
   },
   {
    "date": "2026-10-02",
