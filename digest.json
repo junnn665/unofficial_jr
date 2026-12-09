@@ -1,8 +1,20 @@
 {
  "date": "2026-12-09",
- "generated": "2026-12-09T09:51+09:00",
+ "generated": "2026-12-09T21:57+09:00",
  "ai": false,
  "items": [
+  {
+   "text": "台湾、高速鉄道を追加購入",
+   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1sOXFoZFhqUWdJWGowRVhMUWd5QXFvOG9yMDA4SnJuZ1J5OEVpUUtQM1FyZTljMDAxQlN4VjV4MVFRVHJ4RTBDQXZSbFhUblpibkRReEl3ZUNvVUZ5NVZUSl9NZGZaLWlRSXBoSkhCN0VscXh5aWJ6c0NpbUJVSlU?oc=5",
+   "title": "台湾、高速鉄道を追加購入",
+   "n": 6
+  },
+  {
+   "text": "2027年1月 運行終了のドクターイエローが米原へ",
+   "g": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1qaHBpZlhXa2NTMXpLUXBGOThfeEJPU1ZRd0dBTU1BN0FkY1lhdWY2WVc0dU9fRFNSWV9NRlFCLWMydkx5QkN5OV9FRncwcjR2Q0p2elZpZk51MndKVWtF?oc=5",
+   "title": "2027年1月 運行終了のドクターイエローが米原へ",
+   "n": 5
+  },
   {
    "text": "地域の事業者と連携して、ウイスキーを発売します！ 282.6KB",
    "g": "https://jr-central.co.jp/news/release/nws000001_00673.html",
@@ -10,28 +22,16 @@
    "n": 4
   },
   {
-   "text": "2027年1月 運行終了のドクターイエローが米原へ",
-   "g": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1qaHBpZlhXa2NTMXpLUXBGOThfeEJPU1ZRd0dBTU1BN0FkY1lhdWY2WVc0dU9fRFNSWV9NRlFCLWMydkx5QkN5OV9FRncwcjR2Q0p2elZpZk51MndKVWtF?oc=5",
-   "title": "2027年1月 運行終了のドクターイエローが米原へ",
-   "n": 4
-  },
-  {
-   "text": "《京都旅の新たな拠点が誕生》JR東海が京都駅前に「マリオット」ブランドのホテルを開業！ 上質な空間と機能的な設備を兼ね備え、随所に鉄道を感じられる工夫も",
-   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9CMVBVREpfRUJJR2hndlp6MkNGWS10dUc2UEdPMVFRUUg1Nm94cTAyWHJQUG9aOVNhYlU3aWNTZXM2Zm5OTzh2aWZEUjZHeW9fc1RZdHFySG54VFMxeFc5ejktRWl3Rm5HSm9XQnlIenF5VWFlcE12SEpiVy1lQkE?oc=5",
-   "title": "《京都旅の新たな拠点が誕生》JR東海が京都駅前に「マリオット」ブランドのホテルを開業！ 上質な空間と機能的な設備を兼ね備え、随所に鉄道を感じられる工夫も",
+   "text": "「ドクターイエロー」静岡駅で公開 来月に引退",
+   "g": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ENFBCclJwVTlmeFR0WmVXcm9YWXNSOFNNVHNTbzd3aW9vQkdvQjZvRGUwQ0Z1bFNvaENXOXQzcUtDMlhiUUFCWGM2Z3RfRGxBNlotakxmNHBDVm5hakkzaHRKamc3ZFhlclNWTA?oc=5",
+   "title": "「ドクターイエロー」静岡駅で公開 来月に引退",
    "n": 3
   },
   {
-   "text": "JR東海、最後のドクターイエローを静岡駅で公開 1月に引退",
-   "g": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ENFBCclJwVTlmeFR0WmVXcm9YWXNSOFNNVHNTbzd3aW9vQkdvQjZvRGUwQ0Z1bFNvaENXOXQzcUtDMlhiUUFCWGM2Z3RfRGxBNlotakxmNHBDVm5hakkzaHRKamc3ZFhlclNWTA?oc=5",
-   "title": "JR東海、最後のドクターイエローを静岡駅で公開 1月に引退",
-   "n": 2
-  },
-  {
-   "text": "JR飯田線の鼎駅が100周年 取り壊し前に鼎中有志がイベント企画",
-   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1DUDU3RW0yeUljTEI4TDFMOTlTalVaTDg5WXNOb0pzRzJkeHctTW51OW1jcEhYbGJpRmNaczh0UzFiSklta3pjMjc0aWVpdmFObGdUUHVwcm5DLVdlNEQ5Uk1jYzdrYzlPMnc1NFBtSHBVci1PUXYwcUtUSzBwV0k?oc=5",
-   "title": "JR飯田線の鼎駅が100周年 取り壊し前に鼎中有志がイベント企画｜飯田経済新聞",
-   "n": 2
+   "text": "東海道新幹線で臨時列車を運行 JAL・ANAシステム障害で欠航・遅延受け",
+   "g": "https://news.google.com/rss/articles/CBMickFVX3lxTE5RcjhGX19hRVpvVkNQT1Z0cnVKLTJ1LXpLekEzdFJZdWlOSGV4UWREX25IVHd2bkpFYXNfblBnMTh1cGk1ZW5iTW9YM216MkF3ZXZGWjZXNHBITVNLUldCa2d2VVFMQjFJeHJSN2FhTTZiQQ?oc=5",
+   "title": "東海道新幹線で臨時列車を運行 JAL・ANAシステム障害で欠航・遅延受け",
+   "n": 3
   }
  ]
 }
