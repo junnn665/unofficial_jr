@@ -135,6 +135,19 @@ ol.route::before{content:"";position:absolute;left:9px;top:12px;bottom:12px;widt
 .pill.wait{color:var(--c-unko)}
 .pill.done{color:var(--c-shinkansen)}
 .pill.plan{color:var(--c-kaisha)}
+.co summary .wcnt{flex-basis:100%;padding-left:18px}
+.co-body{padding:0 14px 14px}
+.co-motto{background:var(--board,#111);color:#ffa21f;border-radius:8px;padding:12px 14px;text-align:center}
+.co-motto span{display:block;font-size:11px;letter-spacing:.2em;color:#9aa3ab}
+.co-motto p{margin:4px 0 0;font-family:"DotGothic16",var(--f-display);font-size:clamp(16px,4.6vw,20px);line-height:1.5;text-shadow:0 0 6px rgba(255,162,31,.6)}
+.co-note{font-size:13px;line-height:1.7;color:var(--muted);margin:8px 0 0}
+.co h5{font-family:var(--f-display);font-size:14px;margin:14px 0 4px;border-left:3px solid var(--c-kaisha);padding-left:8px}
+.co ol{margin:0;padding-left:1.6em;font-size:13.5px;line-height:1.7}
+.co ol li{margin:2px 0}
+.co-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin:0}
+.co-facts div{border:1px solid var(--line);border-radius:6px;padding:6px 8px}
+.co-facts dt{font-size:11px;color:var(--muted)}
+.co-facts dd{margin:0;font-size:13px;font-weight:700}
 .wgrp{border:1px solid var(--line);border-radius:10px;margin:0 0 8px;background:var(--surface)}
 .wgrp summary{cursor:pointer;list-style:none;display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;padding:11px 14px;min-height:44px}
 .wgrp summary::-webkit-details-marker{display:none}
@@ -392,7 +405,44 @@ function renderFin(){
     ${finChart()}
     <dl class="lsum">${FIN.points.map(x=>`<div><dt>${x.k}</dt><dd>${x.v}<span>${x.sub}</span></dd></div>`).join("")}</dl>
     <div class="links">${FIN.links.map(l=>`<a href="${l.u}" target="_blank" rel="noopener">${l.t} →</a>`).join("")}</div>
-    <p class="lnote">％は前年同期（前期）比、億円未満は切り捨て。JR東海が決算短信を発表すると、1時間以内にPDFから数字を読み取って表を書き換えます。決算・株価・人事のニュースも1時間ごとに集めています。</p>`;
+    <p class="lnote">％は前年同期（前期）比、億円未満は切り捨て。JR東海が決算短信を発表すると、1時間以内にPDFから数字を読み取って表を書き換えます。決算・株価・人事のニュースも1時間ごとに集めています。</p>
+    ${companyBlock()}`;
+}
+
+/* ===== 会社を知る（企業理念など。内容は公式資料などをもとに手で書いたもの） ===== */
+const COMPANIES = [
+  {id: "jrc", name: "JR東海", full: "東海旅客鉄道株式会社（Central Japan Railway Company）", open: true,
+   motto: "日本の大動脈と社会基盤の発展に貢献する", mottoLabel: "経営理念",
+   mottoNote: "2017年4月、会社発足30周年に合わせて改定。それまでは「健全な経営による世の中への貢献」「近代的で愛され親しまれ信頼されるサービスの提供」「明るくさわやかで活力のある社風の樹立」の3つでした。",
+   lists: [
+     ["行動指針", ["「安全」最優先の行動", "「信頼されるサービス」の実践", "「進化と飛躍」への挑戦", "「能力と技術」の更なる研鑽", "「規律ある一体感」の醸成"]],
+     ["安全綱領", ["安全は輸送業務の最大の使命である", "安全の確保は規程の遵守及び執務の厳正から始まり不断の修練によって築きあげられる", "確認の励行と連絡の徹底は安全の確保に最も大切である", "安全の確保のためには職責をこえて一致協力しなければならない", "疑わしいときは手落ちなく考えて最も安全と認められるみちを採らなければならない"]],
+     ["「ありたい姿」～30年後の未来に向けて～（2025年3月策定）", ["中央新幹線の東京〜大阪の全線開業で、大動脈を二重にし、東京・名古屋・大阪を結ぶ「日本中央回廊」をつくる", "すべての土台は「安全」", "「技術」を磨く：一層の安全、より良いサービス、スリムな体制、地球環境の保全", "主役は「人材」：社員の能力向上、働きやすい環境、変化に強い組織", "お客様・地域・株主・社員など、すべての関係者を大切にする経営"]],
+   ],
+   facts: [["設立", "1987年4月1日（国鉄の分割民営化）"], ["本社", "名古屋市中村区（JRセントラルタワーズ）"], ["資本金", "1,120億円"], ["社員数", "18,518名"], ["営業キロ", "1,970.8km"], ["駅・車両", "405駅・4,696両"], ["営業収益", "1兆6,632億円（2026年3月期）"]],
+   src: [["JR東海 会社概要", "https://company.jr-central.co.jp/company/outline/"], ["「ありたい姿」の策定について", "https://jr-central.co.jp/news/release/_pdf/nws000001_00070.pdf"], ["経営理念の改定（鉄道ぷれす）", "https://www.tetsudopress.com/tp-jr-central-20170207-2"]]},
+  {id: "jrck", name: "JRCK", full: "JR東海テクノクリエイト株式会社（Central JR TechnoCreate）",
+   motto: "ALL FOR SAFETY<br>すべてを安全へと導く", mottoLabel: "スローガン",
+   mottoNote: "JR東海グループの一員としての自覚と誇りを持ち、技術力と創造力で社会に貢献できる企業をめざしています。2025年10月1日、創立50周年を前に「東海交通機械」から今の社名に変わりました。",
+   lists: [
+     ["3つの強み", ["JR東海グループの一員として安全へ導く：在来線・新幹線・リニアの3世代の鉄道で、お客様の安全・快適を第一にJR東海の安全・安定輸送に貢献", "鉄道インフラを支える高い技術力：リニア・機械・車両の3分野を担う技術集団として、40年以上車両・機械の仕事を続けてきた", "業界の未来を担う：リニア中央新幹線の開業に携わり、「スーパー・メガリージョン」づくりの一翼を担う"]],
+     ["3つの事業部", ["車両事業部：新幹線（N700S など）や在来線（315系・HC85系など）の検査・修繕、リニア・鉄道館の保存車両の整備", "機械事業部：改札機・券売機・エレベーター・エスカレーター・ホーム可動柵、車両基地の設備の点検・据付", "リニア事業部：山梨リニア実験線の超電導リニア車両・地上コイル・機械設備の保守"]],
+   ],
+   facts: [["設立", "1976年3月4日（浜松交通機械として）"], ["本社", "名古屋市中村区名駅南"], ["社長", "伊藤 將利"], ["株主", "JR東海が88.4%（連結子会社）"], ["社員数", "1,270名（2026年9月）"], ["売上高", "317億6,800万円（2025年度）"]],
+   src: [["JRCK 採用特設サイト（マイナビ）", "https://job.mynavi.jp/conts/n/sp/26/108938_26ckk/"], ["JRCK 会社概要（マイナビ2027）", "https://job.mynavi.jp/27/pc/search/corp108938/outline.html"], ["社名変更（交通新聞）", "https://news.kotsu.co.jp/Contents/20250716/54bac6ea-c1b9-46cf-bce8-4e26fa27ad2e"], ["Wikipedia", "https://ja.wikipedia.org/wiki/JR%E6%9D%B1%E6%B5%B7%E3%83%86%E3%82%AF%E3%83%8E%E3%82%AF%E3%83%AA%E3%82%A8%E3%82%A4%E3%83%88"]]},
+];
+function companyBlock(){
+  return `<h4 class="lsec">会社を知る</h4>
+  ${COMPANIES.map(c => `<details class="wgrp co" ${c.open ? "open" : ""}><summary><b>${c.name}</b><span class="wcnt">${c.full}</span></summary>
+    <div class="co-body">
+      <div class="co-motto"><span>${c.mottoLabel}</span><p>${c.motto}</p></div>
+      <p class="co-note">${c.mottoNote}</p>
+      ${c.lists.map(([h, xs]) => `<h5>${h}</h5><ol>${xs.map(x => `<li>${x}</li>`).join("")}</ol>`).join("")}
+      <h5>会社のデータ</h5>
+      <dl class="co-facts">${c.facts.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join("")}</dl>
+      <div class="links">${c.src.map(([t, u]) => `<a href="${u}" target="_blank" rel="noopener">${t} →</a>`).join("")}</div>
+    </div></details>`).join("")}
+  <p class="lnote">理念やデータは2026年12月時点の公式資料・採用情報などから手でまとめたもので、自動更新はしません。</p>`;
 }
 
 /* ===== リニア工事マップ（縦の路線図。状況の色は linear.json と連動） ===== */

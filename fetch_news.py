@@ -70,23 +70,30 @@ def clean(text):
     text = html.unescape(text)
     return re.sub(r"\s+", " ", text).strip()
 
+SIZE_RE = re.compile(r"\s*[\(（]?\s*\d+(?:\.\d+)?\s*[KkMG]B\s*[\)）]?\s*$")   # 「532.6KB」などPDFのファイルサイズ
+
 def parse(page):
     found = []
     prev_end = 0
+    today = datetime.now(JST).date().isoformat()
     for m in LINK_RE.finditer(page):
         url = urljoin(LIST_URL, m.group(1))
         inner = clean(m.group(2))
-        # 日付はリンクの中、なければ直前の部分から探す
-        dm = DATE_RE.search(inner)
+        # 発表日は「リンクの先頭の日付」→「リンクの直前の日付」の順に探す。
+        # 見出しの中の日付（「12月18日開業」など）を発表日と取り違えないようにする
+        dm = re.match(r"\s*" + DATE_RE.pattern, inner)
         if not dm:
             before = page[max(prev_end, m.start() - 800):m.start()]
             dates = list(DATE_RE.finditer(clean(before)))
-            dm = dates[-1] if dates else None
+            dm = dates[-1] if dates else DATE_RE.search(inner)
         prev_end = m.end()
         if not dm:
             continue
         date = f"{int(dm.group(1)):04d}-{int(dm.group(2)):02d}-{int(dm.group(3)):02d}"
-        title = DATE_RE.sub("", inner).strip(" 　|・-")
+        if date > today:          # 未来の日付は発表日ではないので、今日の日付にする
+            date = today
+        title = re.sub(r"^\s*" + DATE_RE.pattern + r"\s*", "", inner)
+        title = SIZE_RE.sub("", title).strip(" 　|・-")
         if title:
             found.append({"date": date, "title": title, "url": url})
     return found
@@ -238,6 +245,10 @@ def main():
         except Exception as e:
             print(f"{name}を取得できませんでした:", e)
 
+    today = datetime.now(JST).date().isoformat()
+    for x in fresh:
+        if x["date"] > today:
+            x["date"] = today
     known = {x["url"] for x in data["items"]}
     titles = {norm(x["title"]) for x in data["items"]}
     added = []
