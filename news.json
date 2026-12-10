@@ -1,18 +1,7 @@
 {
- "updated": "2026-12-10T13:19+09:00",
- "checked": "2026-12-10T13:19+09:00",
+ "updated": "2026-12-10T19:42+09:00",
+ "checked": "2026-12-10T19:42+09:00",
  "items": [
-  {
-   "date": "2026-10-21",
-   "cat": "eki",
-   "title": "「コートヤード・バイ・マリオット新横浜駅」12月18日開業",
-   "summary": "",
-   "url": "https://jr-central.co.jp/news/release/nws000001_00624.html",
-   "src": "JR東海",
-   "auto": true,
-   "added": "2026-10-21T16:11+09:00",
-   "g": "https://jr-central.co.jp/news/release/nws000001_00624.html"
-  },
   {
    "date": "2026-12-10",
    "cat": "shinkansen",
@@ -146,6 +135,347 @@
    "g": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOR2U2LVRWVnNpTUtjaDRhNV91TEFSMUt0Q2VTMXBHNnlOeWMtb2pieWoxR2ROdWpKRHluNDdaQXUySGtuTV9CRF9DUnlIX3REQ3Z3MG02VG1iY1AydTJKajh3eUdmVG5yandsUGlFSUsyNk1wd2NhTWRjTnkyM3MyTGdfM0k4R3luSU9mNkxR?oc=5"
   },
   {
+   "date": "2026-12-10",
+   "cat": "zairai",
+   "title": "東海道本線 尾頭橋駅における停止位置不良（行き過ぎ）について",
+   "summary": "",
+   "url": "https://jr-central.co.jp/news/release/nws000001_00677.html",
+   "src": "JR東海",
+   "auto": true,
+   "added": "2026-12-10T19:42+09:00",
+   "g": "https://jr-central.co.jp/news/release/nws000001_00677.html"
+  },
+  {
+   "date": "2026-12-10",
+   "cat": "shinkansen",
+   "title": "２０２６年度 年末年始期間の指定席予約状況について",
+   "summary": "",
+   "url": "https://jr-central.co.jp/news/release/nws000001_00676.html",
+   "src": "JR東海",
+   "auto": true,
+   "added": "2026-12-10T19:42+09:00",
+   "g": "https://jr-central.co.jp/news/release/nws000001_00676.html"
+  },
+  {
+   "date": "2026-12-10",
+   "cat": "zairai",
+   "title": "JR東海「ひだ号」予約38%増 年末年始、指定席定着と観光人気で",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9mQ3lXcEJGV2NPY1VTb2VPVWRHZ0R5WUo0VHdJcXBZd1hINThLNjNwTE1lODRWY0Z2N1hTZGxwb0QzVm4tUm5sc2lMTjRzaXBDTmZGUER4NTlWQnRqWjFlbkFwZUtCTFR6c2I0Ug?oc=5",
+   "src": "日本経済新聞",
+   "auto": true,
+   "added": "2026-12-10T19:42+09:00",
+   "g": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9mQ3lXcEJGV2NPY1VTb2VPVWRHZ0R5WUo0VHdJcXBZd1hINThLNjNwTE1lODRWY0Z2N1hTZGxwb0QzVm4tUm5sc2lMTjRzaXBDTmZGUER4NTlWQnRqWjFlbkFwZUtCTFR6c2I0Ug?oc=5"
+  },
+  {
+   "date": "2026-12-10",
+   "cat": "shinkansen",
+   "title": "年末年始の東海道・山陽新幹線 下りピークは12/29（火）上りは1/3（日）の見込み 予約席数は前年比102% JR東海・西日本が予約状況発表 | MBSニュース | 関西の最新ニュースを分かりやすく。",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vQTk3U3RBaFlZUUd5RWJneXpRM3M0QTVSUlkwMnpRcHZ6eWVlNFFqRE1sZUdWRjV5WjZ6TDdZSHI1aG9fTGpKRVlPN2lFeHhmdHBrdmkxck44Zw?oc=5",
+   "src": "TBS NEWS DIG",
+   "auto": true,
+   "added": "2026-12-10T19:42+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vQTk3U3RBaFlZUUd5RWJneXpRM3M0QTVSUlkwMnpRcHZ6eWVlNFFqRE1sZUdWRjV5WjZ6TDdZSHI1aG9fTGpKRVlPN2lFeHhmdHBrdmkxck44Zw?oc=5"
+  },
+  {
+   "date": "2026-12-10",
+   "cat": "shinkansen",
+   "title": "JR東海が年末年始の新幹線予約状況を発表 期間中は全席指定、9日時点で約4割埋まる",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5UZGcwaThfdk1McURSSTBVRWRISUlHNUtnM2dLWGIwUlJSZXpIOVZ0VXJWWXRQSmdNRVBFVTFXZUxaZ1RVMm5BRjZiQQ?oc=5",
+   "src": "47NEWS",
+   "auto": true,
+   "added": "2026-12-10T19:42+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5UZGcwaThfdk1McURSSTBVRWRISUlHNUtnM2dLWGIwUlJSZXpIOVZ0VXJWWXRQSmdNRVBFVTFXZUxaZ1RVMm5BRjZiQQ?oc=5"
+  },
+  {
+   "date": "2026-12-10",
+   "cat": "linear",
+   "title": "リニア掘削｢たった25%｣で2040年代開業などありえない…川勝知事をもアンチにしたJR東海の｢傲慢な態度｣",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBWMHVNMXg0cEVHaFFHVW9SV0ZJcTNrcDVqaEdNV004X1FuUHBZelJJWmdYYXBTVkk2d2dxWnE4WElGcUpMUkI2Q3J3Z2hzOUhpMzFFRUV4X2VQc1dwUUJqOTFKbm9xak5TeDltcWMzSjB1WFBudFRUOVdzOENfY0U?oc=5",
+   "src": "Yahoo!ニュース",
+   "auto": true,
+   "added": "2026-12-10T19:42+09:00",
+   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBWMHVNMXg0cEVHaFFHVW9SV0ZJcTNrcDVqaEdNV004X1FuUHBZelJJWmdYYXBTVkk2d2dxWnE4WElGcUpMUkI2Q3J3Z2hzOUhpMzFFRUV4X2VQc1dwUUJqOTFKbm9xak5TeDltcWMzSjB1WFBudFRUOVdzOENfY0U?oc=5"
+  },
+  {
+   "date": "2026-12-10",
+   "cat": "zairai",
+   "title": "限定・先行商品がそろう増床リニューアル！JR東海リテイリング・プラス「PLUSTA新大阪幹線中央改札内」",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1LeFRaVC10aU5nQVdTOU05eGFmTmpycS1LdUIxV3NHOUpIaWZwY215UjhvUWRpQkhiMndfb2tQU29BeDVGSkE?oc=5",
+   "src": "Dtimes",
+   "auto": true,
+   "added": "2026-12-10T19:42+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1LeFRaVC10aU5nQVdTOU05eGFmTmpycS1LdUIxV3NHOUpIaWZwY215UjhvUWRpQkhiMndfb2tQU29BeDVGSkE?oc=5"
+  },
+  {
+   "date": "2026-12-10",
+   "cat": "unko",
+   "title": "JR東海の運転士が15秒居眠りし列車オーバーラン 名古屋・尾頭橋駅、7分遅れ",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE81QW9rNXhrbktNeHQyREZQOEQxcGNjTmJ1NktWZjJkcFZEc2pTdmZ0b1VIa3FtbDBsM0lIVWExb0ZoOWdzN2tNaXExNGJHbjhKNDhEXw?oc=5",
+   "src": "中日新聞Web",
+   "auto": true,
+   "added": "2026-12-10T19:42+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE81QW9rNXhrbktNeHQyREZQOEQxcGNjTmJ1NktWZjJkcFZEc2pTdmZ0b1VIa3FtbDBsM0lIVWExb0ZoOWdzN2tNaXExNGJHbjhKNDhEXw?oc=5"
+  },
+  {
+   "date": "2026-12-10",
+   "cat": "shinkansen",
+   "title": "年末年始の東海道・山陽新幹線 下りピークは12/29（火）上りは1/3（日）の見込み 予約席数は前年比102% JR東海・西日本が予約状況発表",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ja2s2cTYydWUxRVRiNVVkbVB1RHZsZkpQczNQTGJ5bThYWVB3bjRXRUdPck1saTBYdTNUekFMNHMyODJPSFZkUk5iV3dMVjlNY2xfQndpVW1uYzZlV3RJQTZHUHBIRTBnMllrYzQ5N0VSU3Ytbk5RRVJVWWRhSWs?oc=5",
+   "src": "Yahoo!ニュース",
+   "auto": true,
+   "added": "2026-12-10T19:42+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vQTk3U3RBaFlZUUd5RWJneXpRM3M0QTVSUlkwMnpRcHZ6eWVlNFFqRE1sZUdWRjV5WjZ6TDdZSHI1aG9fTGpKRVlPN2lFeHhmdHBrdmkxck44Zw?oc=5"
+  },
+  {
+   "date": "2026-12-10",
+   "cat": "shinkansen",
+   "title": "【速報】新幹線「のぞみ」など この冬の年末年始の予約状況を公表 下りピークは12月29日(火) 上りピークは1月3日(日) 帰省ラッシュとUターンラッシュ",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5adk14X21rdkNveXRaay01X0hNbjdBQVdwQmNzSGNMZmUxVGhRRGVsVVoxOEVVNUo0YmF3YkQtVVA3RkJKOWVJTGdjQ3k3c011TmVYb2hMWHdTd0dSa0h3WEQ1TGZ3amZMSC0xN3J3?oc=5",
+   "src": "au Webポータル",
+   "auto": true,
+   "added": "2026-12-10T19:42+09:00",
+   "g": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5adk14X21rdkNveXRaay01X0hNbjdBQVdwQmNzSGNMZmUxVGhRRGVsVVoxOEVVNUo0YmF3YkQtVVA3RkJKOWVJTGdjQ3k3c011TmVYb2hMWHdTd0dSa0h3WEQ1TGZ3amZMSC0xN3J3?oc=5"
+  },
+  {
+   "date": "2026-12-10",
+   "cat": "shinkansen",
+   "title": "年末年始の新幹線予約ピーク 下り１２月２９日（火） 上り１月３日（日）",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE00ZzJaZG5obThfNGJzT2hManF6UVpUSUdpcE9fS21kQlUxc0dBMGJndWZIcm8ySUw2RTROR09XSTZZZlVkRE0wVl9wNkFybGV4SzJ4TzM2SlpTeFhPZGFN0gFkQVVfeXFMTnJic3ZHX3NNeTBFT3dVaGJGLWxJRldKWGVFZlRNTnFkRDdBbWhXa3VEd013OEM0ZnFDMU5Xck9nTG1jenVYMG53OW16V0FmUVJpN0FzM01CaE5GNmRDYnF5cklBSQ?oc=5",
+   "src": "Infoseek",
+   "auto": true,
+   "added": "2026-12-10T19:42+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE00ZzJaZG5obThfNGJzT2hManF6UVpUSUdpcE9fS21kQlUxc0dBMGJndWZIcm8ySUw2RTROR09XSTZZZlVkRE0wVl9wNkFybGV4SzJ4TzM2SlpTeFhPZGFN0gFkQVVfeXFMTnJic3ZHX3NNeTBFT3dVaGJGLWxJRldKWGVFZlRNTnFkRDdBbWhXa3VEd013OEM0ZnFDMU5Xck9nTG1jenVYMG53OW16V0FmUVJpN0FzM01CaE5GNmRDYnF5cklBSQ?oc=5"
+  },
+  {
+   "date": "2026-12-10",
+   "cat": "shinkansen",
+   "title": "東海道新幹線「のぞみ」 - JR6社、年末年始の予約は微増 下り29日、上り1月3日に集中 - 写真・画像(1/1)",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBMUi03OVhubzZ5cjVDTXF1WDkzMk9jZFJrZGxybzd5ZnNvWTlGaDl3ajNJSmJBQ3h0Ul9NZ1kxellHTTQ2SkxyY2tWeFFLMFRiZF91cWhMZw?oc=5",
+   "src": "西日本新聞me",
+   "auto": true,
+   "added": "2026-12-10T19:42+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBMUi03OVhubzZ5cjVDTXF1WDkzMk9jZFJrZGxybzd5ZnNvWTlGaDl3ajNJSmJBQ3h0Ul9NZ1kxellHTTQ2SkxyY2tWeFFLMFRiZF91cWhMZw?oc=5"
+  },
+  {
+   "date": "2026-12-10",
+   "cat": "shinkansen",
+   "title": "東海道新幹線ホームのミル挽き珈琲©の「あの紙コップ」が、こだわりの「陶器製カップ」になって新登場！",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1fc3hweXJlOGwwVVdyWUxKODR1R0hQaXdmNlFhblhVT25NY2dTVUp0djlUQ1k3VTVQNTBVekhPb3VmaEZacUN0T3otc1FadFhmWFAwTWN1eGV6bnJlNHc?oc=5",
+   "src": "新潟日報",
+   "auto": true,
+   "added": "2026-12-10T19:42+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1fc3hweXJlOGwwVVdyWUxKODR1R0hQaXdmNlFhblhVT25NY2dTVUp0djlUQ1k3VTVQNTBVekhPb3VmaEZacUN0T3otc1FadFhmWFAwTWN1eGV6bnJlNHc?oc=5"
+  },
+  {
+   "date": "2026-12-10",
+   "cat": "shinkansen",
+   "title": "東京駅に0～6歳向けの無料あそび場、12月17日から7日間 東海道新幹線の利用者が対象",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5uTW9Zb19aZnA5cTZYX0RRbWpJQXkyaVViOGVCbjVzd2c4LWk4VnJsU25xbFhEWVRyN1pHNUpvNF9xSE1kZUwxTDVON2w4Um12X211aDZYRTktbGFVSldnUmo3Q1hiRHRFU19LTWNn?oc=5",
+   "src": "au Webポータル",
+   "auto": true,
+   "added": "2026-12-10T19:42+09:00",
+   "g": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5uTW9Zb19aZnA5cTZYX0RRbWpJQXkyaVViOGVCbjVzd2c4LWk4VnJsU25xbFhEWVRyN1pHNUpvNF9xSE1kZUwxTDVON2w4Um12X211aDZYRTktbGFVSldnUmo3Q1hiRHRFU19LTWNn?oc=5"
+  },
+  {
+   "date": "2026-12-10",
+   "cat": "shinkansen",
+   "title": "年末年始期間の東海道新幹線 ピークは下りは29日 上りは3日",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NeXZnM2RMbTlVWW13V3pOREg0SFJiend2MFZleERZUXMxX2NIWGFKakpOWnp6dWR2cDltaldUNnV3aUdhVTA4X3UxR3hsNU5aQkVEWVgyX01jbDdQM240?oc=5",
+   "src": "NHKニュース",
+   "auto": true,
+   "added": "2026-12-10T19:42+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NeXZnM2RMbTlVWW13V3pOREg0SFJiend2MFZleERZUXMxX2NIWGFKakpOWnp6dWR2cDltaldUNnV3aUdhVTA4X3UxR3hsNU5aQkVEWVgyX01jbDdQM240?oc=5"
+  },
+  {
+   "date": "2026-12-10",
+   "cat": "shinkansen",
+   "title": "年末年始の新幹線予約状況を発表 「早めの予約とピーク避けた利用を」JR各社（テレビ朝日系（ANN））",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBxeEVuWnE4MHh4eDZLSlAwN2gtVHlVVnU2bFlWNTI3QjBEdzd4Q1lucWtaZ2hGeWpkczNCcWY0blYyeWszTFVTck5KN2l2bDduelZKVEtoU0lMLTgzSmp4Z3VubTdYZ1RIdGtkOTlPVk0xMDVHZWlzT2FXN1c3eWc?oc=5",
+   "src": "Yahoo!ニュース",
+   "auto": true,
+   "added": "2026-12-10T19:42+09:00",
+   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBxeEVuWnE4MHh4eDZLSlAwN2gtVHlVVnU2bFlWNTI3QjBEdzd4Q1lucWtaZ2hGeWpkczNCcWY0blYyeWszTFVTck5KN2l2bDduelZKVEtoU0lMLTgzSmp4Z3VubTdYZ1RIdGtkOTlPVk0xMDVHZWlzT2FXN1c3eWc?oc=5"
+  },
+  {
+   "date": "2026-12-10",
+   "cat": "shinkansen",
+   "title": "年末年始の新幹線予約状況を発表 「早めの予約とピーク避けた利用を」JR各社",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1jcGNvUzA2aDBkdDdYbi1qV082Nzd3TEZGQjE2WG1EejVHaWpfNjJJLUo3WHcyTFpmYkpOUG5BWnR3M1Q4ZzBUcTg5R3J5elA4eWEySVFTZHlGTjd6eW1xdWJ1dGtlamZLZHl5c2gzY3lNUQ?oc=5",
+   "src": "テレ朝NEWS",
+   "auto": true,
+   "added": "2026-12-10T19:42+09:00",
+   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBxeEVuWnE4MHh4eDZLSlAwN2gtVHlVVnU2bFlWNTI3QjBEdzd4Q1lucWtaZ2hGeWpkczNCcWY0blYyeWszTFVTck5KN2l2bDduelZKVEtoU0lMLTgzSmp4Z3VubTdYZ1RIdGtkOTlPVk0xMDVHZWlzT2FXN1c3eWc?oc=5"
+  },
+  {
+   "date": "2026-12-10",
+   "cat": "shinkansen",
+   "title": "年末年始 新幹線の予約状況と高速道路の渋滞予想は",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5rTnV4QzMtdFk4M2dHQkN1UUUxYmVJb3EyRlhnb3BYRzRmZXNsVEotVWE2SmkxdzhfaXBMd2VyMmxJR1ZUdnh2MWxsNjkzLTdiYWEzdzlsd0drVjNPYTBN?oc=5",
+   "src": "NHKニュース",
+   "auto": true,
+   "added": "2026-12-10T19:42+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5rTnV4QzMtdFk4M2dHQkN1UUUxYmVJb3EyRlhnb3BYRzRmZXNsVEotVWE2SmkxdzhfaXBMd2VyMmxJR1ZUdnh2MWxsNjkzLTdiYWEzdzlsd0drVjNPYTBN?oc=5"
+  },
+  {
+   "date": "2026-12-10",
+   "cat": "shinkansen",
+   "title": "【2026-27 年末年始】混雑ピークはいつ？ JR5社、新幹線指定席の予約状況発表",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBKMFVwbWZhb3k1R2luS21VV3hkNnd0eThwOVozWWZhbGJlMGdhdnlxdDVBWVVobEt5VTZPXzBrS1lnMENmNTNzSTdsak9xZw?oc=5",
+   "src": "レイルラボ",
+   "auto": true,
+   "added": "2026-12-10T19:42+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBKMFVwbWZhb3k1R2luS21VV3hkNnd0eThwOVozWWZhbGJlMGdhdnlxdDVBWVVobEt5VTZPXzBrS1lnMENmNTNzSTdsak9xZw?oc=5"
+  },
+  {
+   "date": "2026-12-10",
+   "cat": "shinkansen",
+   "title": "【三島駅南口の未来】 毎日3万1,000人が利用＆東海道新幹線17駅中『第8位』！",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE91VEQ3TVQ5a1Qtd05zNFFxZEV1WTJ0MDViOWt5WVFLWHViWWxENFg0QzljZ25lV01sUW5fVVFSRUZybEUyRUtIMWNTeEs5Z1BhVHlzVXB5T3BUT0R4VUE?oc=5",
+   "src": "選挙ドットコム",
+   "auto": true,
+   "added": "2026-12-10T19:42+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE91VEQ3TVQ5a1Qtd05zNFFxZEV1WTJ0MDViOWt5WVFLWHViWWxENFg0QzljZ25lV01sUW5fVVFSRUZybEUyRUtIMWNTeEs5Z1BhVHlzVXB5T3BUT0R4VUE?oc=5"
+  },
+  {
+   "date": "2026-12-10",
+   "cat": "shinkansen",
+   "title": "年末年始の新幹線 ピークは下り12月29日・30日 上り1月2日・3日の見込み すでにほぼ満席の時間帯も JR各社発表",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9aRnhaU2ltYzZzZG81OEdfRGE1S2dFNHZvZDFnbThmUVllRDdOMl9iaC1zTkhqTDdsWFRXN2Q5SnI1dkEzQ0ZPUEhyOENITnhCcUtFMXg1Sy1WRUN3ZUlqM0ozN28yQ3FkX3Z2N0FR?oc=5",
+   "src": "au Webポータル",
+   "auto": true,
+   "added": "2026-12-10T19:42+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NeXZnM2RMbTlVWW13V3pOREg0SFJiend2MFZleERZUXMxX2NIWGFKakpOWnp6dWR2cDltaldUNnV3aUdhVTA4X3UxR3hsNU5aQkVEWVgyX01jbDdQM240?oc=5"
+  },
+  {
+   "date": "2026-12-10",
+   "cat": "shinkansen",
+   "title": "「新幹線はお断り」が変わる？ 地元メリット薄い西九州新幹線“佐賀問題”知事選の結果が今後を左右か",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1QVUlIYy1jcUZZdjBCbE41Z0hKeFNRQThWVUg3VUpmeWJuOEhvcUVUS09sSUktM2lhWm8zOHJyT1dGNjNZY0FEaEVtOA?oc=5",
+   "src": "乗りものニュース",
+   "auto": true,
+   "added": "2026-12-10T19:42+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA2OVkyb0s0ZERzb2VHMHc0UGxYdnJRbm1waXlxOTVObGZyUUNYVlhuN083aUlLU2JxR3VNY1VEbkJVN1FrYkk5Rzl3?oc=5"
+  },
+  {
+   "date": "2026-12-10",
+   "cat": "other",
+   "title": "JR6社、年末年始の予約は微増 下り29日、上り1月3日に集中",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB4bnFkcFU5MDJfMWhneS1vYVJFbDZSa0lpZFMyV19OaGdsR2djVFhkXzlRVDVPX0hvSW5iSzJCTWQ1dElqLVlHazZqMi1hZw?oc=5",
+   "src": "NEWSjp",
+   "auto": true,
+   "added": "2026-12-10T19:42+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBMUi03OVhubzZ5cjVDTXF1WDkzMk9jZFJrZGxybzd5ZnNvWTlGaDl3ajNJSmJBQ3h0Ul9NZ1kxellHTTQ2SkxyY2tWeFFLMFRiZF91cWhMZw?oc=5"
+  },
+  {
+   "date": "2026-12-10",
+   "cat": "other",
+   "title": "ＪＲ６社、年末年始の予約は微増",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBNLVB4TjQ1eEtpZEx2MDRYUkNqSkZNM0hVVlc0Ymt0SnBrbjdyZG1yWE12Vm9yay1Sem13VjYxc1JRVFVBdDRibEYwWWtMVW9VdkwzTjh3cV9qTlFSZlpib0VycE9HaEFHRExGY0dsRXdCYUhubWo4?oc=5",
+   "src": "デイリースポーツ",
+   "auto": true,
+   "added": "2026-12-10T19:42+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBMUi03OVhubzZ5cjVDTXF1WDkzMk9jZFJrZGxybzd5ZnNvWTlGaDl3ajNJSmJBQ3h0Ul9NZ1kxellHTTQ2SkxyY2tWeFFLMFRiZF91cWhMZw?oc=5"
+  },
+  {
+   "date": "2026-12-10",
+   "cat": "event",
+   "title": "若桜鉄道 1日フリー乗車券 割引キャンペーン（2026年12月12日～）",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBEbUljNzE1dUlwd1ViUmVSX1ZGNHBIbDdGVzdtLThaN09Ra0NFeF9PSERuYTE4QU9MS1dXeUNqd0lJRF8xdks2emNOU3E?oc=5",
+   "src": "Tetsudo.com（鉄道コム）",
+   "auto": true,
+   "added": "2026-12-10T19:42+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBEbUljNzE1dUlwd1ViUmVSX1ZGNHBIbDdGVzdtLThaN09Ra0NFeF9PSERuYTE4QU9MS1dXeUNqd0lJRF8xdks2emNOU3E?oc=5"
+  },
+  {
+   "date": "2026-12-10",
+   "cat": "event",
+   "title": "『資さんうどん』JR名古屋駅の1番線で11日から期間限定イベント 1月には名古屋市熱田区に東海地方1号店がオープン",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5EUDJ4emdMRE5QbVFtMHlBaXBDQmNhNHlVa2lrSXljLVJPTmlHaGhUSkZsR3J6WDFGd29tSnlkZmZLcTJ5ZEZHbTFaemYyVnluZmQtZVhyTUg5eEl1OUhwZ3J4M0prTU9RT01IYkFCN2drZ29wUWYwT0FwYmgxNm8?oc=5",
+   "src": "Yahoo!ニュース",
+   "auto": true,
+   "added": "2026-12-10T19:42+09:00",
+   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5EUDJ4emdMRE5QbVFtMHlBaXBDQmNhNHlVa2lrSXljLVJPTmlHaGhUSkZsR3J6WDFGd29tSnlkZmZLcTJ5ZEZHbTFaemYyVnluZmQtZVhyTUg5eEl1OUhwZ3J4M0prTU9RT01IYkFCN2drZ29wUWYwT0FwYmgxNm8?oc=5"
+  },
+  {
+   "date": "2026-12-10",
+   "cat": "linear",
+   "title": "リニア掘削｢たった25%｣で2040年代開業などありえない…川勝知事をもアンチにしたJR東海の｢傲慢な態度｣｜Infoseekニュース",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBzYm55X29BN0ZBUFJtaVlLOUZlWXdIRWlTRk9fZy1SVlBqOEIzMTdPQWJJZnF1YndGazlkNXBPM1Btd3VQdW9lTmpWaV9NZzRlQUQ3YjZWQnN0ZEVkcDlkSUhIcw?oc=5",
+   "src": "Infoseek",
+   "auto": true,
+   "added": "2026-12-10T19:42+09:00",
+   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBWMHVNMXg0cEVHaFFHVW9SV0ZJcTNrcDVqaEdNV004X1FuUHBZelJJWmdYYXBTVkk2d2dxWnE4WElGcUpMUkI2Q3J3Z2hzOUhpMzFFRUV4X2VQc1dwUUJqOTFKbm9xak5TeDltcWMzSjB1WFBudFRUOVdzOENfY0U?oc=5"
+  },
+  {
+   "date": "2026-12-10",
+   "cat": "zairai",
+   "title": "JR東海、 29年春 飯田・身延線に観光列車投入",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBiVGhNZWc1eUktY0h1eWZlX0tyTlpkMldBZllaazRxb2tzRkhCYTRaMjJrN3NWeGtWR0EtejI3VmUzOEFOM2NPSlJaVktwUlhWaFV2UDdEZWNYeFQ1czV6c1o5S054QU45M0h0QjlIaUVwbDRjR2dURnk3bw?oc=5",
+   "src": "日刊工業新聞",
+   "auto": true,
+   "added": "2026-12-10T19:42+09:00",
+   "g": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBiVGhNZWc1eUktY0h1eWZlX0tyTlpkMldBZllaazRxb2tzRkhCYTRaMjJrN3NWeGtWR0EtejI3VmUzOEFOM2NPSlJaVktwUlhWaFV2UDdEZWNYeFQ1czV6c1o5S054QU45M0h0QjlIaUVwbDRjR2dURnk3bw?oc=5"
+  },
+  {
+   "date": "2026-12-10",
+   "cat": "eki",
+   "title": "博多南駅前ビル 500系・ドクターイエローパネル展（2026年12月23日～）",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE14VzU1T1dDNFNyLXJpaloyaGFMV09vb3N5SFpMZlhLMVR1dUNfb19xWW9QMFh4VnFyOUhkSFlmUnRkM2E0dzctbUM2QUc?oc=5",
+   "src": "Tetsudo.com（鉄道コム）",
+   "auto": true,
+   "added": "2026-12-10T19:42+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Fa25MdnlHazN3ZWJabDNDY20wWWMzOFFCb1c4U2ZWVHFIeU4zZTVacmpEZ2V0bjMtMTkzSUxPOWJ6NnFfclJGSnB0MldJZm5nbHFxdXFrOUFaV1VuWDZJMXdJVjBXME1s?oc=5"
+  },
+  {
+   "date": "2026-12-10",
+   "cat": "other",
+   "title": "ドクターイエロー 途切れぬシャッター音 姫路「最終」停車 ファンら鈴なり ／兵庫",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5aRW1Tb09LejZ0eW1IM3IwcUZKalNURnUxZmRfdU1pc3dlTHRudFF2M3dsRHFQZzV5cXMxWHlQQkMteE1qZ3RVMVEwb2QyM3VqbHZMSnRueFByOWo4ekp2dEl2YmtGV0Vw?oc=5",
+   "src": "毎日新聞",
+   "auto": true,
+   "added": "2026-12-10T19:42+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5aRW1Tb09LejZ0eW1IM3IwcUZKalNURnUxZmRfdU1pc3dlTHRudFF2M3dsRHFQZzV5cXMxWHlQQkMteE1qZ3RVMVEwb2QyM3VqbHZMSnRueFByOWo4ekp2dEl2YmtGV0Vw?oc=5"
+  },
+  {
+   "date": "2026-12-10",
+   "cat": "eki",
+   "title": "博多南駅前ビル 500系・ドクターイエローパネル展",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1wUkpzcWVZLTNKVnVHdERpRlBpRjYyWlQxZVVOV2k3X2EzbC1LVlExZEVUSGF3YmxSRUhPUnlpSXBaekxZMTcwRmM2a1I5U2xGNTRpa240b25WS1RlSFQ5U1lXa1Z2YUZSbjZoRjQ4U1dqWnA4Yzh0OVk0UlBYUdIBgwFBVV95cUxOUDA3QVhfLTJfY29pTTRxNk1Yc0Zqb3EzanpFUEdTTGV1RjdaXzA5WjlQME95RkdOQTZhVEk5TlhDM0NucHNLRnNkNFc2d18wcHZEb1ZxamhNSkFRYmFYdHdERURpb1ZoaFAxY2dNalBOdy15dnNlX2hsZmg4cU9YdDctWQ?oc=5",
+   "src": "ｄメニューニュース",
+   "auto": true,
+   "added": "2026-12-10T19:42+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Fa25MdnlHazN3ZWJabDNDY20wWWMzOFFCb1c4U2ZWVHFIeU4zZTVacmpEZ2V0bjMtMTkzSUxPOWJ6NnFfclJGSnB0MldJZm5nbHFxdXFrOUFaV1VuWDZJMXdJVjBXME1s?oc=5"
+  },
+  {
    "date": "2026-12-09",
    "cat": "kaisha",
    "title": "開業時期の早期明確化を 阿部知事がJR東海社長と会談 県内工区の工期堅持も要請",
@@ -165,7 +495,7 @@
    "src": "遊都総研",
    "auto": true,
    "added": "2026-12-09T09:51+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9sTVRKRHg3c2ZwQ1k4Zi15RnJUOHdoUmY0Uy1JQkhaSjhXSWs4S3JPUE0xUWN6ZEEtUWRFWmFEdE5CYk5hT1R5MFZpRTRUdGJOeEhteXJfcm1FcWxqZlln?oc=5"
+   "g": "https://jr-central.co.jp/news/release/nws000001_00673.html"
   },
   {
    "date": "2026-12-09",
@@ -762,6 +1092,50 @@
    "g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Fa25MdnlHazN3ZWJabDNDY20wWWMzOFFCb1c4U2ZWVHFIeU4zZTVacmpEZ2V0bjMtMTkzSUxPOWJ6NnFfclJGSnB0MldJZm5nbHFxdXFrOUFaV1VuWDZJMXdJVjBXME1s?oc=5"
   },
   {
+   "date": "2026-12-09",
+   "cat": "shinkansen",
+   "title": "システム障害復旧も欠航など影響続く 羽田空港など複数の空港で JR東海は新幹線の臨時便運行 110便以上が欠航…「アマデウス」搭乗システムに障害｜Infoseekニュース",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qdWc1Zy1xWWlWLURfRmpVUktreld5VWZyaktuTnIzeXVpeXBJT09fTXNwSGlGeDVYZzlLc25zZFBSa1RMNzRWV051dm5sQmJKSlBFcVpWOFFFNU5Z?oc=5",
+   "src": "Infoseek",
+   "auto": true,
+   "added": "2026-12-10T19:42+09:00",
+   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5meVZ0R250bk10TF9MQWJwbTMtMVl3aVEwcVI3eklwVjM4M1RPeUcxcnNoelVFVWFXRE9hYmZxd3Nqd0xwRVl6N19UMEQ1eUJKcVgzT0p4RmxSRGE0REFFRXJ3ZDB4X3VUY1Z1aXBuRk44SVlNd3czOXlrWk9mNWs?oc=5"
+  },
+  {
+   "date": "2026-12-09",
+   "cat": "shinkansen",
+   "title": "【情報まとめ】日本航空のシステムが復旧 116便が欠航など運航への影響は続く 搭乗手続きのシステム不具合 羽田や成田、関西など複数空港で確認 JR東海は東海道新幹線の臨時列車を運行（テレビ朝日系（ANN））",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zYnVYMWx5TnJYd2pFR1pJdE94VFF2VEJfc2ZfWlZqMUx3cWVGRk1BYnVkczlaRjQtMEg4eDJrMjYwcjhydFZmbGRNMm9sRzFLbGYyUWIzdGE1YmxqX1VxSE9KQ3BFWmxnNE9zb0V6TmdPWm93WkQtLUhnaU82Y00?oc=5",
+   "src": "Yahoo!ニュース",
+   "auto": true,
+   "added": "2026-12-10T19:42+09:00",
+   "g": "https://news.google.com/rss/articles/CBMickFVX3lxTE5YbkgtbGdJZ1pBOFh1dWt3Nnc5SzV2bFlCdHJiTjV1SE84dElYOXQxVi1Ja1FCSW5WLTVGcWdwcTliOUZVVVBqc1IzX19tc2FyYU5QbDZneUFBRlBxYTFacWtqc0tVbUdiM0tTRjhobWo3QQ?oc=5"
+  },
+  {
+   "date": "2026-12-09",
+   "cat": "shinkansen",
+   "title": "東海道・山陽新幹線に臨時列車 システム障害による航空便欠航など受け（日テレNEWS NNN）",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1sQmR6Q2RlT1ZzWHJlOUNJQUxUalFqdmtOOW80Y2lINTVHcFBYdG56OXdJeG5tYkc4UFZIbzhGYmsyb01wQW5oV2t0RGRBSUdGNU9VcldBMmsyZDlDUi1aRWd1ZTFveFNIN1hMc0Z0djVxWnhUVDhiRVVzbzFhYjA?oc=5",
+   "src": "Yahoo!ニュース",
+   "auto": true,
+   "added": "2026-12-10T19:42+09:00",
+   "g": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5qMUg1RXlnVnFkb1FLb3VMeGh1akVKR25FeUlMY0UtYmJKN3BTbzV0Y1Rqa0tSdnVXbHpjUFhicjZrcmZPcHRNQ3NZbC04a3JSZmQ3SlFWclRiQU9RZm9LMXFrXzVHYjZoTWZ5dlhwT3VFOGlSNnUtNEJQYUU?oc=5"
+  },
+  {
+   "date": "2026-12-09",
+   "cat": "other",
+   "title": "ありがとうドクターイエロー ファンが大勢集まる（BBCびわ湖放送）",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVzlBdnRGc2REc1JQMlVmLXN0d0FHWGE2bFozU1FEUlExRXY3aG5sQzBOaXRyRGhfRWhLX2p6d2gybHpaWlpSOE56SXFaY2NsRkFCYmVab0VsWFJNVkJKYi05cTFWeVVaajhvdDgwUWlIcVBPRTktYWo4UXV1Q2ZERWRDVTZQU3VINEVGSHp3?oc=5",
+   "src": "Yahoo!ニュース",
+   "auto": true,
+   "added": "2026-12-10T19:42+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Fa25MdnlHazN3ZWJabDNDY20wWWMzOFFCb1c4U2ZWVHFIeU4zZTVacmpEZ2V0bjMtMTkzSUxPOWJ6NnFfclJGSnB0MldJZm5nbHFxdXFrOUFaV1VuWDZJMXdJVjBXME1s?oc=5"
+  },
+  {
    "date": "2026-12-08",
    "cat": "eki",
    "title": "名古屋・吹上駅近くの賃貸マンションを取得 JR東海不動産",
@@ -1211,6 +1585,28 @@
    "auto": true,
    "added": "2026-12-10T13:19+09:00",
    "g": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB6VnE5ckw4eXBTdDFCcWljeURZN1hLdU83UTVjbmNhWG5ia0MwSWhWczVNQVl1MFllUGNiREd2NHFraGd3WmxoZHJZR084cFF6M0EtMllaUDRUUTRvWHcw?oc=5"
+  },
+  {
+   "date": "2026-12-08",
+   "cat": "other",
+   "title": "【JR東海】373系改造の特別列車で既存運用はどうなる？",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE84c0hJZzBJeUV2WnNDNm9veDV5bXRSMHJ2andnaWp2Y3J1NVhlM2x1WDJwYlJ4VTBkZ1JocWw1c212TndPYzVscDRfT2UxUQ?oc=5",
+   "src": "Kumoyuni45",
+   "auto": true,
+   "added": "2026-12-10T19:42+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE84c0hJZzBJeUV2WnNDNm9veDV5bXRSMHJ2andnaWp2Y3J1NVhlM2x1WDJwYlJ4VTBkZ1JocWw1c212TndPYzVscDRfT2UxUQ?oc=5"
+  },
+  {
+   "date": "2026-12-08",
+   "cat": "zairai",
+   "title": "全長384kmのJR本線に「新駅」検討へ 実現すれば「日本最大級の商業リゾート」へのアクセスが改善（乗りものニュース）",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9GR0NFdm11YnFoS19iTy1EY19LZm9qcG15YXk3Q0FRTlNwOWNzNUE1V1M5ejBzRUh6a0tNbjhqcGpoempzUVZEbjFjeUJ6c1hrX0RXYmVtcVJmTXlzV2MwdVdGQnRrdjlHRDZkZkpCMTdoRmV2bFdyV2loZEtuODA?oc=5",
+   "src": "Yahoo!ニュース",
+   "auto": true,
+   "added": "2026-12-10T19:42+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9vQ2pLVjZYTWRTWjVjWVh5NkdzUkhBd29oa0N2TnpNbjFtNEtrTHQzOHg1RVd1TXJfNHI2dVhuQmk2WjdfZ2JtYXVR?oc=5"
   },
   {
    "date": "2026-12-07",
@@ -15543,7 +15939,7 @@
    "src": "Yahoo!ニュース",
    "auto": true,
    "added": "2026-11-13T18:45+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE16dXNsSkluaHQ0UEZLVUtVdHF3VmEzQTVVOTgtMnpMMG85QWNfM0FHLUFZaTdjVVN6a2s1dG9fY3ZjaVVJSTF1SmEyNlJYb21YS1lxZlF3VnFVQTNV?oc=5"
+   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxT3hjUHBzaktTako1Q1ctcUNFN3Nab3BraXd4WWFCSE5HTG1DUDN0WU9IYWQ5R3A3cDVhcTRDVk80MDZOVFFtZWs4WFh2NjZPbFU2cF9XTHdaTHl0YmQ0M1A1T3VMTG9BQ3Rzc0stN3dtckstZ1hVVVBTWkFiNUE?oc=5"
   },
   {
    "date": "2026-11-13",
@@ -15631,7 +16027,7 @@
    "src": "トラベル Watch",
    "auto": true,
    "added": "2026-11-14T02:53+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE16dXNsSkluaHQ0UEZLVUtVdHF3VmEzQTVVOTgtMnpMMG85QWNfM0FHLUFZaTdjVVN6a2s1dG9fY3ZjaVVJSTF1SmEyNlJYb21YS1lxZlF3VnFVQTNV?oc=5"
+   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxT3hjUHBzaktTako1Q1ctcUNFN3Nab3BraXd4WWFCSE5HTG1DUDN0WU9IYWQ5R3A3cDVhcTRDVk80MDZOVFFtZWs4WFh2NjZPbFU2cF9XTHdaTHl0YmQ0M1A1T3VMTG9BQ3Rzc0stN3dtckstZ1hVVVBTWkFiNUE?oc=5"
   },
   {
    "date": "2026-11-13",
@@ -16105,402 +16501,6 @@
    "auto": true,
    "added": "2026-11-12T21:58+09:00",
    "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5qcTJReE41cnQ5Qno1dEJqczRlaUE4SXNFSjFCU2ZDaGdVY2dWNFFnTVdURW1PWkdHQU9QN21WWlZ2NG9uX2xzb2RJM29HTUNlQzVIWDc0M3VJSXJ3SGVhUlJBVFhvR000NHVLczVNWGJiMEtWRDBaNjhmektZOUk?oc=5"
-  },
-  {
-   "date": "2026-11-12",
-   "cat": "linear",
-   "title": "「リニアの工事現場」「天竜川水系のダム」JR東海バスが南信州インフラツアー企画",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5NOWVFdU8teFBINEwwaXZxVVo5MFhsVThQU1pjamlQTUxISFFlTXRiM1VyWGw1bnJlTUJqX2hsR1Fhc0p1SE5SMVkyTlNUUzBxa3NNdzRLVTRMLUh6?oc=5",
-   "src": "鉄道プレスネット",
-   "auto": true,
-   "added": "2026-11-12T21:58+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5NOWVFdU8teFBINEwwaXZxVVo5MFhsVThQU1pjamlQTUxISFFlTXRiM1VyWGw1bnJlTUJqX2hsR1Fhc0p1SE5SMVkyTlNUUzBxa3NNdzRLVTRMLUh6?oc=5"
-  },
-  {
-   "date": "2026-11-12",
-   "cat": "linear",
-   "title": "ＪＲ東海 リニア関連２工事の契約を締結",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSk1MMEF0YldXdmhaU2RMQ0N5ZGdOU0NsQmZuVExpQ1NBZ1c2Tkp6OFExVFpqVlFzSjFVdDlZLU9VSDE1dUNPSG10NjJ3MDg5ZERrVHEtMUZuVDk2SjRJbF9GZ2dtd2h3OWZJU0Z6RXhXWEhBZDNvNVFSYTAtUzIzcg?oc=5",
-   "src": "建通新聞",
-   "auto": true,
-   "added": "2026-11-12T21:58+09:00",
-   "g": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSk1MMEF0YldXdmhaU2RMQ0N5ZGdOU0NsQmZuVExpQ1NBZ1c2Tkp6OFExVFpqVlFzSjFVdDlZLU9VSDE1dUNPSG10NjJ3MDg5ZERrVHEtMUZuVDk2SjRJbF9GZ2dtd2h3OWZJU0Z6RXhXWEhBZDNvNVFSYTAtUzIzcg?oc=5"
-  },
-  {
-   "date": "2026-11-12",
-   "cat": "unko",
-   "title": "【交通情報】JR東海道線 大垣～米原 人身事故のため上下線で運転見合わせ",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE85ak9kdDlNa0pBM1M1WEpoa2hLQ2hpR2hpdnlJbXIyckZVODJDVi1nZEV1VlIzdS01U1BBZ0tvdG9zRWlxRDh5RHJBX3VZSkxfa3pGeFhTUDJHZw?oc=5",
-   "src": "TBS NEWS DIG",
-   "auto": true,
-   "added": "2026-11-12T21:58+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE85ak9kdDlNa0pBM1M1WEpoa2hLQ2hpR2hpdnlJbXIyckZVODJDVi1nZEV1VlIzdS01U1BBZ0tvdG9zRWlxRDh5RHJBX3VZSkxfa3pGeFhTUDJHZw?oc=5"
-  },
-  {
-   "date": "2026-11-12",
-   "cat": "zairai",
-   "title": "【交通情報】JR東海道線 大垣～米原 上下線で運転再開",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA5Q2ZUdWhYc2JxNFRBVWREaVM1emE4RkdKOTNoM1lzSERpSGEyZjRBTXBtdDhTblo5RGNsTjBOc2tsN3NGUkZBbEY4bUNVekdqTzZNV0lkUFlEckUzdFFISDllVW44OU05Ukp5ODBB?oc=5",
-   "src": "au Webポータル",
-   "auto": true,
-   "added": "2026-11-12T21:58+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE85ak9kdDlNa0pBM1M1WEpoa2hLQ2hpR2hpdnlJbXIyckZVODJDVi1nZEV1VlIzdS01U1BBZ0tvdG9zRWlxRDh5RHJBX3VZSkxfa3pGeFhTUDJHZw?oc=5"
-  },
-  {
-   "date": "2026-11-12",
-   "cat": "zairai",
-   "title": "東海道線 大垣～米原 運転再開 人が列車に接触し一時運転を見合わせ",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1DbFNPc01jVF80UWVIeDZTNGxZYXBickcwU2wxTnk5c3ZKN212ekFyeERCdDJZSVdRRDBTY0RORmlGSnQ1NHBSaEo0Y2dTMUppbHdVSnQxcTlqb3RMOWlTTmp1ZkJzR0xHbDhwbk5n?oc=5",
-   "src": "au Webポータル",
-   "auto": true,
-   "added": "2026-11-12T21:58+09:00",
-   "g": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1DbFNPc01jVF80UWVIeDZTNGxZYXBickcwU2wxTnk5c3ZKN212ekFyeERCdDJZSVdRRDBTY0RORmlGSnQ1NHBSaEo0Y2dTMUppbHdVSnQxcTlqb3RMOWlTTmp1ZkJzR0xHbDhwbk5n?oc=5"
-  },
-  {
-   "date": "2026-11-12",
-   "cat": "shinkansen",
-   "title": "東海道新幹線、子ども連れ向けのサービス充実へ",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9scm1QNDFwcUpsWWtIempaOW95VTJFSS1DdzdnenB0TzlodDR5YnExb2tmZ1Y5VmxLSnlyN2l3N20wQTk4eHYyb09rdU14UlI2YUhFT2JrRFdqVkx6RGV4RER3?oc=5",
-   "src": "鉄道新聞",
-   "auto": true,
-   "added": "2026-11-12T21:58+09:00",
-   "g": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBtVU1PWWVJZEJ3MlVYYnhSR0JWeE5TYVVfYjU5ZThMU3owclJGckhVdVVuMEVPemtVR0tnTExBeGY5Zl9pOHA3cGFmdE1JckpEcGRIdTN4UnhoUWFheVlZSkNPcTU0OXFUV1I5ag?oc=5"
-  },
-  {
-   "date": "2026-11-12",
-   "cat": "shinkansen",
-   "title": "新幹線車両に検査支援システム 自動判定へＪＲ東海",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5CaXRfR203LWp2Ulh1QnlzbG5hUm9oVnlEcTNldXdoRnQ5Z0RDX2lrUG5ZRVlGRWZyejhpbV84bHBPVGhQMElTSFlNOFpJQjhIeGtSNzE4WFVHTkpQZ2c?oc=5",
-   "src": "沖縄タイムス社",
-   "auto": true,
-   "added": "2026-11-12T21:58+09:00",
-   "g": "https://jr-central.co.jp/news/release/nws000001_00650.html"
-  },
-  {
-   "date": "2026-11-12",
-   "cat": "event",
-   "title": "見ると幸せになれる新幹線、最後の1年をあなたと共に。 『ありがとうT4&T5 923形ドクターイエロー引退記念カレンダー2027』",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5rRmNlTnlpamVHbWE1ejRESFFnam5wNE1GUDMyM1NQUkVoVHl1T3ZTTkhNQU0wejBGWTFnd2E1TmlJVW00X2FkR184emRkbk5CR1pn?oc=5",
-   "src": "Wedge ONLINE(ウェッジ・オンライン)",
-   "auto": true,
-   "added": "2026-11-12T21:58+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5rRmNlTnlpamVHbWE1ejRESFFnam5wNE1GUDMyM1NQUkVoVHl1T3ZTTkhNQU0wejBGWTFnd2E1TmlJVW00X2FkR184emRkbk5CR1pn?oc=5"
-  },
-  {
-   "date": "2026-11-12",
-   "cat": "shinkansen",
-   "title": "東海道新幹線「お子さま連れ車両」年末年始に過去最多の本数で運転",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE16dXNsSkluaHQ0UEZLVUtVdHF3VmEzQTVVOTgtMnpMMG85QWNfM0FHLUFZaTdjVVN6a2s1dG9fY3ZjaVVJSTF1SmEyNlJYb21YS1lxZlF3VnFVQTNV?oc=5",
-   "src": "マイナビニュース",
-   "auto": true,
-   "added": "2026-11-12T21:58+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE16dXNsSkluaHQ0UEZLVUtVdHF3VmEzQTVVOTgtMnpMMG85QWNfM0FHLUFZaTdjVVN6a2s1dG9fY3ZjaVVJSTF1SmEyNlJYb21YS1lxZlF3VnFVQTNV?oc=5"
-  },
-  {
-   "date": "2026-11-12",
-   "cat": "shinkansen",
-   "title": "過去最多 年末年始の新幹線「のぞみ」140本に子供連れ向け車両（2026年11月12日掲載）｜日テレNEWS NNN",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBhbDluUElTSGw3UUgxUDI1MFE2dVA3X1B1b1BtTWFYamp4UkUxSEZnSXl0X0tDTjBQV1BtTUtsS0dHbk8xMU82a3Y2VzlodmE4eWpGSVBUbFdFOWVTVHNzYXVQVkN3N1psTTJHcVNuckJYTUNwazZLVS1va3Y?oc=5",
-   "src": "日テレNEWS NNN",
-   "auto": true,
-   "added": "2026-11-12T21:58+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4xRnNxVHdsdzN6QWFWT2dDU29tVUlUVWozMXUtdmRhY2R5WnQ0WjZuRDZFWkdFZl81UEdIa0tMdUlFN2VaNXFxWnBrQW9yNGFscFVlWFZ2ZXFRajI1?oc=5"
-  },
-  {
-   "date": "2026-11-12",
-   "cat": "shinkansen",
-   "title": "年末年始の新幹線 子連れ車両を増便",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5uN19LbkFKYkZjQk45RkcyWFdnblFEVEpUOTJMeWNTN1QybE1MMW02aTNJc0V1dTRHaUpFLTVoV1A0NEtsaGhSdEsxTjRiODVPYWlGaFR0ZVlLVXdWWmVvdWlfa3MteFBO?oc=5",
-   "src": "HOME広島ホームテレビ",
-   "auto": true,
-   "added": "2026-11-12T21:58+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5uN19LbkFKYkZjQk45RkcyWFdnblFEVEpUOTJMeWNTN1QybE1MMW02aTNJc0V1dTRHaUpFLTVoV1A0NEtsaGhSdEsxTjRiODVPYWlGaFR0ZVlLVXdWWmVvdWlfa3MteFBO?oc=5"
-  },
-  {
-   "date": "2026-11-12",
-   "cat": "shinkansen",
-   "title": "東海道新幹線に検査支援システムを導入、車両検査全般の品質向上へ",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ES0JQYzdjNlpwdXpjY1VYN1FGTlhGeW1sSlV5QjRnNUdxQ1VobjFBTE53OFVVVnVyZThJTzNZbFJOVVdMM0t2ZE9NVEpnNHhpTkxIX1NFX2JqZDQ4?oc=5",
-   "src": "マイナビニュース",
-   "auto": true,
-   "added": "2026-11-12T21:58+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ES0JQYzdjNlpwdXpjY1VYN1FGTlhGeW1sSlV5QjRnNUdxQ1VobjFBTE53OFVVVnVyZThJTzNZbFJOVVdMM0t2ZE9NVEpnNHhpTkxIX1NFX2JqZDQ4?oc=5"
-  },
-  {
-   "date": "2026-11-12",
-   "cat": "other",
-   "title": "年末年始 子ども連れにうれしい増便（ABEMA TIMES）",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5teW5BbHZ3V3AyMWVLMlJUVUVua2E4VzZoNUNkZVZxVDU1LVpwSUVfM3BBWlhnd3VDX0N0Y1ZZVDBCWEwyUFlLNVlMaDN5MFpqOWs2SGJnMEN2VmFRVExpeklKQUhRSkNKaW9HX0tXRV9EcTdONWJ6Yk5mRnNkdGM?oc=5",
-   "src": "Yahoo!ニュース",
-   "auto": true,
-   "added": "2026-11-12T21:58+09:00",
-   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5teW5BbHZ3V3AyMWVLMlJUVUVua2E4VzZoNUNkZVZxVDU1LVpwSUVfM3BBWlhnd3VDX0N0Y1ZZVDBCWEwyUFlLNVlMaDN5MFpqOWs2SGJnMEN2VmFRVExpeklKQUhRSkNKaW9HX0tXRV9EcTdONWJ6Yk5mRnNkdGM?oc=5"
-  },
-  {
-   "date": "2026-11-12",
-   "cat": "shinkansen",
-   "title": "新幹線車両に検査支援システム",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9kMmF1N1J1NE1zV3dYcnFVUnVrYVYyb01vdW1aVlRSQ29yZ3puMW5xTW5hQmpuX3R2czhZQWFsRTNTZ0NqNFRwSWFzbw?oc=5",
-   "src": "北日本新聞webunプラス",
-   "auto": true,
-   "added": "2026-11-12T21:58+09:00",
-   "g": "https://jr-central.co.jp/news/release/nws000001_00650.html"
-  },
-  {
-   "date": "2026-11-12",
-   "cat": "shinkansen",
-   "title": "【写真】新幹線車両に検査支援システム 自動判定へＪＲ東海",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBwVjBlQ0lqTUZnU1lMZ0liYlU1RnV1bnRMbDhQbXhnalhXQ2xHdV9jNk5BQW54WGhudEpEcHhrTVlOT3dwOWMxZ1pDUE1YN2V3dDRUdjR1WmFYWWY0aWRNS2JIY0hVUkVm?oc=5",
-   "src": "南日本新聞",
-   "auto": true,
-   "added": "2026-11-12T21:58+09:00",
-   "g": "https://jr-central.co.jp/news/release/nws000001_00650.html"
-  },
-  {
-   "date": "2026-11-12",
-   "cat": "shinkansen",
-   "title": "東海道新幹線 子ども向け ノベルティカード 配布",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMElPbFVLODcxVm45Tl9vN0F0RWpiSkNMYmZ5bnhESDZrWTFWZzRWNU9VblVyVGhuRUYwUW1OQk1HVzE5VnhoY29IbHo0X05QaDViZjNYRXNGNE5JUG1xU09WMXNGdWdXcDdFVmpLSWJHM2tqZEZYbjdZVEowSXhsMmNFZko4S1A1YU00S0RobnDSAYMBQVVfeXFMUG1tZXhsVkp4VVNTdGtjRXd6Wm9lSXpkMERpODBsRC1UcEUwYll5Rm5JTmxVWEZjeGtRRjNwMkJRMHhfeUZwdHlPenpoRzdhYmdsWmNzS2xnQUZEY3hKZFc4UVpLSGNFZDVlelRNUm5TQmpxMTJqdzFNNC1VMWZnT05KdEU?oc=5",
-   "src": "ｄメニューニュース",
-   "auto": true,
-   "added": "2026-11-12T21:58+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB2VjdrQ2Z6S1U3V2JnOTJqMmFieklfa2pueU01a1RYREJ4RzNoWV9HdkNEc2owa1AyVFV6cHd3NEdUS2dndVRlQzJ4ckE?oc=5"
-  },
-  {
-   "date": "2026-11-12",
-   "cat": "shinkansen",
-   "title": "｢遅延時間平均1分の日本の新幹線｣は､やっぱり別格…ほぼ2回に1回遅延するドイツの\"悲惨すぎる鉄道事情\"",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAxVGdTZ3dhSXVkOVFXaXJvaTBnQ3lCaW5LSVdDYUxxM1Z2YlNWeGlQaTZfUXRQeWdMckF3SF9jc2o2YWFuUDZqbUhaTWhUNmREWGJFaS1uZkRiVEdyUHVRNjM4TQ?oc=5",
-   "src": "Infoseek",
-   "auto": true,
-   "added": "2026-11-12T21:58+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAxVGdTZ3dhSXVkOVFXaXJvaTBnQ3lCaW5LSVdDYUxxM1Z2YlNWeGlQaTZfUXRQeWdMckF3SF9jc2o2YWFuUDZqbUhaTWhUNmREWGJFaS1uZkRiVEdyUHVRNjM4TQ?oc=5"
-  },
-  {
-   "date": "2026-11-12",
-   "cat": "shinkansen",
-   "title": "東海道新幹線、子供連れ向けサービス拡充 あそび場・玩具販売",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4xSWhsXzlveFFIc05Ka2pXb1VSQ1YtM1huLXBVcFpzRGVZZ1ZaTldKaGZmUFI0aXRiRVl4aGJQcFNfWVFBVDVWMWFCYnF1Q1lPWGJxcDVNSlVRUGZPcFB1YTNaVHEyQ1h5djlLeDZGWlhUZmRZTTBGQVV0Yw?oc=5",
-   "src": "Excite エキサイト",
-   "auto": true,
-   "added": "2026-11-12T21:58+09:00",
-   "g": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4xSWhsXzlveFFIc05Ka2pXb1VSQ1YtM1huLXBVcFpzRGVZZ1ZaTldKaGZmUFI0aXRiRVl4aGJQcFNfWVFBVDVWMWFCYnF1Q1lPWGJxcDVNSlVRUGZPcFB1YTNaVHEyQ1h5djlLeDZGWlhUZmRZTTBGQVV0Yw?oc=5"
-  },
-  {
-   "date": "2026-11-12",
-   "cat": "shinkansen",
-   "title": "過去最多 年末年始の新幹線「のぞみ」140本に子供連れ向け車両 (2026年11月12日掲載)",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1sQWpJUE45UktzN2gtYkhNOGhYUzlWemhUd1lya29OQ0M5X3hnaXZJUzR1RzBsUXFXWENyQURJMlRucUFmdjhDSlJ5aVBZVjVub29FclBVT0J1U3VhWHc?oc=5",
-   "src": "ライブドアニュース",
-   "auto": true,
-   "added": "2026-11-12T21:58+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4xRnNxVHdsdzN6QWFWT2dDU29tVUlUVWozMXUtdmRhY2R5WnQ0WjZuRDZFWkdFZl81UEdIa0tMdUlFN2VaNXFxWnBrQW9yNGFscFVlWFZ2ZXFRajI1?oc=5"
-  },
-  {
-   "date": "2026-11-12",
-   "cat": "shinkansen",
-   "title": "過去最多 年末年始の新幹線「のぞみ」140本に子供連れ向け車両",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5PV1BjX0lTQS1rT0VJQV9xNE9nZnlUNWJnQUtkbXFGZ2N6enk5LXB6dk9WWjI2b0NlUUp4ZWhxS2xpOWFhNERpLV9RX0pOTUZHOXQ2d00yT29KWk9BcTFtam84Y3lDVGJLakhJQXp3?oc=5",
-   "src": "Excite エキサイト",
-   "auto": true,
-   "added": "2026-11-12T21:58+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4xRnNxVHdsdzN6QWFWT2dDU29tVUlUVWozMXUtdmRhY2R5WnQ0WjZuRDZFWkdFZl81UEdIa0tMdUlFN2VaNXFxWnBrQW9yNGFscFVlWFZ2ZXFRajI1?oc=5"
-  },
-  {
-   "date": "2026-11-12",
-   "cat": "linear",
-   "title": "山梨県、リニア新駅周辺に屋内運動施設を検討 12月補正に調査費",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85Xzk5MW1EbS1SN1k0aElSOWswUXh6akg1ZGV0U0c1T2dxV2FJMEQ0Q21wQjNQbjVLamR5WHFCYWJWV1R5eUl5U0Y0dXJLZi1YZFJJZmU2VWhSNHU1bmRnRTctamV4MUk5QnNEYQ?oc=5",
-   "src": "日本経済新聞",
-   "auto": true,
-   "added": "2026-11-12T21:58+09:00",
-   "g": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85Xzk5MW1EbS1SN1k0aElSOWswUXh6akg1ZGV0U0c1T2dxV2FJMEQ0Q21wQjNQbjVLamR5WHFCYWJWV1R5eUl5U0Y0dXJLZi1YZFJJZmU2VWhSNHU1bmRnRTctamV4MUk5QnNEYQ?oc=5"
-  },
-  {
-   "date": "2026-11-12",
-   "cat": "linear",
-   "title": "リニアがやってくる街・相模原｜小西一航",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1mU01qbnh5REJUNDVlTE1fZWJ6aVBHNVJkeHJ1SC1ubHdlc2tYV1c5NWFOQVZYdlczUkFVZXlTYXRRNkMyNjU5SjFHbUV1V05Qa0FUMWJOVWJFNUtuWTNHRmlFeHJ4SFlnd2pqWA?oc=5",
-   "src": "JIJICO",
-   "auto": true,
-   "added": "2026-11-12T21:58+09:00",
-   "g": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1mU01qbnh5REJUNDVlTE1fZWJ6aVBHNVJkeHJ1SC1ubHdlc2tYV1c5NWFOQVZYdlczUkFVZXlTYXRRNkMyNjU5SjFHbUV1V05Qa0FUMWJOVWJFNUtuWTNHRmlFeHJ4SFlnd2pqWA?oc=5"
-  },
-  {
-   "date": "2026-11-12",
-   "cat": "other",
-   "title": "なっつ (@XkaV2ZyjQEwwmlO) on X",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1odXdhTWU1eHRRVXZucExqNzJfLVZ2bHhDVjY4SlVxeDh3WHREVy1mbzJmaFYzeGc2NkNj?oc=5",
-   "src": "Howl.Link",
-   "auto": true,
-   "added": "2026-11-12T21:58+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1odXdhTWU1eHRRVXZucExqNzJfLVZ2bHhDVjY4SlVxeDh3WHREVy1mbzJmaFYzeGc2NkNj?oc=5"
-  },
-  {
-   "date": "2026-11-12",
-   "cat": "shinkansen",
-   "title": "新幹線と広島東洋カープファン (@CARP92N700S) on X",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5JVTcwQ192Z1Fua1dnR0VwaWJXY2JVNkpEY1lJSFNuTVE3SUlEM3VibFM1TW1LZk1jcHRF?oc=5",
-   "src": "Howl.Link",
-   "auto": true,
-   "added": "2026-11-12T21:58+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5JVTcwQ192Z1Fua1dnR0VwaWJXY2JVNkpEY1lJSFNuTVE3SUlEM3VibFM1TW1LZk1jcHRF?oc=5"
-  },
-  {
-   "date": "2026-11-12",
-   "cat": "unko",
-   "title": "JR中央西線 岐阜県内で人身事故 特急しなの上下合わせて2本が区間運休 | SBC NEWS | 長野のニュース | SBC信越放送",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9mRlFqcFVxVXJmdkJEREtDcGdpdV92X2Fyc0VSZWdJeXllaFMzcEFFdkJlVHVnc0NnZFhHWWVKaEx4NWxPaHVFcHVPWHdOQnZwWVo2ckNWMFhRdw?oc=5",
-   "src": "TBS NEWS DIG",
-   "auto": true,
-   "added": "2026-11-12T21:58+09:00",
-   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5icHhMTEsybTJPM05TOGc3VjE4bzRYeE9SakE4MDZWeUQxOU5POEhlYnc1dWlqUWxzbS1yanAwc0pVS2wzM0ZLWlRTdnN6cElsREhnNkoteTAzZXlOdmd2NnZzemlOQ0xsYkRVNEF3UkwzX3hfUnNIT0UxTGs3ekE?oc=5"
-  },
-  {
-   "date": "2026-11-12",
-   "cat": "kaisha",
-   "title": "丹羽JR東海社長：具体的に検討していない（時事通信）",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9sREw2WTlnZ3RwSjRJUWI4RWFtdEN0Ulpacjc4VGg2XzduUThqajZXTzJ3dlBFZV9sZlRGTWFuOFdKMEtwVkNKWjBBVU9RXzB1eEtXMFIteDJqU3g4U0VRRHNOVTcxX2d0OVE1X05MRWdnMl9OR25kVV8zVHFmM2c?oc=5",
-   "src": "Yahoo!ニュース",
-   "auto": true,
-   "added": "2026-11-12T21:58+09:00",
-   "g": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdzV2NjdjeWlwWFF5UWJOc2RiTDdhSWZtTkVCVk54RnZSZS1tZmpsYzVtdm9BN24yOFdOVkhOVjVJN19CRHUtVk8wM2VPZUJYU3R0N3pWUnlUbGpjWVJXazBqcXd6U250aUNKVnIwTmN6LXcwYUVWUlB6M0Q1cDdHOXBISEtoaDVxSlh1TXFEbmdSWk04UTNPUlJRRzdvNUNMTmJpeUl3U3NQbjloeU1OVkVfbV9FLU5uM0lqcmh2Y3ZBY0VFWlRtT0lGOGZ3NlJMMXfSAYABQVVfeXFMTWZTTUdBN0ZwWFNtam14c0pFRE9sUkV3b2plNXlTRkhMU0EtTXFVakJqLW5FRlZCN3FycHRoeWc5ajNDU01pcXdzYWJwT3NFWTRRNU9rR0d2NnFrbUk3NXBDdnBFM0stdFdqeUxoYTR1VnhMUjh2WHh2SUdINm9qNms?oc=5"
-  },
-  {
-   "date": "2026-11-12",
-   "cat": "unko",
-   "title": "身延線、一部に遅れ 動物と衝突",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1jSkNraHNKY2l0bzlUMG56Y3FYLU82V0ktbVdzb3M5S2JyT1pZRUlyYkExV2xscy1CQjBKVXJ6b0xkOFppSWpmYzNUeWRzamstdTV5clZmQTlyY0h2bkZma0RCNl8?oc=5",
-   "src": "sannichi.co.jp",
-   "auto": true,
-   "added": "2026-11-12T21:58+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1jSkNraHNKY2l0bzlUMG56Y3FYLU82V0ktbVdzb3M5S2JyT1pZRUlyYkExV2xscy1CQjBKVXJ6b0xkOFppSWpmYzNUeWRzamstdTV5clZmQTlyY0h2bkZma0RCNl8?oc=5"
-  },
-  {
-   "date": "2026-11-12",
-   "cat": "other",
-   "title": "\"見ると幸せになれる\"「ドクターイエロー」も！人気車両全5種のガシャポン「JRはたらく電車 カラフルマルチチャーム」が11月第3週発売",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ndUFLZXpJZFFOQjNFNHFCWkVnczEwT1VLajMwOVZPN2hpdFdGelc5dk0wUHduWFFDa1FFaWFlcHRibkctZktNcEVYbWU2ZGc1azJwYXQ0WXZ2RVJHWl9Z?oc=5",
-   "src": "Infoseek",
-   "auto": true,
-   "added": "2026-11-12T21:58+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ndUFLZXpJZFFOQjNFNHFCWkVnczEwT1VLajMwOVZPN2hpdFdGelc5dk0wUHduWFFDa1FFaWFlcHRibkctZktNcEVYbWU2ZGc1azJwYXQ0WXZ2RVJHWl9Z?oc=5"
-  },
-  {
-   "date": "2026-11-12",
-   "cat": "event",
-   "title": "JR西日本商事、「ミニ雪の宿（瀬戸内レモン味）923形ドクターイエロー引退記念特別パッケージ」を発売 (2026年11月12日掲載)",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1HMVlhdzlRS1plVEdyeEtRRkNHNF8wWUZtME45UFEyOWNFbWVndkJONDNHd3pXTGs1U1licUREd25YcDhkdFVWUUJiNGFoN0tqNENIaEtuZExLbmV0MFE?oc=5",
-   "src": "ライブドアニュース",
-   "auto": true,
-   "added": "2026-11-12T21:58+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE92d196OVRpdlpEcDJscVdaY3QtMmhCSnlIZXIxQXAtZkxuRTEtZmNVS1AzU0cxakJaY2hTS1JFbmVkNTBMSVZua2NPbHczSTVYLWg0?oc=5"
-  },
-  {
-   "date": "2026-11-12",
-   "cat": "other",
-   "title": "JR東日本の冬ボーナス、平均120万6300円 2年連続で過去最高",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1LU2o0dVVDNG52WTAwVXpCQ3NVVkphODFZXzlxaTZfdzZxN0R6SFQ1cmFDYjlfUm1KbGNZM1c4dkdEa3BIdjVUVk1TX25ncXJ6Qk1QczE2Sjh0RS1VVjU1WXBjMlJKYWVKVkc1Mw?oc=5",
-   "src": "日本経済新聞",
-   "auto": true,
-   "added": "2026-11-13T05:57+09:00",
-   "g": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1LU2o0dVVDNG52WTAwVXpCQ3NVVkphODFZXzlxaTZfdzZxN0R6SFQ1cmFDYjlfUm1KbGNZM1c4dkdEa3BIdjVUVk1TX25ncXJ6Qk1QczE2Sjh0RS1VVjU1WXBjMlJKYWVKVkc1Mw?oc=5"
-  },
-  {
-   "date": "2026-11-12",
-   "cat": "eki",
-   "title": "JR東海が東京駅に初の子ども向け「遊び場」設置 来月17〜23日の期間限定 0〜6歳の子どもを対象",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1mWnRNN2dpNlJOeFhlTmJJeGNPV2lJYmhNVy1Bc2hMSEJxcTBXaTZySzVkd0o2ZFJXdUxHRmEyakNxMEsxZXp0RXh1U1BZLUNnVFh1Zm1vTVRBRFZqSnpOYVpQU2hwM2UxazltXzJtUmdCa1NSWXlIVUFpbklTOVE?oc=5",
-   "src": "Yahoo!ニュース",
-   "auto": true,
-   "added": "2026-11-13T05:57+09:00",
-   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1mWnRNN2dpNlJOeFhlTmJJeGNPV2lJYmhNVy1Bc2hMSEJxcTBXaTZySzVkd0o2ZFJXdUxHRmEyakNxMEsxZXp0RXh1U1BZLUNnVFh1Zm1vTVRBRFZqSnpOYVpQU2hwM2UxazltXzJtUmdCa1NSWXlIVUFpbklTOVE?oc=5"
-  },
-  {
-   "date": "2026-11-12",
-   "cat": "unko",
-   "title": "【交通情報】JR東海道線 大垣〜米原 人身事故のため上下線で運転見合わせ（CBCテレビ）",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5CN0hCUXF6ZWdGRTlXdkpTN3doQU9zQ0JGWG9nb1NyNkZEUWx4UThQVlpsckNGMXJzcnBqZFNnaHhpQzJCaHdFazdjMEN1dHpTMEVtWFZQWXBNeW5fRTMxSlBVeVF4VGNrYmFXazhGeUxNVWZiMGUtNUhzaG1WeWs?oc=5",
-   "src": "Yahoo!ニュース",
-   "auto": true,
-   "added": "2026-11-13T05:57+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE85ak9kdDlNa0pBM1M1WEpoa2hLQ2hpR2hpdnlJbXIyckZVODJDVi1nZEV1VlIzdS01U1BBZ0tvdG9zRWlxRDh5RHJBX3VZSkxfa3pGeFhTUDJHZw?oc=5"
-  },
-  {
-   "date": "2026-11-12",
-   "cat": "event",
-   "title": "【動画】豪華列車「ザ・ロイヤルエクスプレス」で非日常の旅 三重県内で初の運行を前に試乗会",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE92ZnEtbXJYSmxVZlBmVzhkSmV5ZTBYcTJmTXNjT19JUXNlQjc0VHFoOGw3aG5PNmdVRlAtd3hjblRJbzQ4dFdrSXM4c3FkUUVEOXp3QQ?oc=5",
-   "src": "中日新聞Web",
-   "auto": true,
-   "added": "2026-11-13T05:57+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE92ZnEtbXJYSmxVZlBmVzhkSmV5ZTBYcTJmTXNjT19JUXNlQjc0VHFoOGw3aG5PNmdVRlAtd3hjblRJbzQ4dFdrSXM4c3FkUUVEOXp3QQ?oc=5"
-  },
-  {
-   "date": "2026-11-12",
-   "cat": "eki",
-   "title": "JR東海が東京駅に初の子ども向け「遊び場」設置 来月17～23日の期間限定 0～6歳の子どもを対象",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbFBsTzFLRkNoODZQOU5RZ0VTck9iX1JSd2VDWnppcm5uQjlKN1VWaVNQUk5vT1ZJR1ppcVA5YmZmNUVRZkh2QmhJS3BReThSeUJSZ0NKRVMyMW1EYXk1eElGdXB3bVJ5LUlUTEN2NzdRY0lLTmxMWW1mR1l1d192NQ?oc=5",
-   "src": "UQライフ",
-   "auto": true,
-   "added": "2026-11-13T05:57+09:00",
-   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1mWnRNN2dpNlJOeFhlTmJJeGNPV2lJYmhNVy1Bc2hMSEJxcTBXaTZySzVkd0o2ZFJXdUxHRmEyakNxMEsxZXp0RXh1U1BZLUNnVFh1Zm1vTVRBRFZqSnpOYVpQU2hwM2UxazltXzJtUmdCa1NSWXlIVUFpbklTOVE?oc=5"
-  },
-  {
-   "date": "2026-11-12",
-   "cat": "unko",
-   "title": "JR多治見駅近くの踏切で貨物列車と男性接触、命に別条なし 上下線7本運休",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE90OXZ0dDRtUHFuX3FNTXlLVG1NN2xQdWpiYldFbU5hVzRpa19zUllRSjZQVFZIUkY0bDFObC0taVNualNPdEVxbTVuSQ?oc=5",
-   "src": "47NEWS",
-   "auto": true,
-   "added": "2026-11-13T05:57+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE90OXZ0dDRtUHFuX3FNTXlLVG1NN2xQdWpiYldFbU5hVzRpa19zUllRSjZQVFZIUkY0bDFObC0taVNualNPdEVxbTVuSQ?oc=5"
-  },
-  {
-   "date": "2026-11-12",
-   "cat": "shinkansen",
-   "title": "東海道新幹線の車両検査支援システムの機能を実演するJR東海の社員＝12日午後、東京都内 - 新幹線車両に検査支援システム 自動判定へJR東海 - 写真・画像(1/1)",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE45R2tQV3BTeHhjYjhKTlZ1aFRtc0JPTU02RFg2WWJHcHN1WEhsNW00Qnp3OHRabU9zRHVfVVEzWFhBTTJNWFctMHdRektxeS0tYTkteWhkWQ?oc=5",
-   "src": "西日本新聞me",
-   "auto": true,
-   "added": "2026-11-13T05:57+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE45R2tQV3BTeHhjYjhKTlZ1aFRtc0JPTU02RFg2WWJHcHN1WEhsNW00Qnp3OHRabU9zRHVfVVEzWFhBTTJNWFctMHdRektxeS0tYTkteWhkWQ?oc=5"
   },
   {
    "date": "2026-10-02",
