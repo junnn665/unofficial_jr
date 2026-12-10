@@ -1,24 +1,12 @@
 {
- "date": "2026-12-10",
- "generated": "2026-12-10T19:42+09:00",
+ "date": "2026-12-11",
+ "generated": "2026-12-11T04:55+09:00",
  "ai": false,
  "items": [
   {
-   "text": "台湾、高速鉄道を追加購入",
-   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1sOXFoZFhqUWdJWGowRVhMUWd5QXFvOG9yMDA4SnJuZ1J5OEVpUUtQM1FyZTljMDAxQlN4VjV4MVFRVHJ4RTBDQXZSbFhUblpibkRReEl3ZUNvVUZ5NVZUSl9NZGZaLWlRSXBoSkhCN0VscXh5aWJ6c0NpbUJVSlU?oc=5",
-   "title": "台湾、高速鉄道を追加購入",
-   "n": 7
-  },
-  {
-   "text": "博多南駅前ビル 500系・ドクターイエローパネル展",
-   "g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Fa25MdnlHazN3ZWJabDNDY20wWWMzOFFCb1c4U2ZWVHFIeU4zZTVacmpEZ2V0bjMtMTkzSUxPOWJ6NnFfclJGSnB0MldJZm5nbHFxdXFrOUFaV1VuWDZJMXdJVjBXME1s?oc=5",
-   "title": "博多南駅前ビル 500系・ドクターイエローパネル展",
-   "n": 5
-  },
-  {
-   "text": "27年1月に運転終了 引退間近「ドクターイエロー」が静岡駅に",
-   "g": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1qaHBpZlhXa2NTMXpLUXBGOThfeEJPU1ZRd0dBTU1BN0FkY1lhdWY2WVc0dU9fRFNSWV9NRlFCLWMydkx5QkN5OV9FRncwcjR2Q0p2elZpZk51MndKVWtF?oc=5",
-   "title": "27年1月に運転終了 引退間近「ドクターイエロー」が静岡駅に",
+   "text": "年末年始の東海道・山陽新幹線 下りピークは12/29（火）上りは1/3（日）の見込み 予約席数は前年比102% JR東海・西日本が予約状況発表",
+   "g": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vQTk3U3RBaFlZUUd5RWJneXpRM3M0QTVSUlkwMnpRcHZ6eWVlNFFqRE1sZUdWRjV5WjZ6TDdZSHI1aG9fTGpKRVlPN2lFeHhmdHBrdmkxck44Zw?oc=5",
+   "title": "年末年始の東海道・山陽新幹線 下りピークは12/29（火）上りは1/3（日）の見込み 予約席数は前年比102% JR東海・西日本が予約状況発表",
    "n": 4
   },
   {
@@ -28,9 +16,21 @@
    "n": 3
   },
   {
-   "text": "東海道新幹線で臨時列車を運行 JAL・ANAシステム障害で欠航・遅延受け",
-   "g": "https://news.google.com/rss/articles/CBMickFVX3lxTE5RcjhGX19hRVpvVkNQT1Z0cnVKLTJ1LXpLekEzdFJZdWlOSGV4UWREX25IVHd2bkpFYXNfblBnMTh1cGk1ZW5iTW9YM216MkF3ZXZGWjZXNHBITVNLUldCa2d2VVFMQjFJeHJSN2FhTTZiQQ?oc=5",
-   "title": "東海道新幹線で臨時列車を運行 JAL・ANAシステム障害で欠航・遅延受け",
+   "text": "年末年始期間の東海道新幹線 ピークは下りは29日 上りは3日",
+   "g": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NeXZnM2RMbTlVWW13V3pOREg0SFJiend2MFZleERZUXMxX2NIWGFKakpOWnp6dWR2cDltaldUNnV3aUdhVTA4X3UxR3hsNU5aQkVEWVgyX01jbDdQM240?oc=5",
+   "title": "年末年始期間の東海道新幹線 ピークは下りは29日 上りは3日",
+   "n": 3
+  },
+  {
+   "text": "博多南駅前ビル 500系・ドクターイエローパネル展",
+   "g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Fa25MdnlHazN3ZWJabDNDY20wWWMzOFFCb1c4U2ZWVHFIeU4zZTVacmpEZ2V0bjMtMTkzSUxPOWJ6NnFfclJGSnB0MldJZm5nbHFxdXFrOUFaV1VuWDZJMXdJVjBXME1s?oc=5",
+   "title": "博多南駅前ビル 500系・ドクターイエローパネル展",
+   "n": 3
+  },
+  {
+   "text": "東海道新幹線が一時運転見合わせ 京都駅で線路内に人立ち入り「警察と係員が保護」",
+   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9DaXdHQXhvNTZTNlRodzRVN01MZ3BlbEloQXhtS0dTdVhYX2lGRkt1ZHl6MjQ5SDdNNmxXS2NPNWxEU0RNdmU4NU5jcGs5U0p3UXB2RjdUZEtETEVnM05iQWM5cWxYdWVLZWRlWmdheFZfSFY1LTRidk5FbmlpQXc?oc=5",
+   "title": "東海道新幹線が一時運転見合わせ 京都駅で線路内に人立ち入り「警察と係員が保護」",
    "n": 3
   }
  ]
