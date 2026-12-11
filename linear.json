@@ -502,9 +502,9 @@
    "src": "https://www.nagoyatv.com/news/?id=036212",
    "status_date": "2026-11-26",
    "latest": {
-    "date": "2026-12-10",
-    "title": "リニア静岡工区でモニタリング調査の一部できず 山の斜面崩落で作業基地への道路不通 静岡県の部会でJR東海報告",
-    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5tR0JRRkhwNFVuemlXdmU5cnhvLXhrQUQtbEYyZ3M0RnVZR3FHQkFFX2pScV9hbTNXOWN2djBJclRXMDRuNlI5ZXJ5OWxJdw?oc=5"
+    "date": "2026-12-11",
+    "title": "リニア静岡工区の現地視察結果やボーリング調査の進捗など報告=静岡県のモニタリング部会（静岡放送（SBS））",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5NaERjR09rcUxDa1E2YkRYYzJVMHdsc3ByeDNlV0ZTendFT3NUN21mb055M1hIS3hGR0V5VnAwdTRxbDZGTFhCRHAxUmdwa3l4Z1hmbDAwdE95OS05TTl6S213WnYxZGhsd1VzSFE3XzRWZFZON3pzOTR6ODAyYkE?oc=5"
    },
    "status_src": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE11ZkduZXRQRGFZZkR4LXpycW8xNGU4X1JGaDQ0a3dId1Z2ZEJVdXRpU0VsZDdvUzh3am9fajJ3VGU0ejBDRWYzOXFnNXRHaGJnaGFKWlQ4QW1STVBzZDdN?oc=5",
    "pref": "静岡",
@@ -632,11 +632,7 @@
    "note": "喬木村の高架橋（約900m）とトンネル（約170m）。2024年11月に準備工事を始めた。2029年3月末完成予定。",
    "src": "https://www.pref.nagano.lg.jp/linear-shin/kurashi/kotsu/linear/documents/20260622_jigyougaiyou.pdf",
    "status_date": "2026-10-24",
-   "latest": {
-    "date": "2026-11-12",
-    "title": "日照権に対する補償 リニア高架橋工事完了前に JR東海、喬木で住民説明会：ニュース",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5fTHJxVE13OWQxTEpkemZkN04tWWc0djJoT19vUVRKS1VNb1VYWGk2TXoxd3EwdHRSdGlSNUJ5elAyanRNRkhGdlY1SVNyWWN4NEFnaHRUT3ZIWndwYU5j?oc=5"
-   }
+   "latest": null
   },
   {
    "name": "天竜川橋りょう",
@@ -1117,5 +1113,5 @@
    "latest": null
   }
  ],
- "checked": "2026-12-11T04:55+09:00"
+ "checked": "2026-12-11T12:29+09:00"
 }
