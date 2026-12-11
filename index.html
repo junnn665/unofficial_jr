@@ -144,6 +144,13 @@ ol.route::before{content:"";position:absolute;left:9px;top:12px;bottom:12px;widt
 .co h5{font-family:var(--f-display);font-size:14px;margin:14px 0 4px;border-left:3px solid var(--c-kaisha);padding-left:8px}
 .co ol{margin:0;padding-left:1.6em;font-size:13.5px;line-height:1.7}
 .co ol li{margin:2px 0}
+.co h5 small{font-size:11px;font-weight:400;color:var(--muted);margin-left:4px}
+.co-exec{margin:0;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.co-exec div{display:grid;grid-template-columns:7.5em 1fr;gap:8px;padding:7px 10px;border-top:1px solid var(--line)}
+.co-exec div:first-child{border-top:0}
+.co-exec dt{font-size:11.5px;color:var(--muted);line-height:1.5}
+.co-exec dd{margin:0;font-size:13.5px;line-height:1.5}
+.co-exec dd span{display:block;font-size:11.5px;color:var(--muted)}
 .co-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin:0}
 .co-facts div{border:1px solid var(--line);border-radius:6px;padding:6px 8px}
 .co-facts dt{font-size:11px;color:var(--muted)}
@@ -419,8 +426,16 @@ const COMPANIES = [
      ["安全綱領", ["安全は輸送業務の最大の使命である", "安全の確保は規程の遵守及び執務の厳正から始まり不断の修練によって築きあげられる", "確認の励行と連絡の徹底は安全の確保に最も大切である", "安全の確保のためには職責をこえて一致協力しなければならない", "疑わしいときは手落ちなく考えて最も安全と認められるみちを採らなければならない"]],
      ["「ありたい姿」～30年後の未来に向けて～（2025年3月策定）", ["中央新幹線の東京〜大阪の全線開業で、大動脈を二重にし、東京・名古屋・大阪を結ぶ「日本中央回廊」をつくる", "すべての土台は「安全」", "「技術」を磨く：一層の安全、より良いサービス、スリムな体制、地球環境の保全", "主役は「人材」：社員の能力向上、働きやすい環境、変化に強い組織", "お客様・地域・株主・社員など、すべての関係者を大切にする経営"]],
    ],
+   execs: [["代表取締役会長", "金子 慎"], ["代表取締役社長", "丹羽 俊介"],
+     ["代表取締役副社長", "武田 健太郎", "事務部門担当（総合企画本部・財務部を除く）、特命事項担当"],
+     ["代表取締役副社長", "木村 中", "総合企画本部長、財務部担当、特命事項担当（2026年6月就任）"],
+     ["代表取締役副社長", "水野 孝則", "中央新幹線推進本部担当"],
+     ["代表取締役副社長", "辻村 厚", "鉄道事業本部担当、安全部門統括担当、運輸部門統括担当（2026年6月就任）"],
+     ["副会長執行役員", "宇野 護"], ["副社長執行役員", "石橋 学", "技術部門担当、海外高速鉄道担当"],
+     ["社外取締役", "大島 卓・永野 毅・木場 弘子・ジョセフ・シュメルザイス・井伊 雅子"]],
+   execAsof: "2026年7月1日現在",
    facts: [["設立", "1987年4月1日（国鉄の分割民営化）"], ["本社", "名古屋市中村区（JRセントラルタワーズ）"], ["資本金", "1,120億円"], ["社員数", "18,518名"], ["営業キロ", "1,970.8km"], ["駅・車両", "405駅・4,696両"], ["営業収益", "1兆6,632億円（2026年3月期）"]],
-   src: [["JR東海 会社概要", "https://company.jr-central.co.jp/company/outline/"], ["「ありたい姿」の策定について", "https://jr-central.co.jp/news/release/_pdf/nws000001_00070.pdf"], ["経営理念の改定（鉄道ぷれす）", "https://www.tetsudopress.com/tp-jr-central-20170207-2"]]},
+   src: [["JR東海 会社概要", "https://company.jr-central.co.jp/company/outline/"], ["JR東海 役員一覧", "https://company.jr-central.co.jp/sustainability/governance/officer/"], ["「ありたい姿」の策定について", "https://jr-central.co.jp/news/release/_pdf/nws000001_00070.pdf"], ["経営理念の改定（鉄道ぷれす）", "https://www.tetsudopress.com/tp-jr-central-20170207-2"]]},
   {id: "jrck", name: "JRCK", full: "JR東海テクノクリエイト株式会社（Central JR TechnoCreate）",
    motto: "ALL FOR SAFETY<br>すべてを安全へと導く", mottoLabel: "スローガン",
    mottoNote: "JR東海グループの一員としての自覚と誇りを持ち、技術力と創造力で社会に貢献できる企業をめざしています。2025年10月1日、創立50周年を前に「東海交通機械」から今の社名に変わりました。",
@@ -428,8 +443,12 @@ const COMPANIES = [
      ["3つの強み", ["JR東海グループの一員として安全へ導く：在来線・新幹線・リニアの3世代の鉄道で、お客様の安全・快適を第一にJR東海の安全・安定輸送に貢献", "鉄道インフラを支える高い技術力：リニア・機械・車両の3分野を担う技術集団として、40年以上車両・機械の仕事を続けてきた", "業界の未来を担う：リニア中央新幹線の開業に携わり、「スーパー・メガリージョン」づくりの一翼を担う"]],
      ["3つの事業部", ["車両事業部：新幹線（N700S など）や在来線（315系・HC85系など）の検査・修繕、リニア・鉄道館の保存車両の整備", "機械事業部：改札機・券売機・エレベーター・エスカレーター・ホーム可動柵、車両基地の設備の点検・据付", "リニア事業部：山梨リニア実験線の超電導リニア車両・地上コイル・機械設備の保守"]],
    ],
-   facts: [["設立", "1976年3月4日（浜松交通機械として）"], ["本社", "名古屋市中村区名駅南"], ["社長", "伊藤 將利"], ["株主", "JR東海が88.4%（連結子会社）"], ["社員数", "1,270名（2026年9月）"], ["売上高", "317億6,800万円（2025年度）"]],
-   src: [["JRCK 採用特設サイト（マイナビ）", "https://job.mynavi.jp/conts/n/sp/26/108938_26ckk/"], ["JRCK 会社概要（マイナビ2027）", "https://job.mynavi.jp/27/pc/search/corp108938/outline.html"], ["社名変更（交通新聞）", "https://news.kotsu.co.jp/Contents/20250716/54bac6ea-c1b9-46cf-bce8-4e26fa27ad2e"], ["Wikipedia", "https://ja.wikipedia.org/wiki/JR%E6%9D%B1%E6%B5%B7%E3%83%86%E3%82%AF%E3%83%8E%E3%82%AF%E3%83%AA%E3%82%A8%E3%82%A4%E3%83%88"]]},
+   execs: [["代表取締役社長", "伊藤 將利", "前職はJR東海新幹線エンジニアリング社長"],
+     ["常務取締役", "杉山 尚之", "経営企画部長（前職はJR東海 執行役員・総合研修センター所長、2026年6月就任）"],
+     ["取締役", "清水 吾郎", "車両事業部長（前職はJR東海 東海鉄道事業本部 車両部長、2026年6月就任）"]],
+   execAsof: "2026年6月25日の株主総会後。副社長は置いていないとみられます",
+   facts: [["設立", "1976年3月4日（浜松交通機械として）"], ["本社", "名古屋市中村区名駅南"], ["株主", "JR東海が88.4%（連結子会社）"], ["社員数", "1,270名（2026年9月）"], ["売上高", "317億6,800万円（2025年度）"]],
+   src: [["JRCK 採用特設サイト（マイナビ）", "https://job.mynavi.jp/conts/n/sp/26/108938_26ckk/"], ["JRCK 会社概要（マイナビ2027）", "https://job.mynavi.jp/27/pc/search/corp108938/outline.html"], ["社名変更（交通新聞）", "https://news.kotsu.co.jp/Contents/20250716/54bac6ea-c1b9-46cf-bce8-4e26fa27ad2e"], ["役員人事（交通新聞 2026.7.28）", "https://news.kotsu.co.jp/Contents/20260728/411723b8-f745-432f-97ee-b0de25454ef7"], ["Wikipedia", "https://ja.wikipedia.org/wiki/JR%E6%9D%B1%E6%B5%B7%E3%83%86%E3%82%AF%E3%83%8E%E3%82%AF%E3%83%AA%E3%82%A8%E3%82%A4%E3%83%88"]]},
 ];
 function companyBlock(){
   return `<h4 class="lsec">会社を知る</h4>
@@ -438,11 +457,13 @@ function companyBlock(){
       <div class="co-motto"><span>${c.mottoLabel}</span><p>${c.motto}</p></div>
       <p class="co-note">${c.mottoNote}</p>
       ${c.lists.map(([h, xs]) => `<h5>${h}</h5><ol>${xs.map(x => `<li>${x}</li>`).join("")}</ol>`).join("")}
+      <h5>主な役員<small>（${c.execAsof}）</small></h5>
+      <dl class="co-exec">${c.execs.map(([r, n, d]) => `<div><dt>${r}</dt><dd><b>${n}</b>${d ? `<span>${d}</span>` : ""}</dd></div>`).join("")}</dl>
       <h5>会社のデータ</h5>
       <dl class="co-facts">${c.facts.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join("")}</dl>
       <div class="links">${c.src.map(([t, u]) => `<a href="${u}" target="_blank" rel="noopener">${t} →</a>`).join("")}</div>
     </div></details>`).join("")}
-  <p class="lnote">理念やデータは2026年12月時点の公式資料・採用情報などから手でまとめたもので、自動更新はしません。</p>`;
+  <p class="lnote">理念・役員・データは2026年12月時点の公式資料・採用情報などから手でまとめたもので、自動更新はしません。</p>`;
 }
 
 /* ===== リニア工事マップ（縦の路線図。状況の色は linear.json と連動） ===== */
