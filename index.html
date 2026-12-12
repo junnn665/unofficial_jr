@@ -277,6 +277,17 @@ ol.route::before{content:"";position:absolute;left:9px;top:12px;bottom:12px;widt
 .quiz{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px 16px;display:flex;flex-direction:column;gap:14px}
 .quiz h3{margin:0;font-family:var(--f-display);font-size:19px}
 .quiz .qsub{margin:0;font-size:13px;color:var(--muted)}
+.qcount{display:flex;align-items:center;gap:6px;font-size:12.5px;color:var(--muted)}
+.qcount span{margin-right:4px}
+.qcount button{font:inherit;font-size:13px;min-height:36px;padding:0 14px;border-radius:18px;border:1.5px solid var(--line);background:var(--bg);color:var(--fg);cursor:pointer}
+.qcount button[aria-checked="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);font-weight:700}
+.qsec{margin:4px 0 -4px;font-family:var(--f-display);font-size:15px;display:flex;align-items:center;gap:8px}
+.qsec i{font-style:normal;font-family:"DotGothic16",var(--f-mono);font-size:11px;color:#ffa21f;background:#0b0b0b;border-radius:3px;padding:1px 6px;letter-spacing:.06em}
+.qsec small{font-size:11.5px;font-weight:400;color:var(--muted)}
+.qperiod.one{grid-template-columns:1fr}
+.qperiod.one button{flex-direction:row;flex-wrap:wrap;justify-content:center;gap:4px 10px}
+.qperiod button.miss{border-color:var(--c-unko)}
+.qreview li span{display:block;font-size:12.5px;color:var(--muted);margin-top:2px}
 .qperiod{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
 .qperiod button{min-width:0;font:inherit;text-align:center;align-items:center;border:1.5px solid var(--line);background:var(--bg);color:var(--fg);border-radius:10px;padding:12px 4px;cursor:pointer;display:flex;flex-direction:column;gap:2px}
 .qperiod button b{font-family:var(--f-display);font-size:14px;white-space:nowrap}
@@ -719,49 +730,80 @@ $("#savedbtn").addEventListener("click", () => { if (QUIZVIEW){ QUIZVIEW = false
 
 /* ===== 小テスト（quiz.json の問題から、選んだ期間の分を10問出す） ===== */
 let QUIZ = null, QUIZVIEW = false, QS = null;
+const isKaisha = q => q.k === "kaisha";
 function quizPool(days){
   if (!QUIZ) return [];
   const now = Date.now();
-  return QUIZ.questions.filter(q => (now - new Date(q.date + "T00:00:00+09:00")) / 864e5 <= days);
+  return QUIZ.questions.filter(q => !isKaisha(q) && (now - new Date(q.date + "T00:00:00+09:00")) / 864e5 <= days);
+}
+const kaishaPool = () => QUIZ ? QUIZ.questions.filter(isKaisha) : [];
+// 間違えたまま覚えていない問題（問題文で記録。正解すると消える）
+const missPool = () => { const m = new Set(store.get("quizMiss", [])); return QUIZ ? QUIZ.questions.filter(q => m.has(q.q)) : []; };
+function markMiss(q, wrong){
+  const m = new Set(store.get("quizMiss", []));
+  wrong ? m.add(q.q) : m.delete(q.q);
+  store.set("quizMiss", [...m]);
 }
 function shuffle(a){ a = a.slice(); for (let i = a.length - 1; i > 0; i--){ const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
-function quizStart(days, label){
-  const qs = shuffle(quizPool(days)).slice(0, 10).map(q => {
-    const order = shuffle(q.o.map((_, i) => i));          // 選択肢の並びも毎回シャッフル
-    return {...q, o: order.map(i => q.o[i]), a: order.indexOf(q.a)};
+// mode = {key, label, pool}
+function quizStart(mode, list){
+  const count = store.get("quizCount", 20);
+  const src = list || shuffle(mode.pool());
+  const qs = (count && !list ? src.slice(0, count) : src).map(q => {
+    const base = q.orig || q;
+    const order = shuffle(base.o.map((_, i) => i));          // 選択肢の並びも毎回シャッフル
+    return {...base, orig: base, o: order.map(i => base.o[i]), a: order.indexOf(base.a)};
   });
-  QS = {label, days, qs, i: 0, picked: null, score: 0, wrong: []};
+  QS = {mode, qs, i: 0, picked: null, score: 0, wrong: []};
   renderQuiz();
 }
+const MODES = {
+  92:  {key: "92",  label: "時事・直近3か月", pool: () => quizPool(92)},
+  183: {key: "183", label: "時事・直近6か月", pool: () => quizPool(183)},
+  366: {key: "366", label: "時事・直近1年",   pool: () => quizPool(366)},
+  kaisha: {key: "kaisha", label: "会社の基本", pool: kaishaPool},
+  miss: {key: "miss", label: "苦手な問題", pool: missPool},
+};
 function renderQuiz(){
   const box = $("#quiz");
   box.hidden = !QUIZVIEW;
   if (!QUIZVIEW) return;
   const best = store.get("quizBest", {});
   if (!QUIZ){ box.innerHTML = `<h3 id="qz-title">小テスト</h3><p class="qsub">問題を読み込めませんでした。時間をおいてもう一度開いてください。</p>`; return; }
+  const bestTxt = k => best[k] != null ? `<span>最高 ${best[k]}点</span>` : "";
   if (!QS){
-    const periods = [[92, "直近3か月"], [183, "直近6か月"], [366, "直近1年"]];
-    box.innerHTML = `<button type="button" class="qx" id="qx" aria-label="小テストを閉じる">×</button><span class="qbadge">★ 隠しコマンド発見 ★</span><h3 id="qz-title">期間を選んでスタート</h3>
-      <p class="qsub">JR東海のニュースから10問出題します。</p>
+    const count = store.get("quizCount", 20), nk = kaishaPool().length, nm = missPool().length;
+    box.innerHTML = `<button type="button" class="qx" id="qx" aria-label="小テストを閉じる">×</button><span class="qbadge">★ 隠しコマンド発見 ★</span><h3 id="qz-title">小テスト</h3>
+      <div class="qcount" role="radiogroup" aria-label="出題数"><span>出題数</span>
+        ${[[10, "10問"], [20, "20問"], [0, "全部"]].map(([v, t]) => `<button type="button" role="radio" aria-checked="${count === v}" data-c="${v}">${t}</button>`).join("")}</div>
+      <h4 class="qsec"><i>NEWS</i>時事ニュース</h4>
       <div class="qperiod">
-        ${periods.map(([d, l]) => { const n = quizPool(d).length;
-          return `<button type="button" data-days="${d}" data-label="${l}" ${n ? "" : "disabled"}><b>${l}</b><span>${n}問</span>${best[d] != null ? `<span>最高 ${best[d]}点</span>` : ""}</button>`; }).join("")}
+        ${[92, 183, 366].map(d => { const n = quizPool(d).length, l = MODES[d].label.replace("時事・", "");
+          return `<button type="button" data-m="${d}" ${n ? "" : "disabled"}><b>${l}</b><span>${n}問</span>${bestTxt(d)}</button>`; }).join("")}
       </div>
-      <p class="qsub">問題は${QUIZ.updated.replace(/-/g, "/")}時点のニュースから作っています。</p>`;
-    box.querySelectorAll(".qperiod button").forEach(b => b.onclick = () => quizStart(+b.dataset.days, b.dataset.label));
+      <h4 class="qsec"><i>IR</i>会社の基本<small>社長・役員・理念・業績</small></h4>
+      <div class="qperiod one"><button type="button" data-m="kaisha" ${nk ? "" : "disabled"}><b>JR東海・JRCKの基本</b><span>${nk}問</span>${bestTxt("kaisha")}</button></div>
+      ${nm ? `<h4 class="qsec"><i>MISS</i>苦手な問題</h4>
+      <div class="qperiod one"><button type="button" class="miss" data-m="miss"><b>間違えた問題だけ</b><span>${nm}問・正解すると外れます</span></button></div>` : ""}
+      <p class="qsub">時事の問題は${(QUIZ.questions.filter(q => !isKaisha(q)).map(q => q.date).sort().pop() || "").replace(/-/g, "/")}までのニュースから作っています。</p>`;
+    box.querySelectorAll(".qcount button").forEach(b => b.onclick = () => { store.set("quizCount", +b.dataset.c); renderQuiz(); });
+    box.querySelectorAll(".qperiod button").forEach(b => b.onclick = () => quizStart(MODES[b.dataset.m]));
     $("#qx").onclick = closeQuiz;
     return;
   }
-  const n = QS.qs.length;
+  const n = QS.qs.length, M = QS.mode;
   if (QS.i >= n){
     const pts = Math.round(QS.score / n * 100);
-    if (best[QS.days] == null || pts > best[QS.days]){ best[QS.days] = pts; store.set("quizBest", best); }
-    const msg = pts === 100 ? "全問正解！JR東海ニュースの達人です" : pts >= 70 ? "よく追えています" : pts >= 40 ? "あと少し。ニュースを見返してみましょう" : "まずはニュース一覧をチェック！";
-    box.innerHTML = `<h3 id="qz-title">結果（${QS.label}）</h3>
+    if (M.key !== "miss" && !QS.retry && (best[M.key] == null || pts > best[M.key])){ best[M.key] = pts; store.set("quizBest", best); }
+    const msg = pts === 100 ? "全問正解！ばっちり覚えています" : pts >= 70 ? "よく覚えています" : pts >= 40 ? "あと少し。間違えた問題をもう一度やってみましょう" : "まずは間違えた問題から覚えていきましょう";
+    box.innerHTML = `<h3 id="qz-title">結果（${M.label}${QS.retry ? "・やり直し" : ""}）</h3>
       <p class="qscore">${QS.score}<small> / ${n}問正解</small></p><p class="qsub">${msg}</p>
-      ${QS.wrong.length ? `<ul class="qreview">${QS.wrong.map(q => `<li><b>${esc(q.q)}</b>正解：${esc(q.o[q.a])}</li>`).join("")}</ul>` : ""}
-      <div class="qact"><button type="button" id="qagain">もう一度（${QS.label}）</button><button type="button" class="sub" id="qback">期間を選び直す</button><button type="button" class="sub" id="qclose">ニュースに戻る</button></div>`;
-    $("#qagain").onclick = () => quizStart(QS.days, QS.label);
+      ${QS.wrong.length ? `<ul class="qreview">${QS.wrong.map(q => `<li><b>${esc(q.q)}</b>正解：${esc(q.o[q.a])}<span>${esc(q.e)}</span></li>`).join("")}</ul>` : ""}
+      <div class="qact">${QS.wrong.length ? `<button type="button" id="qwrong">間違えた${QS.wrong.length}問をもう一度</button>` : ""}
+        <button type="button" class="${QS.wrong.length ? "sub" : ""}" id="qagain">別の問題で（${M.label}）</button>
+        <button type="button" class="sub" id="qback">選び直す</button><button type="button" class="sub" id="qclose">ニュースに戻る</button></div>`;
+    if (QS.wrong.length) $("#qwrong").onclick = () => { const w = QS.wrong; quizStart(M, shuffle(w)); QS.retry = true; renderQuiz(); };
+    $("#qagain").onclick = () => quizStart(M);
     $("#qback").onclick = () => { QS = null; renderQuiz(); };
     $("#qclose").onclick = closeQuiz;
     return;
@@ -769,14 +811,16 @@ function renderQuiz(){
   const q = QS.qs[QS.i], done = QS.picked != null, right = done && QS.picked === q.a;
   const d = q.date.split("-");
   box.innerHTML = `<button type="button" class="qx" id="qx" aria-label="小テストを閉じる">×</button><div class="qprog"><span>${QS.i + 1} / ${n}</span><i style="--p:${(QS.i + (done ? 1 : 0)) / n * 100}%"></i><span>${QS.score}問正解</span></div>
-    <span class="qdate">${+d[1]}月${+d[2]}日のニュース</span>
+    <span class="qdate">${isKaisha(q) ? "会社の基本" : `${+d[1]}月${+d[2]}日のニュース`}</span>
     <p class="qq" id="qz-title">${esc(q.q)}</p>
     <div class="qopts">${q.o.map((t, i) => `<button type="button" data-i="${i}" ${done ? "disabled" : ""} class="${done && i === q.a ? "ok" : done && i === QS.picked ? "ng" : ""}"><span class="k">${"ABCD"[i]}</span>${esc(t)}</button>`).join("")}</div>
     ${done ? `<div class="qfb${right ? "" : " ng"}" role="status"><b>${right ? "正解！" : "残念！ 正解は " + "ABCD"[q.a]}</b>${esc(q.e)}</div>
       <div class="qact"><button type="button" id="qnext">${QS.i + 1 < n ? "次の問題へ" : "結果を見る"}</button></div>` : ""}`;
   box.querySelectorAll(".qopts button").forEach(b => b.onclick = () => {
     QS.picked = +b.dataset.i;
-    if (QS.picked === q.a) QS.score++; else QS.wrong.push(q);
+    const ok = QS.picked === q.a;
+    if (ok) QS.score++; else QS.wrong.push(q);
+    markMiss(q.orig || q, !ok);
     renderQuiz();
   });
   $("#qx").onclick = closeQuiz;
