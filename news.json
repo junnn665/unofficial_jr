@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-12T13:21+09:00",
- "checked": "2026-12-12T13:21+09:00",
+ "updated": "2026-12-12T22:29+09:00",
+ "checked": "2026-12-12T22:29+09:00",
  "items": [
   {
    "date": "2026-12-12",
@@ -89,6 +89,61 @@
    "auto": true,
    "added": "2026-12-12T13:21+09:00",
    "g": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAzcnVlY3hJbFdlQW1RQTYwcnR3QWxKRk0tR2hKTWtKOUd3NmEyeUYtQUo2OHdqdGZrRms4Y0pLM0hBTmUtZENUcTlDTkdqUDgxWlE1MDkwX2hjemZtZFpJ?oc=5"
+  },
+  {
+   "date": "2026-12-12",
+   "cat": "shinkansen",
+   "title": "JR東海グループが「初の試み」土地購入してホテル開発 東海道新幹線駅近くに立地、富裕層取り込みへ（京都新聞）",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5tdnJwTktKSlpjdldzOG9YSWVfU1Yxd2RrNzRWZXRpd2FsWDhhVVY3bFU5LU1ZMjRfcUgzbjBWMVlfS3A4WWtVVzltRkZiZVlkcHRKTW8zeGhrT2tmOHhWTjVEeTFPN1ExcjNBeGRsQnNJY0d4TW5rNXpNcG9XVEE?oc=5",
+   "src": "Yahoo!ニュース",
+   "auto": true,
+   "added": "2026-12-12T22:29+09:00",
+   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5tdnJwTktKSlpjdldzOG9YSWVfU1Yxd2RrNzRWZXRpd2FsWDhhVVY3bFU5LU1ZMjRfcUgzbjBWMVlfS3A4WWtVVzltRkZiZVlkcHRKTW8zeGhrT2tmOHhWTjVEeTFPN1ExcjNBeGRsQnNJY0d4TW5rNXpNcG9XVEE?oc=5"
+  },
+  {
+   "date": "2026-12-12",
+   "cat": "other",
+   "title": "本日公表! 2027年3月鉄道各社一斉ダイヤ改正まとめ！",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE15OTBlRktNdWIzLWh4bzdWQ0Q3dFp3Qm1qMnNDTTZkUDI5LXFnR2laWVI0ejdGSlNXaWY2eTZ5ZlNzU3kwejExbkZDZTNXdFFDcDlIQl9iYzY?oc=5",
+   "src": "鉄道時刻表ニュース",
+   "auto": true,
+   "added": "2026-12-12T22:29+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Gdjc2SHNxOEg0Qi12eTh5MlpqR0taUS0tYU1ScG5UcF95dnRxYlpRWGlsdjE2eUE1V1kzZzZLZHhGeVNVZDU3VDZjZnM2c2RmcDlPQ1Y1YmkzQQ?oc=5"
+  },
+  {
+   "date": "2026-12-12",
+   "cat": "event",
+   "title": "富士山型ご飯にワサビどら焼きなど14品…学生シェフのコース料理を列車内で JR東海×専門学校の特別ツアー",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9hWVNkT19HbVhjT054TkdhZHV3UWZ5bU1mS3hERFdJVXFUWGJERURXMlJWOU5PbWpLLU9Dc0trbW9iN1Y1Q19veTFxNmRfQQ?oc=5",
+   "src": "静岡新聞DIGITAL",
+   "auto": true,
+   "added": "2026-12-12T22:29+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9hWVNkT19HbVhjT054TkdhZHV3UWZ5bU1mS3hERFdJVXFUWGJERURXMlJWOU5PbWpLLU9Dc0trbW9iN1Y1Q19veTFxNmRfQQ?oc=5"
+  },
+  {
+   "date": "2026-12-12",
+   "cat": "shinkansen",
+   "title": "新横浜23時59分着 東海道・山陽新幹線、臨時「のぞみ」新設",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5nVVdXUHdyRVpZUmhUYldDNDM1TEtGR2EwMTE4bE1mZ013YTEwYmdiX19iVUlGckFRN0VIZFI5eVBIU1Jxd0h0ZzZzTGhsUWY2QUZYUVBpUnR4bFd6aEVn?oc=5",
+   "src": "千葉テレビ放送株式会社",
+   "auto": true,
+   "added": "2026-12-12T22:29+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5nVVdXUHdyRVpZUmhUYldDNDM1TEtGR2EwMTE4bE1mZ013YTEwYmdiX19iVUlGckFRN0VIZFI5eVBIU1Jxd0h0ZzZzTGhsUWY2QUZYUVBpUnR4bFd6aEVn?oc=5"
+  },
+  {
+   "date": "2026-12-12",
+   "cat": "linear",
+   "title": "手遅れになる前にリニア中央新幹線計画は中止すべきではないか／樫田秀樹氏（フリージャーナリスト）",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kUDQtaDdJSV94eGU0ZG9haGg0Wk9WYi0zS25RZnVIc3BrN1NfNXdOelVYNC1SVFhOX0VHcUxuU19TQWI2U09aODFYQmFNdGZpMUhtMlo0bm0zY2xZTFQ5bFZkTWhIMzJsTXdZbFVnbVNaMXh0VGI4MUtnTlBuZnc?oc=5",
+   "src": "Yahoo!ニュース",
+   "auto": true,
+   "added": "2026-12-12T22:29+09:00",
+   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kUDQtaDdJSV94eGU0ZG9haGg0Wk9WYi0zS25RZnVIc3BrN1NfNXdOelVYNC1SVFhOX0VHcUxuU19TQWI2U09aODFYQmFNdGZpMUhtMlo0bm0zY2xZTFQ5bFZkTWhIMzJsTXdZbFVnbVNaMXh0VGI4MUtnTlBuZnc?oc=5"
   },
   {
    "date": "2026-12-11",
@@ -927,6 +982,50 @@
    "g": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE03OEV1SWQ5STdFdXAtaF9MLUFQSnBuRmFSb0N4VmdyLWRSSjljNURfODkwNUx0UXFneTlmeGFJa20wd1BLSVZmSGZnaDkzcDBReHVZblB6cnV4bnduellr?oc=5"
   },
   {
+   "date": "2026-12-11",
+   "cat": "shinkansen",
+   "title": "JR来年3月にダイヤ改正 新幹線「ひかり」自由席は前後計5両に 御殿場線はすべて「ワンマン」に（静岡朝日テレビ）",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzNDNjaENtWmJTV0xYS0xZY19yM1lndkpYY0g4bjdtNG80akpIb1ktd1ZwQ1M0ZGVTdFBmdnpMaE5aVFdTOGFrcmo0a0FfamJVZWJXS0xLTG5jX25za0x3Nnp6MEVmZzFQYUNXVzNjSDJzelpaSWN3TElJQmttZGs?oc=5",
+   "src": "Yahoo!ニュース",
+   "auto": true,
+   "added": "2026-12-12T22:29+09:00",
+   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzNDNjaENtWmJTV0xYS0xZY19yM1lndkpYY0g4bjdtNG80akpIb1ktd1ZwQ1M0ZGVTdFBmdnpMaE5aVFdTOGFrcmo0a0FfamJVZWJXS0xLTG5jX25za0x3Nnp6MEVmZzFQYUNXVzNjSDJzelpaSWN3TElJQmttZGs?oc=5"
+  },
+  {
+   "date": "2026-12-11",
+   "cat": "shinkansen",
+   "title": "東海道新幹線「ひかり」、一部列車は「自由席4両」に 自由席配置も「編成前後」に変更、2027年3月から（鉄道コム）",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5TRHpGQU1oMjdVY2tMQmRCb0JySDF2VVJfbGNhcVRUWEVhUVRPSnByaFFPd0NQWDdYX0NmdW9iY3E2UFF6YXFPYm9NOTl4cWRFbGFZajBtVXNOV3hTVmhtaXNaWHJiaDZqZlE0ZkVXQkwyX0NzbnBYUWM0OHFLMzA?oc=5",
+   "src": "Yahoo!ニュース",
+   "auto": true,
+   "added": "2026-12-12T22:29+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5BcnIxbV9SbmdtNFFSN1dEMTRNWWN3WnoyZURJSWE0aFRmWDliR0JEb2ZnblowMWUzLTM1ajJMcDV0d1dlaEdOWUFR?oc=5"
+  },
+  {
+   "date": "2026-12-11",
+   "cat": "shinkansen",
+   "title": "【速報】東海道新幹線 首都圏6時台発の「のぞみ」最大15本の運行へ 来年3月のダイヤ改正で（読売テレビ）",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBYT0RHVXFMdTFJb1gzdWM4T09Ockxya083cFlKNXVFcGhkTTNBbHN3YU5GVXlTaFBMb0FNaEx6MDBoRUt2RHJFcl8ySEM1VUhTNXNSTFV0QjVvMzRlRG5CbFYzRXlfeW1qTy1GaGpTT3h4dWdubVQzMnptNEdKVVk?oc=5",
+   "src": "Yahoo!ニュース",
+   "auto": true,
+   "added": "2026-12-12T22:29+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9MYUtIUlRIX004R1A5blRyQ0ZCMWVLa1IzMGRMbF8ySVhKNDNLY1dEU05Sei15cnM2d2d3TG5vV3Z0VHNHQlJLcW5jMk1BQnRCbUpXbG5OVl9jUGdtNF9vUE0yaDgwYWM?oc=5"
+  },
+  {
+   "date": "2026-12-11",
+   "cat": "shinkansen",
+   "title": "東海道新幹線「のぞみ」増便などダイヤ改正へ 一部の「ひかり」では自由席縮小（2026年12月11日掲載）",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1kVjF3eUZ4OThnRmNpd1FLandmRS1UOTdDYmhGVE9rSXZ6TFZhZWJxUUhJejBmbjhrRFFHdnJtb1BwRFowR0duN1owWDdUbkloclJSVUJ2d1FuY0ptVFU2UURHb3BqeERUem5RMG9DU3pucDRxcTVyQTZJQ0M?oc=5",
+   "src": "日テレNEWS NNN",
+   "auto": true,
+   "added": "2026-12-12T22:29+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBjYzBGZGJzQV90VDNuSFRkandJXzhOSUkweFZIN3hROTFZN1BtT1J2QldLUk1tMGFCLW9MajFDaHRCZndxaEgwUjYtWQ?oc=5"
+  },
+  {
    "date": "2026-12-10",
    "cat": "shinkansen",
    "title": "JR東海、新幹線ホームドアを全駅に 静岡・豊橋駅に29年春 浜松・掛川駅は30年代：ニュース",
@@ -1686,6 +1785,28 @@
    "g": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NeXZnM2RMbTlVWW13V3pOREg0SFJiend2MFZleERZUXMxX2NIWGFKakpOWnp6dWR2cDltaldUNnV3aUdhVTA4X3UxR3hsNU5aQkVEWVgyX01jbDdQM240?oc=5"
   },
   {
+   "date": "2026-12-10",
+   "cat": "linear",
+   "title": "【リニア】ボーリング調査で「明らかな断層は認められない」 静岡県の環境影響審査会（LOOK）",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9VTUVCdHAySmIwbXhOb2U4dUphUGU5TEVJdC0yZkpoMmg4YVY2MTBMck5LX0hfbEdOWHhxTnk3VUtNVVNrMmRhWk9zaVpzcUdZdmFnT2xFdW1MSmZaT0M2WTdtZWYtQ1VkUS1XbXdCYzg?oc=5",
+   "src": "ｄメニューニュース",
+   "auto": true,
+   "added": "2026-12-12T22:29+09:00",
+   "g": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5LTkJJWmJtWGx5ODlNWUR1ZGl1Y1NPNWdhd2RvaUF3LTczbEhBdEJSN0RZYjMwZVdGUEZfZy01SGJ6d1p6ZTVVdFVpY0syeEY2dE5GbDg3dmxEZHpiV3otWWdQbi0tVGt2SmJuM29n?oc=5"
+  },
+  {
+   "date": "2026-12-10",
+   "cat": "linear",
+   "title": "【リニア】川勝前知事は「土俵に乗ると言った」のに… JRが開業見通し年内公表断念 座長が語る秘話 静岡（LOOK）",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE83NElJVGdBb0lBbFZsWHJzUGVPV1BmT0V4N19Kak41MVd3TzNBOFNJYTBxX1l0Z0NXNDhhQ1QxVU1JalNWZ2FaOXY4enVaYS1XdlNraGFfZzQxc0NfTEJHY2NLaFFySFdQOWVNX3l3bkc?oc=5",
+   "src": "ｄメニューニュース",
+   "auto": true,
+   "added": "2026-12-12T22:29+09:00",
+   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE95eDRCeDVudnkxRlFqWVVtWGh1ZU5pS3A3RFBuRWR1Y2w4QUpqb01oVG5Jd0VGc1B1Ri1oUUppUG5GTDhaRWhFc1BuaVIxajRYTjV3MEJhQUVWZHJGQ1BUR2I5ckdQZXdZbHl3TzJMdXN4OWtTY0gwLS0wdUxFTkU?oc=5"
+  },
+  {
    "date": "2026-12-09",
    "cat": "kaisha",
    "title": "開業時期の早期明確化を 阿部知事がJR東海社長と会談 県内工区の工期堅持も要請",
@@ -2398,6 +2519,17 @@
    "src": "YouTube",
    "auto": true,
    "added": "2026-12-12T13:21+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE54bkNkb0h5NGlPcXowV3ljTnhRY2dxWGszMUNHZUtKRDlBTTdNckJYUmhQZXJobnQ1d3ZsZVhqYlZoRzZfWlh6ZEtJNnZ1U2Nkclc3NG5EZEhqbW14?oc=5"
+  },
+  {
+   "date": "2026-12-09",
+   "cat": "shinkansen",
+   "title": "2026年10月16日 ドクターイエローT5編成のぞみ検測下り",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE44T0FYZXJFbXlyaG9NN3B2bVA5aFBXVG5iZ2R4R1BscVFFdlJybXI3ekhkT1d4cHpxd3hlUXpLYk1Zd1M0ZlpyTkFLN2dBeDZ3dzZFbG4yOVRJOXIz?oc=5",
+   "src": "YouTube",
+   "auto": true,
+   "added": "2026-12-12T22:29+09:00",
    "g": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE54bkNkb0h5NGlPcXowV3ljTnhRY2dxWGszMUNHZUtKRDlBTTdNckJYUmhQZXJobnQ1d3ZsZVhqYlZoRzZfWlh6ZEtJNnZ1U2Nkclc3NG5EZEhqbW14?oc=5"
   },
   {
@@ -3796,6 +3928,28 @@
    "auto": true,
    "added": "2026-12-10T13:19+09:00",
    "g": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9MM3VjSnF6Vk0wQzI2eER5SEJIdlNGaUJsSVRydW9vc05zRFdMc21tcVZCa3VUdGcyaXZVV19aQnd6MHBxcHhGNGZkaURNOG0zNlFfSW9yRUVPRFUya0lCLU0zREFxdms?oc=5"
+  },
+  {
+   "date": "2026-12-06",
+   "cat": "zairai",
+   "title": "画像31 / 50＞飛騨牛や白川郷、温泉からの絶景も！大阪から「特急ひだ」に乗って飛騨高山を満喫してみた",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB1bkt4T2xxc2l5bDU0bWxxTDZZZmVsVDk5ejR1UGF5RG1RLVIwYUtqbkw5eEFTbFpmU1FMRWtUZC1NR1pjWlA1aFpza0pLQl9OYUlsQnZ4RGtBZ2xNRzdaSXV0dmFtNm1ERHRHdEl3?oc=5",
+   "src": "ウォーカープラス",
+   "auto": true,
+   "added": "2026-12-12T22:29+09:00",
+   "g": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB1bkt4T2xxc2l5bDU0bWxxTDZZZmVsVDk5ejR1UGF5RG1RLVIwYUtqbkw5eEFTbFpmU1FMRWtUZC1NR1pjWlA1aFpza0pLQl9OYUlsQnZ4RGtBZ2xNRzdaSXV0dmFtNm1ERHRHdEl3?oc=5"
+  },
+  {
+   "date": "2026-12-06",
+   "cat": "shinkansen",
+   "title": "新幹線５００系、来年１月に引退 ＪＲ西日本、ドクターイエローも",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBkNWUxa1ZVZXNxa0wyYUNyVlVtWmh3U2VDcENjTEE5RHoyM0MxWEpBdU5IcUhEVEdjNjZCSWdOTnloN2EyRmp0anFBTFZ6UWQ3Um1IUXh1NjF0ckxkQ3JQaU5paVNmbS1rdkZvNWNIaGtMWUE?oc=5",
+   "src": "山陽新聞",
+   "auto": true,
+   "added": "2026-12-12T22:29+09:00",
+   "g": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBkNWUxa1ZVZXNxa0wyYUNyVlVtWmh3U2VDcENjTEE5RHoyM0MxWEpBdU5IcUhEVEdjNjZCSWdOTnloN2EyRmp0anFBTFZ6UWQ3Um1IUXh1NjF0ckxkQ3JQaU5paVNmbS1rdkZvNWNIaGtMWUE?oc=5"
   },
   {
    "date": "2026-12-05",
@@ -16347,160 +16501,6 @@
    "auto": true,
    "added": "2026-11-16T20:46+09:00",
    "g": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE52akNBR0hDMDlHWHFNSS1OVnVGR3hRdzBkYi1rLVJac3ZEVk55cEZSY0RpdGlJbHhGRG96c2ZNN2FPdzhvV2VKWXBwQ0ptUQ?oc=5"
-  },
-  {
-   "date": "2026-11-16",
-   "cat": "other",
-   "title": "500系・ドクターイエロー 引退ロゴ入りアクリルコースター 販売",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZm9uaDBfT2FIdV9EZ25Qa25Tb3hSTVhsVS03bUVndDV1VGRORU1INVZSRXhham15Q1dfNGtXTjZMczdaZVpKM2E0TWFBaVI0Z3NTYnljRGlPcXlMOVhCYjR3WTM1NTNnRWZPS25WaC1yZlM3XzZ0MWZoM1lwRUlxaGdCVWtTbzBkbDg5MktQM2TSAYMBQVVfeXFMTXYxbjVHQTRTVHZWODNYY2FCMjVrZ0ZjdlNIanV5TlZWWlFKSGlDMGI0NHFFbGE1MzZYU3lNblY5QjN3YkhCTk11MGtlbDJaekpXeWFtRDItUkpULVpCczdlQ0xTRlN5emFZN2RqYTQyQU1DMEZxUlR0UjhCdGh3ZzRmYU0?oc=5",
-   "src": "ｄメニューニュース",
-   "auto": true,
-   "added": "2026-11-16T20:46+09:00",
-   "g": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5IT3pvSFdqcmFrcHBTbmg0aUU0M3BuV0pvSUdXaXJYNlNfbFRBQ240a2h6MkNkdzAxdXZ0Q2dTWm5FeUdURFR0YXctbGVjUFM1VmpGdmsyR3l4TWZDM29wMWFxWmIxMV9QOUNsSg?oc=5"
-  },
-  {
-   "date": "2026-11-16",
-   "cat": "shinkansen",
-   "title": "走り続けた軌跡に、ありがとう。「５００系新幹線」＆「ドクターイエロー」引退公式ロゴデザイン メモリアルなアクリルコースターを新発売！ (2026年11月16日掲載)",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5HV0pUc2drZVhlYV9xQkNpejdrYWxmOURLclZua0pMZ2NGRGloQlUxeTdoSGI0Y3MtRWhaWnYwMFphZVJ2cVdQNVFWVGdrdjBVWldJdmJ1TkF5TGhyUy1EYjR3?oc=5",
-   "src": "ライブドアニュース",
-   "auto": true,
-   "added": "2026-11-16T20:46+09:00",
-   "g": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5IT3pvSFdqcmFrcHBTbmg0aUU0M3BuV0pvSUdXaXJYNlNfbFRBQ240a2h6MkNkdzAxdXZ0Q2dTWm5FeUdURFR0YXctbGVjUFM1VmpGdmsyR3l4TWZDM29wMWFxWmIxMV9QOUNsSg?oc=5"
-  },
-  {
-   "date": "2026-11-16",
-   "cat": "event",
-   "title": "「仕事への活力を与えてくれる特別な存在でした。」歴代T1～T5編成への感謝を込めた引退記念オリジナルグッズを新発売！",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBsdWlBNkFuOW5aYWtCLXBndkxCczk3UFJSX25lcG5HRlBCRWpXcmRUOGo4QkQ3QVl5OXJVeHRuYWotV0E?oc=5",
-   "src": "Digital PR Platform",
-   "auto": true,
-   "added": "2026-11-16T20:46+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9FNm5tcHIzMG5admtQSEdzek55UjFLdHZQa1BmWk1TUjEwRUhsSlp3b2xpb3FCSG1SdzFJTEZELVMzbWJLUm92YVYwa2QxR2p0TkJXZTBmbzg1cjJQMXhCTFB3cGhsb2hm?oc=5"
-  },
-  {
-   "date": "2026-11-16",
-   "cat": "eki",
-   "title": "コートヤード・バイ・マリオット京都駅が開業 JR東海G：ニュース",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1HUjY4cEFhVTZuUE9nYzVKMFFTUlVwX2Z6QlVoV1BnOFdXTWdFLW1SSjl5NGdiaXdjOGdGSXNYOW4tX3BUVzdENHA1U05aSjdXeWNnU2RKM3otYUVjWU5Z?oc=5",
-   "src": "中日BIZナビ",
-   "auto": true,
-   "added": "2026-11-17T07:21+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5yTDZsSG56T2Rhd2k0VkZGYjA3Qy1yUmtaTDIyT0RiUllaYnFkMmhJU1RXNDh5bW9RcHZsd1JRLVpiQ0MxZmhialp2VG1hZTdzUFN1X1poa2haSC1UeUJfWWVSNGdsekNO?oc=5"
-  },
-  {
-   "date": "2026-11-16",
-   "cat": "eki",
-   "title": "ＪＲ東海、京都駅前にホテル開業",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4yQ1JzVVJuS0RuMXZOVEplamk0Szg0V1drUzdneGtPQTRKTHhsV0RfYWxpSlRLcktlbk1iSll0SWJ1bWpqRXlsSXhLZW9OUDgyX05McFRfcXVFS0p6aVE?oc=5",
-   "src": "下野新聞社",
-   "auto": true,
-   "added": "2026-11-17T07:21+09:00",
-   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZRkE1cUtGcDc3VFJnX0Qya1hZUWFib04wUTdOam1CamtOa21jQkh2MEFlRlZBU2h0dW14VlNKYW5ia2RVc0JybVFrY0dWYTJibVc4Mkx3bEtMVW5xSjFROTRfLWhGcHd2NDZsQ0UxcnczaFU5V1hQNHYyQVpvcEU?oc=5"
-  },
-  {
-   "date": "2026-11-16",
-   "cat": "eki",
-   "title": "JR東海、京都駅前にホテル開業 関西2軒目、収益源を多様化",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4zejZ5NDdzckNiUzJmSzdLSXZ6cjVPUnBPd3NqOFhoUEhlMXhod2hXVjVEbXFfNWZmMTZ4UkotSFlSTlo1Mm1kcXNjQm5kU3ZkSGFFb05n?oc=5",
-   "src": "西日本新聞me",
-   "auto": true,
-   "added": "2026-11-17T07:21+09:00",
-   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZRkE1cUtGcDc3VFJnX0Qya1hZUWFib04wUTdOam1CamtOa21jQkh2MEFlRlZBU2h0dW14VlNKYW5ia2RVc0JybVFrY0dWYTJibVc4Mkx3bEtMVW5xSjFROTRfLWhGcHd2NDZsQ0UxcnczaFU5V1hQNHYyQVpvcEU?oc=5"
-  },
-  {
-   "date": "2026-11-16",
-   "cat": "linear",
-   "title": "リニア開業時期いつ？ 自治体や経済団体 事業への影響懸念",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBuczMwZjdvN1Vxam1Nb2lhUXpMNWZxTWRJdnllQ0ZNcUQxR2Y0SXFtWWZTYms4OTZONFFvR0VUcTRNbXlUX3RYR2hybG8yMGJ6aW80OE9OQUFGV3RISU1Od2Q1aGM?oc=5",
-   "src": "sannichi.co.jp",
-   "auto": true,
-   "added": "2026-11-17T07:21+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBuczMwZjdvN1Vxam1Nb2lhUXpMNWZxTWRJdnllQ0ZNcUQxR2Y0SXFtWWZTYms4OTZONFFvR0VUcTRNbXlUX3RYR2hybG8yMGJ6aW80OE9OQUFGV3RISU1Od2Q1aGM?oc=5"
-  },
-  {
-   "date": "2026-11-16",
-   "cat": "event",
-   "title": "ドクターイエロー 引退記念オリジナルグッズ 販売（2026年11月20日～）",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB6N1U4a2VjWk5nM0xzRWJDWldVSFB2ejhKczFBU3F6MkNySFgtQWtYbC00QzdDN0RjLXcyZlpKOUllWDI3YnpONEFjOFk?oc=5",
-   "src": "Tetsudo.com（鉄道コム）",
-   "auto": true,
-   "added": "2026-11-17T07:21+09:00",
-   "g": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aR2RzY1VuLWJ5UUltd2pUdnp2cF9Zd2VfWnpVS2YxVDRtVGxQdkhwLVA2WDFxNXMwNlhtUVVGTHhNV3B2a0VsdlE1SmZ2V08yb1dUMkhvRXo0RmJzMGduVHhEd1R1YjlmMXpSSg?oc=5"
-  },
-  {
-   "date": "2026-11-16",
-   "cat": "event",
-   "title": "ドクターイエロー 引退記念オリジナルグッズ 販売",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBweEttWXEyeHRmdm5MLXJWM2dEc2dWWmJKWU9RcEtIOWhiemZId1IxczFIVzFtTEJKbDQxaUhyOGNaUnpSb0tpZ081VmQyR1MyckxiYTBKUGtaSWFaTnVRdllaTnA3X3VnVkF5b0t4ZEFLYVdfSTFDM3YtUlNoQdIBgwFBVV95cUxPWTN5b3VwUFFsclVuYXpTWGt3bUhsUDBqUGhISloyVTczZ3ZoeV83aVBDbl9hTFR6YldLZGtRM1ZXd3V6WE9IQVBQTldPYkhjZlVFRUNtcXZEOS1qc2RzWE5Tb0trek9SZGR3d0xBYXJ4U0FJY2FlbGdOWTJHUjc4QjhIdw?oc=5",
-   "src": "ｄメニューニュース",
-   "auto": true,
-   "added": "2026-11-17T07:21+09:00",
-   "g": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aR2RzY1VuLWJ5UUltd2pUdnp2cF9Zd2VfWnpVS2YxVDRtVGxQdkhwLVA2WDFxNXMwNlhtUVVGTHhNV3B2a0VsdlE1SmZ2V08yb1dUMkhvRXo0RmJzMGduVHhEd1R1YjlmMXpSSg?oc=5"
-  },
-  {
-   "date": "2026-11-16",
-   "cat": "eki",
-   "title": "【写真】ＪＲ東海、京都駅前にホテル開業 関西２軒目、収益源を多様化",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1NWHVDNjY3QUtFc3RmRnhiNUVxZDZucFpVMHUxcm1Td3JlTGRkSXRGMU56VUo2d1N6ODZwN1BxdkRnM3JaMHhGX3RsaWlIeVd2dzdDaTZzOGZZZEU3RGc2OVNUTU1CYmJ0?oc=5",
-   "src": "南日本新聞",
-   "auto": true,
-   "added": "2026-11-17T13:39+09:00",
-   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZRkE1cUtGcDc3VFJnX0Qya1hZUWFib04wUTdOam1CamtOa21jQkh2MEFlRlZBU2h0dW14VlNKYW5ia2RVc0JybVFrY0dWYTJibVc4Mkx3bEtMVW5xSjFROTRfLWhGcHd2NDZsQ0UxcnczaFU5V1hQNHYyQVpvcEU?oc=5"
-  },
-  {
-   "date": "2026-11-16",
-   "cat": "event",
-   "title": "【ライブレポート】『FM大阪 \"推したい夢\" 超ときめき(ハート)宣伝部のめっちゃわかりみ～!!超(ハート)わかりみ～てぃんぐ!! Vol.3 supported by JR東海』11月13日（金）に開催しました！",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE93RzZwQnRYeExtaS0zME42M1BKRjU2WlUtX1c1Q2ZBa04xa1FTMmNkakU0TnF6MW0tc0hpcHBGNi1PSE5vYlZZbnc4dGRaeXFOVUlZQ2U3S2FIb3dCWTVaeUZmdGl6bXFHVmFR?oc=5",
-   "src": "時事ドットコム",
-   "auto": true,
-   "added": "2026-11-17T13:39+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1HMDVWazN1VHQtUjBQc202XzVJejVPZ2dmRUhXc3lva3JQdGh5Y0FxeHJYei1FZE13Q00wMGxKNXF3SUJfbmZyVmZJVkJtSUJ0cWZWa182Yk5KQWZ1QWQ0WWFlV1p3Z1hf?oc=5"
-  },
-  {
-   "date": "2026-11-16",
-   "cat": "other",
-   "title": "祝・復活【元国鉄・JR東海119系】えちぜん鉄道7003号車（元カイリュートレイン）",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1uNW5MN3VaSEJfZjBQdUFVMXRoSElOaHNOcll0cDdHTkoxUTNLWm5KM3h6YnFlTWd3YW5jV196R1pyYktPUE5kd2VHYUIxTUdyZnhGUDhvclNDX3Rn?oc=5",
-   "src": "YouTube",
-   "auto": true,
-   "added": "2026-11-17T23:41+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1uNW5MN3VaSEJfZjBQdUFVMXRoSElOaHNOcll0cDdHTkoxUTNLWm5KM3h6YnFlTWd3YW5jV196R1pyYktPUE5kd2VHYUIxTUdyZnhGUDhvclNDX3Rn?oc=5"
-  },
-  {
-   "date": "2026-11-16",
-   "cat": "other",
-   "title": "500系・ドクターイエロー 引退ロゴ入りアクリルコースター 販売（2026年11月20日～）",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5paUc0RE45T2d1clpTc01JOWo1MVJ1ZUJVdU9aYXAxU2FuZVhjSDNJVG1BeEFWNDRfM19GMVlGZjh2alhoOFYyU2JEMjU?oc=5",
-   "src": "Tetsudo.com（鉄道コム）",
-   "auto": true,
-   "added": "2026-11-17T23:41+09:00",
-   "g": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5IT3pvSFdqcmFrcHBTbmg0aUU0M3BuV0pvSUdXaXJYNlNfbFRBQ240a2h6MkNkdzAxdXZ0Q2dTWm5FeUdURFR0YXctbGVjUFM1VmpGdmsyR3l4TWZDM29wMWFxWmIxMV9QOUNsSg?oc=5"
-  },
-  {
-   "date": "2026-11-16",
-   "cat": "eki",
-   "title": "JR東海、京都駅近くにマリオット系ホテル開業",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9PSGNuN3hVWEdjc1phRnBxeldieFNDRjgtX21qdkJXSDhzNzhjNGpEZlpNTjNMZnRRLVBBMmFqZXA3bzB6cmxkVE9RVUQxM1lldFZ3ZkY2UURzSzYtRjhQbTg3SHVKdnBEU0MxXw?oc=5",
-   "src": "日本経済新聞",
-   "auto": true,
-   "added": "2026-11-18T08:00+09:00",
-   "g": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9PSGNuN3hVWEdjc1phRnBxeldieFNDRjgtX21qdkJXSDhzNzhjNGpEZlpNTjNMZnRRLVBBMmFqZXA3bzB6cmxkVE9RVUQxM1lldFZ3ZkY2UURzSzYtRjhQbTg3SHVKdnBEU0MxXw?oc=5"
   },
   {
    "date": "2026-10-02",
