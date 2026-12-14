@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14T10:08+09:00",
- "checked": "2026-12-14T10:08+09:00",
+ "updated": "2026-12-15T00:52+09:00",
+ "checked": "2026-12-15T00:52+09:00",
  "items": [
   {
    "date": "2026-12-14",
@@ -45,6 +45,358 @@
    "auto": true,
    "added": "2026-12-14T10:08+09:00",
    "g": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE52RHRYd0U5akdhRlFRWmdHYzR5a0NKbERHd0VQN0o4a241SC1FTEo1RXk3d1hUYlNWcmFn?oc=5"
+  },
+  {
+   "date": "2026-12-14",
+   "cat": "other",
+   "title": "ICエリア外を含む通勤・通学も、スマートフォンの定期券で―「みせるモバイル定期券」を2027年3月13日（土）から開始―",
+   "summary": "",
+   "url": "https://jr-central.co.jp/news/release/nws000001_00679.html",
+   "src": "JR東海",
+   "auto": true,
+   "added": "2026-12-15T00:52+09:00",
+   "g": "https://jr-central.co.jp/news/release/nws000001_00679.html"
+  },
+  {
+   "date": "2026-12-14",
+   "cat": "other",
+   "title": "モバイルＩＣＯＣＡ（ＴＯＩＣＡモデル）のサービス拡充について～愛知環状鉄道完結の定期券がご利用いただけるようになります！～",
+   "summary": "",
+   "url": "https://jr-central.co.jp/news/release/nws000001_00681.html",
+   "src": "JR東海",
+   "auto": true,
+   "added": "2026-12-15T00:52+09:00",
+   "g": "https://jr-central.co.jp/news/release/nws000001_00681.html"
+  },
+  {
+   "date": "2026-12-14",
+   "cat": "unko",
+   "title": "飯田線一斉工事に伴う一部列車の運休について",
+   "summary": "",
+   "url": "https://jr-central.co.jp/news/release/nws000001_00680.html",
+   "src": "JR東海",
+   "auto": true,
+   "added": "2026-12-15T00:52+09:00",
+   "g": "https://jr-central.co.jp/news/release/nws000001_00680.html"
+  },
+  {
+   "date": "2026-12-14",
+   "cat": "zairai",
+   "title": "御殿場線および三重地区における「お客様サポートサービス」の提供開始日について",
+   "summary": "",
+   "url": "https://jr-central.co.jp/news/release/nws000001_00682.html",
+   "src": "JR東海",
+   "auto": true,
+   "added": "2026-12-15T00:52+09:00",
+   "g": "https://jr-central.co.jp/news/release/nws000001_00682.html"
+  },
+  {
+   "date": "2026-12-14",
+   "cat": "other",
+   "title": "「みせるモバイル定期券」2027年3月13日から開始 スマートフォンに表示【JR東海・JR西日本・JR四国】（RSK山陽放送）",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1yY1NjYlFhRnI5MWprdG1oeHFFYmt0NFluel9BSmJGWExjUG12RzJtZFlYRVNFT2p0XzlVd0cxbmlad1AySVlTSXJPMXE1dVN6SWZ2OXJoYjNZRGRENnBiZ0xMSzBzNjJ1a2JMckliQnRFUWtpeXZvbEx0YnBVR2M?oc=5",
+   "src": "Yahoo!ニュース",
+   "auto": true,
+   "added": "2026-12-15T00:52+09:00",
+   "g": "https://jr-central.co.jp/news/release/nws000001_00679.html"
+  },
+  {
+   "date": "2026-12-14",
+   "cat": "shinkansen",
+   "title": "JR東海 2027年3月のダイヤ改正を発表 新幹線「のぞみ」1時間13本走る時間帯を拡大 夜行新幹線「東海道ルミエールエクスプレス」GWなどに運行へ（中京テレビＮＥＷＳ）",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9mWXU1aG1Bc1k3NFB3YzhHaGp0M2d6Um9TR1VXM1FUb3J5LXB6ZjAtanVORUNHN1ptNmg3UDBDMV94ZGN0VEg5RHlvbVNfRVEtUUdXZERGUXBxSW1ucUEzUm85cU9pMF9zQkdiYm8xLVZNNVYtUWh6TU1kMEctdWc?oc=5",
+   "src": "Yahoo!ニュース",
+   "auto": true,
+   "added": "2026-12-15T00:52+09:00",
+   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9mWXU1aG1Bc1k3NFB3YzhHaGp0M2d6Um9TR1VXM1FUb3J5LXB6ZjAtanVORUNHN1ptNmg3UDBDMV94ZGN0VEg5RHlvbVNfRVEtUUdXZERGUXBxSW1ucUEzUm85cU9pMF9zQkdiYm8xLVZNNVYtUWh6TU1kMEctdWc?oc=5"
+  },
+  {
+   "date": "2026-12-14",
+   "cat": "shinkansen",
+   "title": "新幹線「ひかり」の自由席が１、２号車と１４～１６号車の前後計５両に変更 来年３月のＪＲ東海のダイヤ改正",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBneVNsaFhRYjRDSVl1a21PU2VYTzVVNlVyN2xDUDRkYzI2aDJvSnBtLVE5TFpKNGhMM1V2aTJEdm5WR1FyNEJkYzA5MExfNTRMRW83aUhyenJfbExRTkN4VjZVNGZHM0tJeTB0a0Fn?oc=5",
+   "src": "LOOK 静岡朝日テレビ",
+   "auto": true,
+   "added": "2026-12-15T00:52+09:00",
+   "g": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBneVNsaFhRYjRDSVl1a21PU2VYTzVVNlVyN2xDUDRkYzI2aDJvSnBtLVE5TFpKNGhMM1V2aTJEdm5WR1FyNEJkYzA5MExfNTRMRW83aUhyenJfbExRTkN4VjZVNGZHM0tJeTB0a0Fn?oc=5"
+  },
+  {
+   "date": "2026-12-14",
+   "cat": "other",
+   "title": "「人心を一新すべき」 静岡・川勝前知事がＪＲ東海に苦言…開業時期について年内の公表を断念（静岡朝日テレビ）",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBoazh3WGFnLWdma1BmOU9FSVZsa3N5alBlelpmdWtoOFBzOUZvM0hfcFNFNWRNcllVX0ZhNERrMjJrOWJjY0EwbUQzaWkzYkM3LWlPSVRIYlV3UGdhSEZEUGMzcFR3MVhpaDhxbnk2UzE0dEJpLWlZc0h0Z0RYVzg?oc=5",
+   "src": "Yahoo!ニュース",
+   "auto": true,
+   "added": "2026-12-15T00:52+09:00",
+   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBoazh3WGFnLWdma1BmOU9FSVZsa3N5alBlelpmdWtoOFBzOUZvM0hfcFNFNWRNcllVX0ZhNERrMjJrOWJjY0EwbUQzaWkzYkM3LWlPSVRIYlV3UGdhSEZEUGMzcFR3MVhpaDhxbnk2UzE0dEJpLWlZc0h0Z0RYVzg?oc=5"
+  },
+  {
+   "date": "2026-12-14",
+   "cat": "other",
+   "title": "JR西日本・東海・四国が「みせるモバイル定期券」27年3月13日開始",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5sRjlpZnJ6NFZZRXU1R3lmNUt3T2VqT2Jxc1N6eGM5ZEkwanZwdldHVURFQXRBblNLUjdlM0h0cWlZOUxDWUtabXMzS1FxMEthRTYyZlQxSkl5REJndGhnWTVaTDc?oc=5",
+   "src": "Impress Watch",
+   "auto": true,
+   "added": "2026-12-15T00:52+09:00",
+   "g": "https://jr-central.co.jp/news/release/nws000001_00679.html"
+  },
+  {
+   "date": "2026-12-14",
+   "cat": "other",
+   "title": "モバイルICOCAの「見せるモバイル定期券」は2027年3月13日から JR東海エリア向けの「TOICAモデル」でも利用可能 - ITmedia Mobile",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBROW1uNmxYbTFQTzZaaGRZQ3Q0WXZpZ3diWmU1SENUVWlkUGFrdnJWazZXcXlQc0hzQmhsOW1tU2puRmZ5YmdWZkF1Z3hRSlNwQWstUlRMcFBoeWxBNTNqQTBZNzZ2cE5VNGE1N3ZmY9IBaEFVX3lxTFA3VDdvZlllRDh3UXBNUnNPbm5QSy1zbXVPQk56blZTUTdubjJqSHF1QWdPRU9CZTBTZmd6WTFkazFkc201bk41N01vakxxQ0NwZ0tJZGtXNzV2cERwY2ZMSVR1Ykg2Vndj?oc=5",
+   "src": "ITmedia",
+   "auto": true,
+   "added": "2026-12-15T00:52+09:00",
+   "g": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBROW1uNmxYbTFQTzZaaGRZQ3Q0WXZpZ3diWmU1SENUVWlkUGFrdnJWazZXcXlQc0hzQmhsOW1tU2puRmZ5YmdWZkF1Z3hRSlNwQWstUlRMcFBoeWxBNTNqQTBZNzZ2cE5VNGE1N3ZmY9IBaEFVX3lxTFA3VDdvZlllRDh3UXBNUnNPbm5QSy1zbXVPQk56blZTUTdubjJqSHF1QWdPRU9CZTBTZmd6WTFkazFkc201bk41N01vakxxQ0NwZ0tJZGtXNzV2cERwY2ZMSVR1Ykg2Vndj?oc=5"
+  },
+  {
+   "date": "2026-12-14",
+   "cat": "other",
+   "title": "「みせるモバイル定期券」2027年3月13日から開始 スマートフォンに表示【JR東海・JR西日本・JR四国】",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBVekZqaEJ0cjJoWFZFTW51TmtZTUV4cXNjLWlmbU1vZDQ0VWxieGV4RV9ST2w1UzYzS2hNSllmc3pRQmFmWDZMNjR3LUJSM0pOc1RET0pWWnJrZw?oc=5",
+   "src": "TBS NEWS DIG",
+   "auto": true,
+   "added": "2026-12-15T00:52+09:00",
+   "g": "https://jr-central.co.jp/news/release/nws000001_00679.html"
+  },
+  {
+   "date": "2026-12-14",
+   "cat": "shinkansen",
+   "title": "新幹線「ひかり」の自由席が１、２号車と１４～１６号車の前後計５両に変更 来年３月のＪＲ東海のダイヤ改正（静岡朝日テレビ）",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA5Y2xkZUFMYlk3QnE0a0hXRTJfajBLbUlMYWxydjVOay05eUt6LTE0eDMzcW5NeG1GdXB2NXo3OFdEMXVRV2hjZnFKT3N0akhlWFc3bXZzT1VnWHNsTV9seG9EMmxqa0diQ3dVRnFpZUhLNWF1b2lzV2pXNnR1eEE?oc=5",
+   "src": "Yahoo!ニュース",
+   "auto": true,
+   "added": "2026-12-15T00:52+09:00",
+   "g": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBneVNsaFhRYjRDSVl1a21PU2VYTzVVNlVyN2xDUDRkYzI2aDJvSnBtLVE5TFpKNGhMM1V2aTJEdm5WR1FyNEJkYzA5MExfNTRMRW83aUhyenJfbExRTkN4VjZVNGZHM0tJeTB0a0Fn?oc=5"
+  },
+  {
+   "date": "2026-12-14",
+   "cat": "other",
+   "title": "モバイルICOCAの「見せるモバイル定期券」は2027年3月13日から JR東海エリア向けの「TOICAモデル」でも利用可能",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcXpQMnZqOHdDMXo4TzdMaDA3VnJkMjcxenM4Y3RWZUZEWGZBeEJVSGZIZG5HUVJvY3dKN001N3ZSdE9KU3Jtc0J6cEF6RlhYVlM1NC1INHpiNWhzRXBhMlVOdlVVMElvOUtIODdQVlhaTEladE85V1l5NmZTVjlIeTVCb0tma3Nh?oc=5",
+   "src": "Yahoo!ニュース",
+   "auto": true,
+   "added": "2026-12-15T00:52+09:00",
+   "g": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBROW1uNmxYbTFQTzZaaGRZQ3Q0WXZpZ3diWmU1SENUVWlkUGFrdnJWazZXcXlQc0hzQmhsOW1tU2puRmZ5YmdWZkF1Z3hRSlNwQWstUlRMcFBoeWxBNTNqQTBZNzZ2cE5VNGE1N3ZmY9IBaEFVX3lxTFA3VDdvZlllRDh3UXBNUnNPbm5QSy1zbXVPQk56blZTUTdubjJqSHF1QWdPRU9CZTBTZmd6WTFkazFkc201bk41N01vakxxQ0NwZ0tJZGtXNzV2cERwY2ZMSVR1Ykg2Vndj?oc=5"
+  },
+  {
+   "date": "2026-12-14",
+   "cat": "linear",
+   "title": "【前知事来静】川勝氏が市民オペラ鑑賞で伊豆の国市へ…県のリニア静岡工区着工容認後初めてカメラ前でJR東海の体制痛烈批判(静岡)（2026年12月14日掲載）｜Daiichi-TV NEWS NNN",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcVQ4eXZMQzRpMUs5bDAyQTJpNmpFeWk1am4wMFlpWjVXeUhsS1Fub3k3dVRfdHJfQTJCNC1ILXFORXQyUVdneTdiSmc2cnlrc0VvcTlfRGlOVDg2dG5wSm1VTkRfOGlaeFYya2t4UVpjN1B6ajNzNVFYeXI2MVNGT293dFI0ckU?oc=5",
+   "src": "日テレNEWS NNN",
+   "auto": true,
+   "added": "2026-12-15T00:52+09:00",
+   "g": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcVQ4eXZMQzRpMUs5bDAyQTJpNmpFeWk1am4wMFlpWjVXeUhsS1Fub3k3dVRfdHJfQTJCNC1ILXFORXQyUVdneTdiSmc2cnlrc0VvcTlfRGlOVDg2dG5wSm1VTkRfOGlaeFYya2t4UVpjN1B6ajNzNVFYeXI2MVNGT293dFI0ckU?oc=5"
+  },
+  {
+   "date": "2026-12-14",
+   "cat": "eki",
+   "title": "交通系ICカード非対応駅でもスマホ定期で乗車可能に 27年３月開始 JR西日本、東海、四国",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9DRWNwNW9qSGFIRmJISHQ4emtIYUZmNUlHUEZIbkxVbmNLVDRNYW9MaGdWU1VKRWt2TE5CbkZTTWpPZk5Pb0l3d1FkVTcwUUFmLVRzaUJ2TUVuY1NnbndZdlIyM3hjaGNFWVdVZ0xyY9IBd0FVX3lxTE1mNW1SaHZtTFdzWVBGM0FPVlB5eV80bjVDdW9VRmlNM1ltdldmNnQzQnZFcW9LOGZNSzl3VTVaak9JQ3FiQ0dwNDlNWXpqM1N4WmttMTlXaEVqWlNZc3ktb1ZYWEJfeUZTTHNXNzF2cVc0cGRENzd3?oc=5",
+   "src": "日刊スポーツ",
+   "auto": true,
+   "added": "2026-12-15T00:52+09:00",
+   "g": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9DRWNwNW9qSGFIRmJISHQ4emtIYUZmNUlHUEZIbkxVbmNLVDRNYW9MaGdWU1VKRWt2TE5CbkZTTWpPZk5Pb0l3d1FkVTcwUUFmLVRzaUJ2TUVuY1NnbndZdlIyM3hjaGNFWVdVZ0xyY9IBd0FVX3lxTE1mNW1SaHZtTFdzWVBGM0FPVlB5eV80bjVDdW9VRmlNM1ltdldmNnQzQnZFcW9LOGZNSzl3VTVaak9JQ3FiQ0dwNDlNWXpqM1N4WmttMTlXaEVqWlNZc3ktb1ZYWEJfeUZTTHNXNzF2cVc0cGRENzd3?oc=5"
+  },
+  {
+   "date": "2026-12-14",
+   "cat": "other",
+   "title": "JR西・東海・四国「みせるモバイル定期券」、ICエリア外もスマホで乗車可能に―3月13日から",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wRVMtV0dGeHF5dTV1SXpFN3k4TjVVZmxUS29fcmVVejBNUG1CR1A3akVycTFkLXhLVmdldXMzME1OR3dRUkdtZVdGMkpqQmNxMmxkREtXMklNSDZ1S0NV0gFkQVVfeXFMUHo3NW44WHNNYlBNSW5yLURva1ZCXzVkWHlvcmoxQ0JkeEljcmdDSXlXZmo0TWtENDJ4Vkp6Y2hNWDl3VlJYSlRidk5CckxNWm1CX1I2YngyaWZTSDlBMWkzTThxdg?oc=5",
+   "src": "Infoseek",
+   "auto": true,
+   "added": "2026-12-15T00:52+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wRVMtV0dGeHF5dTV1SXpFN3k4TjVVZmxUS29fcmVVejBNUG1CR1A3akVycTFkLXhLVmdldXMzME1OR3dRUkdtZVdGMkpqQmNxMmxkREtXMklNSDZ1S0NV0gFkQVVfeXFMUHo3NW44WHNNYlBNSW5yLURva1ZCXzVkWHlvcmoxQ0JkeEljcmdDSXlXZmo0TWtENDJ4Vkp6Y2hNWDl3VlJYSlRidk5CckxNWm1CX1I2YngyaWZTSDlBMWkzTThxdg?oc=5"
+  },
+  {
+   "date": "2026-12-14",
+   "cat": "eki",
+   "title": "「みせるモバイル定期券」来年3月から利用スタート ICエリア外の駅での使用が可能に JR西日本「駅に行かずに定期券を発行し混雑緩和につなげたい」",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5uY1FiNFcyV2lKODlIU0NyaDRlSHdhLXhQa2p5QmlveE50TFgwNEhjRS1kRkRsSnNab1dLTDZYQTVQV2hDdWt4Y1RodmRpaTBzeUhTcnJkcFRYTVFiNHB0bmFsNHpmTE93ajBsenpR?oc=5",
+   "src": "au Webポータル",
+   "auto": true,
+   "added": "2026-12-15T00:52+09:00",
+   "g": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5uY1FiNFcyV2lKODlIU0NyaDRlSHdhLXhQa2p5QmlveE50TFgwNEhjRS1kRkRsSnNab1dLTDZYQTVQV2hDdWt4Y1RodmRpaTBzeUhTcnJkcFRYTVFiNHB0bmFsNHpmTE93ajBsenpR?oc=5"
+  },
+  {
+   "date": "2026-12-14",
+   "cat": "other",
+   "title": "みせるモバイル定期券、3月13日開始。ICOCAアプリで発行、エリア内はタッチ・エリア外は“見せて”通過",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8yaklwSklCZGVOSTJEb2hZa2pWQlpwMmVnTVFERVBWY3l0Y2R2QUU1dkFHSjAwZUFYdG9WZzdVdXI2U1hYeGduOFBRY202MkdjTnFpdEwwSnpXdlpJLTM4MHdpTU9rTzZ3?oc=5",
+   "src": "トラベル Watch",
+   "auto": true,
+   "added": "2026-12-15T00:52+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8yaklwSklCZGVOSTJEb2hZa2pWQlpwMmVnTVFERVBWY3l0Y2R2QUU1dkFHSjAwZUFYdG9WZzdVdXI2U1hYeGduOFBRY202MkdjTnFpdEwwSnpXdlpJLTM4MHdpTU9rTzZ3?oc=5"
+  },
+  {
+   "date": "2026-12-14",
+   "cat": "shinkansen",
+   "title": "JR東海 2027年3月のダイヤ改正を発表 新幹線「のぞみ」1時間13本走る時間帯を拡大 夜行新幹線「東海道ルミエールエクスプレス」GWなどに運行へ",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRi0wR0o3STFkaU01V1B4RGFIaWdvaWFpa0Y3YndiZ2d0NjJLckIxZURoSXkyNm9uaVlIZktsUmZLTzl1X01TSm5nQ3B6YV9qaHBUbFVXcV81VDNIS250TDg1MTVRa0lILU1xcDZySVZmdmN0aVp6bU9jcU5WQXhnMg?oc=5",
+   "src": "UQライフ",
+   "auto": true,
+   "added": "2026-12-15T00:52+09:00",
+   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9mWXU1aG1Bc1k3NFB3YzhHaGp0M2d6Um9TR1VXM1FUb3J5LXB6ZjAtanVORUNHN1ptNmg3UDBDMV94ZGN0VEg5RHlvbVNfRVEtUUdXZERGUXBxSW1ucUEzUm85cU9pMF9zQkdiYm8xLVZNNVYtUWh6TU1kMEctdWc?oc=5"
+  },
+  {
+   "date": "2026-12-14",
+   "cat": "shinkansen",
+   "title": "東海道新幹線「のぞみ13本ダイヤ」臨時列車の増発で拡大 臨時「のぞみ」の定期化も",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4ySklGS2tyclR5NzJvN2Fhd0FzbUIxRDAzTDQ0cWxNcm92OWQ2X2JnaVVxVTE4Vi02VmI3cF9ZUkx0cTFBd0lWZjNLMk9BVTc1QlVTajdmd0JwWjNt?oc=5",
+   "src": "鉄道プレスネット",
+   "auto": true,
+   "added": "2026-12-15T00:52+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4ySklGS2tyclR5NzJvN2Fhd0FzbUIxRDAzTDQ0cWxNcm92OWQ2X2JnaVVxVTE4Vi02VmI3cF9ZUkx0cTFBd0lWZjNLMk9BVTc1QlVTajdmd0JwWjNt?oc=5"
+  },
+  {
+   "date": "2026-12-14",
+   "cat": "shinkansen",
+   "title": "画像ギャラリー | 神奈川県「新幹線の新駅」実現なるか？ いよいよ検討が本格始動！ 概略設計は「JR東海の子会社」が実施へ",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1NZ2ZXLVFlaXZGWTRadXV1RENWU3JRdUNmZWVZUXlYLU1NLTRHTVcxenlUcmxuRTI4UWtrei1QcHZmdEs1VFFpS3lobw?oc=5",
+   "src": "乗りものニュース",
+   "auto": true,
+   "added": "2026-12-15T00:52+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOblotcXVsOW5GOTVpNzhIRzVSZXlqWHYtX2RNRVF6UlF5N0NYZTBGSTNnRlNJako2UFNGc29YTnZJU21SYTNHUzB0Um41dVNTaFByRWhueEx5dVM3enlJSDM2WUQ4NkJ0UUdGVjd1Y2E2Rng0T3pfbGpqUjJ0ZTZVYUdZSWVhMzc3?oc=5"
+  },
+  {
+   "date": "2026-12-14",
+   "cat": "shinkansen",
+   "title": "JR東海 2027年3月のダイヤ改正を発表 新幹線「のぞみ」1時間13本走る時間帯を拡大 夜行新幹線「東海道ルミエールエクスプレス」GWなどに運行へ（2026年12月14日掲載）",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSXpJQjFaczNBY3R6djNNY2MwU3Z6X0FUdFVZU1RLS1hZa18yOGlKMjNiSEYyRGxLRmViUGVhS3JkTXV1R1JxRTdqYUpNUi0wYkNGVnNmWk0zYUtBdjV1VVY1Ym5sa21XRUJTMldHMDRnY2xKNHJGeDE2Q3FtamQ1R3E1WQ?oc=5",
+   "src": "日テレNEWS NNN",
+   "auto": true,
+   "added": "2026-12-15T00:52+09:00",
+   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9mWXU1aG1Bc1k3NFB3YzhHaGp0M2d6Um9TR1VXM1FUb3J5LXB6ZjAtanVORUNHN1ptNmg3UDBDMV94ZGN0VEg5RHlvbVNfRVEtUUdXZERGUXBxSW1ucUEzUm85cU9pMF9zQkdiYm8xLVZNNVYtUWh6TU1kMEctdWc?oc=5"
+  },
+  {
+   "date": "2026-12-14",
+   "cat": "shinkansen",
+   "title": "東海道新幹線 紙コップ風陶器製カップ 販売",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5FRmFQaFV2dVZDSWhPNVpqaEZlQjRGZ2ZUeldQQ1JZWjcwZnd6ZF9HNU52SGZfeXlQN3ZQazRqMTNoclhVWGU0T2hoazJVdVM4ZFpOMVJDSmxCLTFpSzlmYUhfSm9fU0lQU29qdTlDNV9iZElBZjZteVNVVkN3Z9IBgwFBVV95cUxPcElUb2FRTk1PWnNUNmpWbGhHRS1LbXNPVnQ3NDBiZlowc1djckFZVEM2MlZlRDJDYWxZaWFvemJNMmFsb0FLOWlBV2pQM0JBTjNoR2lGTklCZG1CTnE5b3NyRkxjUktteENXNjVvNjA4Tl9CRnExZm1uU2VCZjZYOFBaQQ?oc=5",
+   "src": "ｄメニューニュース",
+   "auto": true,
+   "added": "2026-12-15T00:52+09:00",
+   "g": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5FRmFQaFV2dVZDSWhPNVpqaEZlQjRGZ2ZUeldQQ1JZWjcwZnd6ZF9HNU52SGZfeXlQN3ZQazRqMTNoclhVWGU0T2hoazJVdVM4ZFpOMVJDSmxCLTFpSzlmYUhfSm9fU0lQU29qdTlDNV9iZElBZjZteVNVVkN3Z9IBgwFBVV95cUxPcElUb2FRTk1PWnNUNmpWbGhHRS1LbXNPVnQ3NDBiZlowc1djckFZVEM2MlZlRDJDYWxZaWFvemJNMmFsb0FLOWlBV2pQM0JBTjNoR2lGTklCZG1CTnE5b3NyRkxjUktteENXNjVvNjA4Tl9CRnExZm1uU2VCZjZYOFBaQQ?oc=5"
+  },
+  {
+   "date": "2026-12-14",
+   "cat": "shinkansen",
+   "title": "2027年3月から東海道新幹線の「ひかり」と「こだま」の自由席を減らします",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5DeUlMOC1mekZWRUVoWi1Dd0VUSGtadThLVWJvYWtDcjA3aEZxdmJGTVlNdXRmeEdvQnpxZ1N2X3FXZXBKUFpYZ1F3emlyOFhBU0pnMjVkbWo2UV9OckRvUG9RN1dWc0E?oc=5",
+   "src": "やさしい朝日新聞",
+   "auto": true,
+   "added": "2026-12-15T00:52+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5DeUlMOC1mekZWRUVoWi1Dd0VUSGtadThLVWJvYWtDcjA3aEZxdmJGTVlNdXRmeEdvQnpxZ1N2X3FXZXBKUFpYZ1F3emlyOFhBU0pnMjVkbWo2UV9OckRvUG9RN1dWc0E?oc=5"
+  },
+  {
+   "date": "2026-12-14",
+   "cat": "shinkansen",
+   "title": "東海道新幹線 紙コップ風陶器製カップ 販売（2026年12月15日～）",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5IX0MxZlRINW9pLUhsbFRIbTJ1X3VKT3ZwWGs2VE1YOGtGZU5tYUJQZzhuRGNjVEFZV2NQaFpVaktHLWRqZDdhUVZHUjc?oc=5",
+   "src": "Tetsudo.com（鉄道コム）",
+   "auto": true,
+   "added": "2026-12-15T00:52+09:00",
+   "g": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5FRmFQaFV2dVZDSWhPNVpqaEZlQjRGZ2ZUeldQQ1JZWjcwZnd6ZF9HNU52SGZfeXlQN3ZQazRqMTNoclhVWGU0T2hoazJVdVM4ZFpOMVJDSmxCLTFpSzlmYUhfSm9fU0lQU29qdTlDNV9iZElBZjZteVNVVkN3Z9IBgwFBVV95cUxPcElUb2FRTk1PWnNUNmpWbGhHRS1LbXNPVnQ3NDBiZlowc1djckFZVEM2MlZlRDJDYWxZaWFvemJNMmFsb0FLOWlBV2pQM0JBTjNoR2lGTklCZG1CTnE5b3NyRkxjUktteENXNjVvNjA4Tl9CRnExZm1uU2VCZjZYOFBaQQ?oc=5"
+  },
+  {
+   "date": "2026-12-14",
+   "cat": "linear",
+   "title": "【前知事来静】川勝氏が市民オペラ鑑賞で伊豆の国市へ…県のリニア静岡工区着工容認後初めてカメラ前でJR東海の体制痛烈批判(静岡)（Daiichi-TV（静岡第一テレビ））",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ObzJKWThZWXlvRzJqUlVld1dDanNoOFNDNWFyNDZRVGR2S0dZaVd5NHpoTW13MHRjTTdQaGpfYzVtcEZ2ZENPNnN3ZjNoeTZjaDBHVnM3R2xFOU1wbkZEbndtaXpKQWNmS3YweEVra0FDMXFJZGZOQnpFdlNIT2M?oc=5",
+   "src": "Yahoo!ニュース",
+   "auto": true,
+   "added": "2026-12-15T00:52+09:00",
+   "g": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcVQ4eXZMQzRpMUs5bDAyQTJpNmpFeWk1am4wMFlpWjVXeUhsS1Fub3k3dVRfdHJfQTJCNC1ILXFORXQyUVdneTdiSmc2cnlrc0VvcTlfRGlOVDg2dG5wSm1VTkRfOGlaeFYya2t4UVpjN1B6ajNzNVFYeXI2MVNGT293dFI0ckU?oc=5"
+  },
+  {
+   "date": "2026-12-14",
+   "cat": "other",
+   "title": "もびりだ〜で (@mobilidade9230) on X",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE14SXNRZ3NwNUtzaTltbEhrQ19Ydzk0NVAzdURFdEhERG81QmdacGN1RkYtR1lESmtJZlJF?oc=5",
+   "src": "Howl.Link",
+   "auto": true,
+   "added": "2026-12-15T00:52+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE14SXNRZ3NwNUtzaTltbEhrQ19Ydzk0NVAzdURFdEhERG81QmdacGN1RkYtR1lESmtJZlJF?oc=5"
+  },
+  {
+   "date": "2026-12-14",
+   "cat": "linear",
+   "title": "静岡・川勝前知事がリニア工事に言及「静岡県の工事ができないから開業できないと言い続けてきた人がまだ会社のトップに居座っている」（静岡朝日テレビ）",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1DTUhpRDV0NGxyalpCSFFTNVpZSzE3bHo2TU85OVhvaXpIN0ctY3lyRHRmMWhPdThGaFgxME5hU2UwZHBDUWtmbF93LVVmMVZwTVVtTFpHMDgxdHI5YjFzZnZYUUFISUxNNlQyTmhaWFFvckFhVFdxb2s5a0F6RUE?oc=5",
+   "src": "Yahoo!ニュース",
+   "auto": true,
+   "added": "2026-12-15T00:52+09:00",
+   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1DTUhpRDV0NGxyalpCSFFTNVpZSzE3bHo2TU85OVhvaXpIN0ctY3lyRHRmMWhPdThGaFgxME5hU2UwZHBDUWtmbF93LVVmMVZwTVVtTFpHMDgxdHI5YjFzZnZYUUFISUxNNlQyTmhaWFFvckFhVFdxb2s5a0F6RUE?oc=5"
+  },
+  {
+   "date": "2026-12-14",
+   "cat": "event",
+   "title": "JR飯田線鼎駅の開業100年 誕生日｢お祝いしたい｣と地元中学生がイベント開催へ",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1VZ0tEWWcxeDN6aUtFdThUYjVWQkpieXFoOGFrdDVPemZJM0JNWUdIaG9FSlpmdWl3TFlXMHFaU19sNUVXVzh2YmZQUGhMRlF3d1lMMnFJbFMyTUc3eG9VNkoyUzhNUnF0ZE92cnhOcm8?oc=5",
+   "src": "信濃毎日新聞デジタル",
+   "auto": true,
+   "added": "2026-12-15T00:52+09:00",
+   "g": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1VZ0tEWWcxeDN6aUtFdThUYjVWQkpieXFoOGFrdDVPemZJM0JNWUdIaG9FSlpmdWl3TFlXMHFaU19sNUVXVzh2YmZQUGhMRlF3d1lMMnFJbFMyTUc3eG9VNkoyUzhNUnF0ZE92cnhOcm8?oc=5"
+  },
+  {
+   "date": "2026-12-14",
+   "cat": "other",
+   "title": "【今年の漢字】ドクターイエローの「黄」に彼氏ができて「幸」…名古屋の街で聞いた“今年の漢字”（テレビ愛知）",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1LQjZzaG5NTlZnMDNuZExyZTJVNGt3a1dMdnFqbUpvd19oakNoRW1NOWlHcFNxNllEVUJoWUdYbmVVUm5kVm1ZelhzQ3BqdExQaFJvNlVFTnVyWGc0Y2dWZFN1ZzJDaU5sNjZOUUVNdUlOSUV0V0ZYMXpKYmJXU2M?oc=5",
+   "src": "Yahoo!ニュース",
+   "auto": true,
+   "added": "2026-12-15T00:52+09:00",
+   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1LQjZzaG5NTlZnMDNuZExyZTJVNGt3a1dMdnFqbUpvd19oakNoRW1NOWlHcFNxNllEVUJoWUdYbmVVUm5kVm1ZelhzQ3BqdExQaFJvNlVFTnVyWGc0Y2dWZFN1ZzJDaU5sNjZOUUVNdUlOSUV0V0ZYMXpKYmJXU2M?oc=5"
+  },
+  {
+   "date": "2026-12-14",
+   "cat": "event",
+   "title": "ドクターイエロー 引退記念商品に「ドクターイエロー缶CHU-HI」が登場！",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5CUFBEZGZFa3h6N2xrQU5jaWFKcWphdks5LXVBVzVjZFlsUkRxNXFWOW5uSFh6T0xveVViM2JGWThRVUltS2lDTFdXUktjZWlZc3ZIZnB1UlR0VjFfNEpZ?oc=5",
+   "src": "千葉テレビ放送株式会社",
+   "auto": true,
+   "added": "2026-12-15T00:52+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5CUFBEZGZFa3h6N2xrQU5jaWFKcWphdks5LXVBVzVjZFlsUkRxNXFWOW5uSFh6T0xveVViM2JGWThRVUltS2lDTFdXUktjZWlZc3ZIZnB1UlR0VjFfNEpZ?oc=5"
+  },
+  {
+   "date": "2026-12-14",
+   "cat": "other",
+   "title": "「ドクターイエロー＆500系のポスターカレンダー」が特別付録の『ＪＲ時刻表』1月号は12月21日（月）発売！",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1VRVlWdnRKT3FXM3VRaHBUMDF6OWRFbVNid3JQZ1h0ajNiSjRJdmJ5MTNaNTd2RDlvTEQ2VDM5WmRlTzh0TXpkSVE4NExMbGVyeE1zYTFtTXdCRXV4OGZ4ZTE3VVR3Ym5QRHc?oc=5",
+   "src": "PR TIMES",
+   "auto": true,
+   "added": "2026-12-15T00:52+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1VRVlWdnRKT3FXM3VRaHBUMDF6OWRFbVNid3JQZ1h0ajNiSjRJdmJ5MTNaNTd2RDlvTEQ2VDM5WmRlTzh0TXpkSVE4NExMbGVyeE1zYTFtTXdCRXV4OGZ4ZTE3VVR3Ym5QRHc?oc=5"
   },
   {
    "date": "2026-12-13",
@@ -243,6 +595,28 @@
    "auto": true,
    "added": "2026-12-14T10:08+09:00",
    "g": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQWs3dmNhWHFOQzdWTTE0VklOMi0yZ2poZmROaXZRSTYwbndRdzltTGFRWTdhTFVBZXpkdFJxZ1RnUEtTeGVPMjBPM2JVWmVvYkc0MUlUNXU0M2lyTEhxME5JMkxLOExTYWZFSWR4R05kVGlqeEl0NXFSWTFuNDhscmFWdXpLaDNLRmF1Zg?oc=5"
+  },
+  {
+   "date": "2026-12-13",
+   "cat": "shinkansen",
+   "title": "「来夏の帰省は今冬より高くなる」新幹線のぞみ指定席、2027年7月1日購入分から改定。東京〜新大阪のおとな料金が片道700円高くなる計算（同じ時期区分で比較）（LIMO）",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3cXNnZHVKTjM5Y3N1ckdGbldxenJMMnFfZmdFVGxEXzBwR3ZPNFFtOG9QSWt1UlBXbG00VGdsSFZFM3VjeHJsTDFIZWo2Smp4TUcxcVcwZVZOWHYzejFtMDJuTlhfOEFtUFkzZFNiYVh6dl84Q1Y2WnBXUVlXV28?oc=5",
+   "src": "Yahoo!ニュース",
+   "auto": true,
+   "added": "2026-12-15T00:52+09:00",
+   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3cXNnZHVKTjM5Y3N1ckdGbldxenJMMnFfZmdFVGxEXzBwR3ZPNFFtOG9QSWt1UlBXbG00VGdsSFZFM3VjeHJsTDFIZWo2Smp4TUcxcVcwZVZOWHYzejFtMDJuTlhfOEFtUFkzZFNiYVh6dl84Q1Y2WnBXUVlXV28?oc=5"
+  },
+  {
+   "date": "2026-12-13",
+   "cat": "linear",
+   "title": "リニア静岡工区 ボーリング調査456ｍ地点に 湧水量は「非常に少ない」水温や水質に変化なし（テレビ静岡NEWS）",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBzTjVrTXpVZFFQNmNldC1lVnYtYk9DdHVOQ09KSEo0SnNEMy1fYkd2MTEtdWpQUWxLd1VsbW95aGVGN2NlajM5Z21RN3Vla1Bra3hsaWtOaUNQUUJMZi1pM1dDNGlsVXRLRG12ZzcxU2NfUEZfZWFHR08zZl9VaDA?oc=5",
+   "src": "Yahoo!ニュース",
+   "auto": true,
+   "added": "2026-12-15T00:52+09:00",
+   "g": "https://news.google.com/rss/articles/CBMickFVX3lxTE56MTdLeFhjalhZcFY1dGVhYmdCUWtWMlFxeHpxejV0WGZHMWtZSGV4bFdpMFV2ejBZVWNmSUpkQm4yMHlzOGpYLW5KdjNCMXRnZlNERkttdEY3TTVMWnZYbTdLOVN4bWFwb0o2Vl9RY0JFUQ?oc=5"
   },
   {
    "date": "2026-12-12",
@@ -13365,7 +13739,7 @@
    "src": "Yahoo!ニュース",
    "auto": true,
    "added": "2026-11-19T12:41+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8wQjR4SXdSVWtvZ3ItYVNjRmdELXpwdlowaUJQOEFxYmx2MURFb3drZmVpQ09HdjRsa25DUE9rbXZ5WnYzeWwxSFZqR1NmY2pnZHJ1cjk0ZDFpaFE0TXZ5aXZVZTRhOWs?oc=5"
+   "g": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5MUHZndnFEMGI1encxQWltUDNUOUdBNnljdTNVWFJ4SERDbE4yUmJWTmI0d0ZBamJMaEJBUUtUcjhsbkNqZmtlTUQxZ3RhZw?oc=5"
   },
   {
    "date": "2026-11-19",
@@ -13640,7 +14014,7 @@
    "src": "au Webポータル",
    "auto": true,
    "added": "2026-11-19T22:33+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzSWxFTDVxVUVlRkZXNUd5X1JvR3c3bmNZRGZ5dFlXUmhGaW1ZUGhYYjZYMWk5NXRxOHBuYmxZOHhPNnhoZTc4TTVmNHo4UGZZV1NrMi1fbmZzWjdnSnBn?oc=5"
+   "g": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aZ0FUY0lkZGJ4eDBuR18tWnozS2hINXVtLU5oaFpvRXVrekFSQlk2MEIwelNiM2xFaGQwVkc0ajBKV25yOF96QkxHLWlYYnRZbGlFcw?oc=5"
   },
   {
    "date": "2026-11-19",
@@ -13783,7 +14157,7 @@
    "src": "Yahoo!ニュース",
    "auto": true,
    "added": "2026-11-21T20:26+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzSWxFTDVxVUVlRkZXNUd5X1JvR3c3bmNZRGZ5dFlXUmhGaW1ZUGhYYjZYMWk5NXRxOHBuYmxZOHhPNnhoZTc4TTVmNHo4UGZZV1NrMi1fbmZzWjdnSnBn?oc=5"
+   "g": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aZ0FUY0lkZGJ4eDBuR18tWnozS2hINXVtLU5oaFpvRXVrekFSQlk2MEIwelNiM2xFaGQwVkc0ajBKV25yOF96QkxHLWlYYnRZbGlFcw?oc=5"
   },
   {
    "date": "2026-11-19",
@@ -13794,7 +14168,7 @@
    "src": "Yahoo!ニュース",
    "auto": true,
    "added": "2026-11-22T04:30+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzSWxFTDVxVUVlRkZXNUd5X1JvR3c3bmNZRGZ5dFlXUmhGaW1ZUGhYYjZYMWk5NXRxOHBuYmxZOHhPNnhoZTc4TTVmNHo4UGZZV1NrMi1fbmZzWjdnSnBn?oc=5"
+   "g": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aZ0FUY0lkZGJ4eDBuR18tWnozS2hINXVtLU5oaFpvRXVrekFSQlk2MEIwelNiM2xFaGQwVkc0ajBKV25yOF96QkxHLWlYYnRZbGlFcw?oc=5"
   },
   {
    "date": "2026-11-19",
@@ -13827,7 +14201,7 @@
    "src": "TradingView",
    "auto": true,
    "added": "2026-11-24T11:22+09:00",
-   "g": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBESzMtRVEwSXJpNHdDSXE3ZnNSSU9sOVlqTzd1N2poOWQwWUNwUndZaG9GVkFvQjlyT1hXdTBsUzBYY3dwUjROYUkyZndNZUtJdnczSGp1WXBUVEU4dzBST0FxNnc2SXdQLWNGbC1IVQ?oc=5"
+   "g": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1TLTB4YmZ5ZC1INGtZVFpsOEdyX2M4TGhxVExZZC1NNWwyZTNRUnZEYkY4Rk1JN0xiS3FKSE4tdGQ3bFV1dlNrTjNKcWptWHAySEhEMmsyVnhmazBST3hPdGsxaTZXZ3ZxOVpQYkhsVQ?oc=5"
   },
   {
    "date": "2026-11-18",
@@ -13893,7 +14267,7 @@
    "src": "Yahoo!ニュース",
    "auto": true,
    "added": "2026-11-18T08:00+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzSWxFTDVxVUVlRkZXNUd5X1JvR3c3bmNZRGZ5dFlXUmhGaW1ZUGhYYjZYMWk5NXRxOHBuYmxZOHhPNnhoZTc4TTVmNHo4UGZZV1NrMi1fbmZzWjdnSnBn?oc=5"
+   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HRjg4UjVRc09md1lnLTFQZzg5TVZqYS13eWFBZVhqd1NNWGRpdjdPVEZZOS1Vd0szd3lNalRSaDYxUFBYZDVUVVMtVXYzRkZVYUR2ZTBWc2FMdUVtUDNQQy1sU3h0MGtZX3V5TmxzQkJCY0pUN0J5QXVYSlFFRHc?oc=5"
   },
   {
    "date": "2026-11-18",
@@ -13915,7 +14289,7 @@
    "src": "朝日新聞",
    "auto": true,
    "added": "2026-11-18T08:00+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzSWxFTDVxVUVlRkZXNUd5X1JvR3c3bmNZRGZ5dFlXUmhGaW1ZUGhYYjZYMWk5NXRxOHBuYmxZOHhPNnhoZTc4TTVmNHo4UGZZV1NrMi1fbmZzWjdnSnBn?oc=5"
+   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HRjg4UjVRc09md1lnLTFQZzg5TVZqYS13eWFBZVhqd1NNWGRpdjdPVEZZOS1Vd0szd3lNalRSaDYxUFBYZDVUVVMtVXYzRkZVYUR2ZTBWc2FMdUVtUDNQQy1sU3h0MGtZX3V5TmxzQkJCY0pUN0J5QXVYSlFFRHc?oc=5"
   },
   {
    "date": "2026-11-18",
@@ -13926,7 +14300,7 @@
    "src": "Yahoo!ニュース",
    "auto": true,
    "added": "2026-11-18T13:35+09:00",
-   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4yVGRBMnJQRGtDWjNZZGN3UU04Uk9pemdySFRMZ1BMY2pYSzROVENQTVhnYXJKMUpuQ2VJSDd0VTYzNnlXVUN3ZUVpNHNjOGN1N2dVUlZOYWZVc3cwTVp5LXJ3c21LTFV5X0ROU3VWcnE3dGpyeFA2eGZ6VUswRWs?oc=5"
+   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HRjg4UjVRc09md1lnLTFQZzg5TVZqYS13eWFBZVhqd1NNWGRpdjdPVEZZOS1Vd0szd3lNalRSaDYxUFBYZDVUVVMtVXYzRkZVYUR2ZTBWc2FMdUVtUDNQQy1sU3h0MGtZX3V5TmxzQkJCY0pUN0J5QXVYSlFFRHc?oc=5"
   },
   {
    "date": "2026-11-18",
@@ -13992,7 +14366,7 @@
    "src": "QAB 琉球朝日放送",
    "auto": true,
    "added": "2026-11-18T13:35+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE82TUFCeFoyN1JiWXdqVk5QWkQtRGNjYVZkZk8zZE1wWm03T3Z0Q3VEbkgyUzJfWms4SzNIUnU2NzFWdGoyd3FWOXVnMEVnaEppSkhzcktjVWc?oc=5"
+   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HRjg4UjVRc09md1lnLTFQZzg5TVZqYS13eWFBZVhqd1NNWGRpdjdPVEZZOS1Vd0szd3lNalRSaDYxUFBYZDVUVVMtVXYzRkZVYUR2ZTBWc2FMdUVtUDNQQy1sU3h0MGtZX3V5TmxzQkJCY0pUN0J5QXVYSlFFRHc?oc=5"
   },
   {
    "date": "2026-11-18",
@@ -14003,7 +14377,7 @@
    "src": "Yahoo!ニュース",
    "auto": true,
    "added": "2026-11-18T13:35+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzSWxFTDVxVUVlRkZXNUd5X1JvR3c3bmNZRGZ5dFlXUmhGaW1ZUGhYYjZYMWk5NXRxOHBuYmxZOHhPNnhoZTc4TTVmNHo4UGZZV1NrMi1fbmZzWjdnSnBn?oc=5"
+   "g": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aZ0FUY0lkZGJ4eDBuR18tWnozS2hINXVtLU5oaFpvRXVrekFSQlk2MEIwelNiM2xFaGQwVkc0ajBKV25yOF96QkxHLWlYYnRZbGlFcw?oc=5"
   },
   {
    "date": "2026-11-18",
@@ -14014,7 +14388,7 @@
    "src": "Yahoo!ニュース",
    "auto": true,
    "added": "2026-11-18T13:35+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzSWxFTDVxVUVlRkZXNUd5X1JvR3c3bmNZRGZ5dFlXUmhGaW1ZUGhYYjZYMWk5NXRxOHBuYmxZOHhPNnhoZTc4TTVmNHo4UGZZV1NrMi1fbmZzWjdnSnBn?oc=5"
+   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HRjg4UjVRc09md1lnLTFQZzg5TVZqYS13eWFBZVhqd1NNWGRpdjdPVEZZOS1Vd0szd3lNalRSaDYxUFBYZDVUVVMtVXYzRkZVYUR2ZTBWc2FMdUVtUDNQQy1sU3h0MGtZX3V5TmxzQkJCY0pUN0J5QXVYSlFFRHc?oc=5"
   },
   {
    "date": "2026-11-18",
@@ -14025,7 +14399,7 @@
    "src": "Yahoo!ニュース",
    "auto": true,
    "added": "2026-11-18T13:35+09:00",
-   "g": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ZeFhLLWRwbEhPWEhsb0NteXNqaXVsQkxrVkJIU0M1V3FEUGlRYjdVbVk0RUtUUy05LTZhZ2ZGX0JYdzVlSU54c1IyTWNWUTZxcmxkWGpKb2UwTDBnSVpnX3M2a01EdmhoTFktVDZfMA?oc=5"
+   "g": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aZ0FUY0lkZGJ4eDBuR18tWnozS2hINXVtLU5oaFpvRXVrekFSQlk2MEIwelNiM2xFaGQwVkc0ajBKV25yOF96QkxHLWlYYnRZbGlFcw?oc=5"
   },
   {
    "date": "2026-11-18",
@@ -14036,7 +14410,7 @@
    "src": "TBS NEWS DIG",
    "auto": true,
    "added": "2026-11-18T13:35+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aZ0FUY0lkZGJ4eDBuR18tWnozS2hINXVtLU5oaFpvRXVrekFSQlk2MEIwelNiM2xFaGQwVkc0ajBKV25yOF96QkxHLWlYYnRZbGlFcw?oc=5"
+   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HRjg4UjVRc09md1lnLTFQZzg5TVZqYS13eWFBZVhqd1NNWGRpdjdPVEZZOS1Vd0szd3lNalRSaDYxUFBYZDVUVVMtVXYzRkZVYUR2ZTBWc2FMdUVtUDNQQy1sU3h0MGtZX3V5TmxzQkJCY0pUN0J5QXVYSlFFRHc?oc=5"
   },
   {
    "date": "2026-11-18",
@@ -14047,7 +14421,7 @@
    "src": "Yahoo!ニュース",
    "auto": true,
    "added": "2026-11-18T13:35+09:00",
-   "g": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ZeFhLLWRwbEhPWEhsb0NteXNqaXVsQkxrVkJIU0M1V3FEUGlRYjdVbVk0RUtUUy05LTZhZ2ZGX0JYdzVlSU54c1IyTWNWUTZxcmxkWGpKb2UwTDBnSVpnX3M2a01EdmhoTFktVDZfMA?oc=5"
+   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ILVkyTU4tZXdzLUdpTGd5M0puYm5qYnBpaVdMWnA1ZEZKRnByZ3FITXBWYzZKa1Z2dERvc0cwUlpRWHlIY3E2bTRta0FSV3pmR1JTbUhObktkSFpjNGJ3bERMR1o1R1U1a2xfbl9uUmVqaDZ1UFJ5azBkS0g2dWM?oc=5"
   },
   {
    "date": "2026-11-18",
@@ -14058,7 +14432,7 @@
    "src": "Yahoo!ニュース",
    "auto": true,
    "added": "2026-11-18T13:35+09:00",
-   "g": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ZeFhLLWRwbEhPWEhsb0NteXNqaXVsQkxrVkJIU0M1V3FEUGlRYjdVbVk0RUtUUy05LTZhZ2ZGX0JYdzVlSU54c1IyTWNWUTZxcmxkWGpKb2UwTDBnSVpnX3M2a01EdmhoTFktVDZfMA?oc=5"
+   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HRjg4UjVRc09md1lnLTFQZzg5TVZqYS13eWFBZVhqd1NNWGRpdjdPVEZZOS1Vd0szd3lNalRSaDYxUFBYZDVUVVMtVXYzRkZVYUR2ZTBWc2FMdUVtUDNQQy1sU3h0MGtZX3V5TmxzQkJCY0pUN0J5QXVYSlFFRHc?oc=5"
   },
   {
    "date": "2026-11-18",
@@ -14080,7 +14454,7 @@
    "src": "TBS NEWS DIG",
    "auto": true,
    "added": "2026-11-18T13:35+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aZ0FUY0lkZGJ4eDBuR18tWnozS2hINXVtLU5oaFpvRXVrekFSQlk2MEIwelNiM2xFaGQwVkc0ajBKV25yOF96QkxHLWlYYnRZbGlFcw?oc=5"
+   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HRjg4UjVRc09md1lnLTFQZzg5TVZqYS13eWFBZVhqd1NNWGRpdjdPVEZZOS1Vd0szd3lNalRSaDYxUFBYZDVUVVMtVXYzRkZVYUR2ZTBWc2FMdUVtUDNQQy1sU3h0MGtZX3V5TmxzQkJCY0pUN0J5QXVYSlFFRHc?oc=5"
   },
   {
    "date": "2026-11-18",
@@ -14168,7 +14542,7 @@
    "src": "ｄメニューニュース",
    "auto": true,
    "added": "2026-11-18T13:35+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzSWxFTDVxVUVlRkZXNUd5X1JvR3c3bmNZRGZ5dFlXUmhGaW1ZUGhYYjZYMWk5NXRxOHBuYmxZOHhPNnhoZTc4TTVmNHo4UGZZV1NrMi1fbmZzWjdnSnBn?oc=5"
+   "g": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYmM5b0oyWUNiVnpPZ0IwNzFuQUZzNnZTZ3h6dlZsQTZzOEQtWGVJZmhpMHZnZGJhYU9zQXd6dTNFSEd6cHE4TDFkTDFfMC1jSlRkaDFSbzhfaVVlYzFCbVBHc1BHYk9RbEx4REloWWk3Z2FWSFVkLUlBRGVzQ3Rtck8wdmU?oc=5"
   },
   {
    "date": "2026-11-18",
@@ -14179,7 +14553,7 @@
    "src": "ライブドアニュース",
    "auto": true,
    "added": "2026-11-18T13:35+09:00",
-   "g": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ZeFhLLWRwbEhPWEhsb0NteXNqaXVsQkxrVkJIU0M1V3FEUGlRYjdVbVk0RUtUUy05LTZhZ2ZGX0JYdzVlSU54c1IyTWNWUTZxcmxkWGpKb2UwTDBnSVpnX3M2a01EdmhoTFktVDZfMA?oc=5"
+   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ILVkyTU4tZXdzLUdpTGd5M0puYm5qYnBpaVdMWnA1ZEZKRnByZ3FITXBWYzZKa1Z2dERvc0cwUlpRWHlIY3E2bTRta0FSV3pmR1JTbUhObktkSFpjNGJ3bERMR1o1R1U1a2xfbl9uUmVqaDZ1UFJ5azBkS0g2dWM?oc=5"
   },
   {
    "date": "2026-11-18",
@@ -14190,7 +14564,7 @@
    "src": "ライブドアニュース",
    "auto": true,
    "added": "2026-11-18T13:35+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzSWxFTDVxVUVlRkZXNUd5X1JvR3c3bmNZRGZ5dFlXUmhGaW1ZUGhYYjZYMWk5NXRxOHBuYmxZOHhPNnhoZTc4TTVmNHo4UGZZV1NrMi1fbmZzWjdnSnBn?oc=5"
+   "g": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aZ0FUY0lkZGJ4eDBuR18tWnozS2hINXVtLU5oaFpvRXVrekFSQlk2MEIwelNiM2xFaGQwVkc0ajBKV25yOF96QkxHLWlYYnRZbGlFcw?oc=5"
   },
   {
    "date": "2026-11-18",
@@ -14223,7 +14597,7 @@
    "src": "日本経済新聞",
    "auto": true,
    "added": "2026-11-18T13:35+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzSWxFTDVxVUVlRkZXNUd5X1JvR3c3bmNZRGZ5dFlXUmhGaW1ZUGhYYjZYMWk5NXRxOHBuYmxZOHhPNnhoZTc4TTVmNHo4UGZZV1NrMi1fbmZzWjdnSnBn?oc=5"
+   "g": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aZ0FUY0lkZGJ4eDBuR18tWnozS2hINXVtLU5oaFpvRXVrekFSQlk2MEIwelNiM2xFaGQwVkc0ajBKV25yOF96QkxHLWlYYnRZbGlFcw?oc=5"
   },
   {
    "date": "2026-11-18",
@@ -14300,7 +14674,7 @@
    "src": "ｄメニューニュース",
    "auto": true,
    "added": "2026-11-18T13:35+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzSWxFTDVxVUVlRkZXNUd5X1JvR3c3bmNZRGZ5dFlXUmhGaW1ZUGhYYjZYMWk5NXRxOHBuYmxZOHhPNnhoZTc4TTVmNHo4UGZZV1NrMi1fbmZzWjdnSnBn?oc=5"
+   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HRjg4UjVRc09md1lnLTFQZzg5TVZqYS13eWFBZVhqd1NNWGRpdjdPVEZZOS1Vd0szd3lNalRSaDYxUFBYZDVUVVMtVXYzRkZVYUR2ZTBWc2FMdUVtUDNQQy1sU3h0MGtZX3V5TmxzQkJCY0pUN0J5QXVYSlFFRHc?oc=5"
   },
   {
    "date": "2026-11-18",
@@ -14311,7 +14685,7 @@
    "src": "Yahoo!ニュース",
    "auto": true,
    "added": "2026-11-18T13:35+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aZ0FUY0lkZGJ4eDBuR18tWnozS2hINXVtLU5oaFpvRXVrekFSQlk2MEIwelNiM2xFaGQwVkc0ajBKV25yOF96QkxHLWlYYnRZbGlFcw?oc=5"
+   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HRjg4UjVRc09md1lnLTFQZzg5TVZqYS13eWFBZVhqd1NNWGRpdjdPVEZZOS1Vd0szd3lNalRSaDYxUFBYZDVUVVMtVXYzRkZVYUR2ZTBWc2FMdUVtUDNQQy1sU3h0MGtZX3V5TmxzQkJCY0pUN0J5QXVYSlFFRHc?oc=5"
   },
   {
    "date": "2026-11-18",
@@ -14333,7 +14707,7 @@
    "src": "KAB 熊本朝日放送",
    "auto": true,
    "added": "2026-11-18T13:35+09:00",
-   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4yVGRBMnJQRGtDWjNZZGN3UU04Uk9pemdySFRMZ1BMY2pYSzROVENQTVhnYXJKMUpuQ2VJSDd0VTYzNnlXVUN3ZUVpNHNjOGN1N2dVUlZOYWZVc3cwTVp5LXJ3c21LTFV5X0ROU3VWcnE3dGpyeFA2eGZ6VUswRWs?oc=5"
+   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HRjg4UjVRc09md1lnLTFQZzg5TVZqYS13eWFBZVhqd1NNWGRpdjdPVEZZOS1Vd0szd3lNalRSaDYxUFBYZDVUVVMtVXYzRkZVYUR2ZTBWc2FMdUVtUDNQQy1sU3h0MGtZX3V5TmxzQkJCY0pUN0J5QXVYSlFFRHc?oc=5"
   },
   {
    "date": "2026-11-18",
@@ -14454,7 +14828,7 @@
    "src": "TBS NEWS DIG",
    "auto": true,
    "added": "2026-11-18T23:18+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9MbDV6QTFxYUlKMkJKMkNhSmpIQk92TldEVmhNQ0VyOWY5elB2bWc0bmxWbnJ0bUtyVXVNVl9VeU84S1ZqQVpKSV9NckhlT2dFZlFjQUI0dw?oc=5"
+   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HRjg4UjVRc09md1lnLTFQZzg5TVZqYS13eWFBZVhqd1NNWGRpdjdPVEZZOS1Vd0szd3lNalRSaDYxUFBYZDVUVVMtVXYzRkZVYUR2ZTBWc2FMdUVtUDNQQy1sU3h0MGtZX3V5TmxzQkJCY0pUN0J5QXVYSlFFRHc?oc=5"
   },
   {
    "date": "2026-11-18",
@@ -14509,7 +14883,7 @@
    "src": "Yahoo!ニュース",
    "auto": true,
    "added": "2026-11-18T23:18+09:00",
-   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBodmo3Zlc3Ym1PSTQtV3dQNVhEblRqUDEwc04xVnF5amk1T2NIWmlRWWk1REFWSXBDOHFDb0dRVFJOT2JES0s0SHFLZ2IzNExmeGlVei0tV3h3SV85RnJ4VnBybm8yRFgxSnNmcGptTDd4TDVwZGx6TDgwYnJhNGc?oc=5"
+   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HRjg4UjVRc09md1lnLTFQZzg5TVZqYS13eWFBZVhqd1NNWGRpdjdPVEZZOS1Vd0szd3lNalRSaDYxUFBYZDVUVVMtVXYzRkZVYUR2ZTBWc2FMdUVtUDNQQy1sU3h0MGtZX3V5TmxzQkJCY0pUN0J5QXVYSlFFRHc?oc=5"
   },
   {
    "date": "2026-11-18",
@@ -14542,7 +14916,7 @@
    "src": "Yahoo!ニュース",
    "auto": true,
    "added": "2026-11-18T23:18+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzSWxFTDVxVUVlRkZXNUd5X1JvR3c3bmNZRGZ5dFlXUmhGaW1ZUGhYYjZYMWk5NXRxOHBuYmxZOHhPNnhoZTc4TTVmNHo4UGZZV1NrMi1fbmZzWjdnSnBn?oc=5"
+   "g": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aZ0FUY0lkZGJ4eDBuR18tWnozS2hINXVtLU5oaFpvRXVrekFSQlk2MEIwelNiM2xFaGQwVkc0ajBKV25yOF96QkxHLWlYYnRZbGlFcw?oc=5"
   },
   {
    "date": "2026-11-18",
@@ -14564,7 +14938,7 @@
    "src": "テレ朝NEWS",
    "auto": true,
    "added": "2026-11-18T23:18+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzSWxFTDVxVUVlRkZXNUd5X1JvR3c3bmNZRGZ5dFlXUmhGaW1ZUGhYYjZYMWk5NXRxOHBuYmxZOHhPNnhoZTc4TTVmNHo4UGZZV1NrMi1fbmZzWjdnSnBn?oc=5"
+   "g": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aZ0FUY0lkZGJ4eDBuR18tWnozS2hINXVtLU5oaFpvRXVrekFSQlk2MEIwelNiM2xFaGQwVkc0ajBKV25yOF96QkxHLWlYYnRZbGlFcw?oc=5"
   },
   {
    "date": "2026-11-18",
@@ -14641,7 +15015,7 @@
    "src": "QAB 琉球朝日放送",
    "auto": true,
    "added": "2026-11-18T23:18+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE82TUFCeFoyN1JiWXdqVk5QWkQtRGNjYVZkZk8zZE1wWm03T3Z0Q3VEbkgyUzJfWms4SzNIUnU2NzFWdGoyd3FWOXVnMEVnaEppSkhzcktjVWc?oc=5"
+   "g": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aZ0FUY0lkZGJ4eDBuR18tWnozS2hINXVtLU5oaFpvRXVrekFSQlk2MEIwelNiM2xFaGQwVkc0ajBKV25yOF96QkxHLWlYYnRZbGlFcw?oc=5"
   },
   {
    "date": "2026-11-18",
@@ -14685,7 +15059,7 @@
    "src": "Yahoo!ニュース",
    "auto": true,
    "added": "2026-11-18T23:18+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzSWxFTDVxVUVlRkZXNUd5X1JvR3c3bmNZRGZ5dFlXUmhGaW1ZUGhYYjZYMWk5NXRxOHBuYmxZOHhPNnhoZTc4TTVmNHo4UGZZV1NrMi1fbmZzWjdnSnBn?oc=5"
+   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HRjg4UjVRc09md1lnLTFQZzg5TVZqYS13eWFBZVhqd1NNWGRpdjdPVEZZOS1Vd0szd3lNalRSaDYxUFBYZDVUVVMtVXYzRkZVYUR2ZTBWc2FMdUVtUDNQQy1sU3h0MGtZX3V5TmxzQkJCY0pUN0J5QXVYSlFFRHc?oc=5"
   },
   {
    "date": "2026-11-18",
@@ -14696,7 +15070,7 @@
    "src": "Yahoo!ニュース",
    "auto": true,
    "added": "2026-11-18T23:18+09:00",
-   "g": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ZeFhLLWRwbEhPWEhsb0NteXNqaXVsQkxrVkJIU0M1V3FEUGlRYjdVbVk0RUtUUy05LTZhZ2ZGX0JYdzVlSU54c1IyTWNWUTZxcmxkWGpKb2UwTDBnSVpnX3M2a01EdmhoTFktVDZfMA?oc=5"
+   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HRjg4UjVRc09md1lnLTFQZzg5TVZqYS13eWFBZVhqd1NNWGRpdjdPVEZZOS1Vd0szd3lNalRSaDYxUFBYZDVUVVMtVXYzRkZVYUR2ZTBWc2FMdUVtUDNQQy1sU3h0MGtZX3V5TmxzQkJCY0pUN0J5QXVYSlFFRHc?oc=5"
   },
   {
    "date": "2026-11-18",
@@ -14718,7 +15092,7 @@
    "src": "Yahoo!ニュース",
    "auto": true,
    "added": "2026-11-18T23:18+09:00",
-   "g": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSlFJS2RGRVpyRi03UXJMc1VFa1ZaSjRfdmdIS19aaTc4YjF6MlRYU3FjWHJmSzJ1WUNXOVZQdXdvRWQ3cVhrUUs5MzA5UDVHdDZKc2dvNHU2cjVQemJpUmJDRkxTemRqNTBVN29oTmpBNzdqYWJ4TWxpbU1mczhFS09HZzBCZm5XMWwzYVlB?oc=5"
+   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HRjg4UjVRc09md1lnLTFQZzg5TVZqYS13eWFBZVhqd1NNWGRpdjdPVEZZOS1Vd0szd3lNalRSaDYxUFBYZDVUVVMtVXYzRkZVYUR2ZTBWc2FMdUVtUDNQQy1sU3h0MGtZX3V5TmxzQkJCY0pUN0J5QXVYSlFFRHc?oc=5"
   },
   {
    "date": "2026-11-18",
@@ -14729,7 +15103,7 @@
    "src": "中日BIZナビ",
    "auto": true,
    "added": "2026-11-18T23:18+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzSWxFTDVxVUVlRkZXNUd5X1JvR3c3bmNZRGZ5dFlXUmhGaW1ZUGhYYjZYMWk5NXRxOHBuYmxZOHhPNnhoZTc4TTVmNHo4UGZZV1NrMi1fbmZzWjdnSnBn?oc=5"
+   "g": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aZ0FUY0lkZGJ4eDBuR18tWnozS2hINXVtLU5oaFpvRXVrekFSQlk2MEIwelNiM2xFaGQwVkc0ajBKV25yOF96QkxHLWlYYnRZbGlFcw?oc=5"
   },
   {
    "date": "2026-11-18",
@@ -14740,7 +15114,7 @@
    "src": "日テレNEWS NNN",
    "auto": true,
    "added": "2026-11-18T23:18+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzSWxFTDVxVUVlRkZXNUd5X1JvR3c3bmNZRGZ5dFlXUmhGaW1ZUGhYYjZYMWk5NXRxOHBuYmxZOHhPNnhoZTc4TTVmNHo4UGZZV1NrMi1fbmZzWjdnSnBn?oc=5"
+   "g": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZ29xV3E5MFFkcERUTWE0N0ZtSUVsdnhOS2R4blRNYTVnZUZyUG1ySTJtYUYxMy0yYXRDQ3hQOTNaazVEU0ExU09WSUVnRmxnZzRQcWhGYkhJTzVEbmNGU3AzQ09JWmc0b2VBRmdlN2UzTUJFMGh0bGNIQ2FZWlZweGR5NFVUNDQ?oc=5"
   },
   {
    "date": "2026-11-18",
@@ -14795,7 +15169,7 @@
    "src": "TBS NEWS DIG",
    "auto": true,
    "added": "2026-11-18T23:18+09:00",
-   "g": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSlFJS2RGRVpyRi03UXJMc1VFa1ZaSjRfdmdIS19aaTc4YjF6MlRYU3FjWHJmSzJ1WUNXOVZQdXdvRWQ3cVhrUUs5MzA5UDVHdDZKc2dvNHU2cjVQemJpUmJDRkxTemRqNTBVN29oTmpBNzdqYWJ4TWxpbU1mczhFS09HZzBCZm5XMWwzYVlB?oc=5"
+   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HRjg4UjVRc09md1lnLTFQZzg5TVZqYS13eWFBZVhqd1NNWGRpdjdPVEZZOS1Vd0szd3lNalRSaDYxUFBYZDVUVVMtVXYzRkZVYUR2ZTBWc2FMdUVtUDNQQy1sU3h0MGtZX3V5TmxzQkJCY0pUN0J5QXVYSlFFRHc?oc=5"
   },
   {
    "date": "2026-11-18",
@@ -14817,7 +15191,7 @@
    "src": "TBS NEWS DIG",
    "auto": true,
    "added": "2026-11-18T23:18+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzSWxFTDVxVUVlRkZXNUd5X1JvR3c3bmNZRGZ5dFlXUmhGaW1ZUGhYYjZYMWk5NXRxOHBuYmxZOHhPNnhoZTc4TTVmNHo4UGZZV1NrMi1fbmZzWjdnSnBn?oc=5"
+   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HRjg4UjVRc09md1lnLTFQZzg5TVZqYS13eWFBZVhqd1NNWGRpdjdPVEZZOS1Vd0szd3lNalRSaDYxUFBYZDVUVVMtVXYzRkZVYUR2ZTBWc2FMdUVtUDNQQy1sU3h0MGtZX3V5TmxzQkJCY0pUN0J5QXVYSlFFRHc?oc=5"
   },
   {
    "date": "2026-11-18",
@@ -14828,7 +15202,7 @@
    "src": "TBS NEWS DIG",
    "auto": true,
    "added": "2026-11-18T23:18+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8wQjR4SXdSVWtvZ3ItYVNjRmdELXpwdlowaUJQOEFxYmx2MURFb3drZmVpQ09HdjRsa25DUE9rbXZ5WnYzeWwxSFZqR1NmY2pnZHJ1cjk0ZDFpaFE0TXZ5aXZVZTRhOWs?oc=5"
+   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HRjg4UjVRc09md1lnLTFQZzg5TVZqYS13eWFBZVhqd1NNWGRpdjdPVEZZOS1Vd0szd3lNalRSaDYxUFBYZDVUVVMtVXYzRkZVYUR2ZTBWc2FMdUVtUDNQQy1sU3h0MGtZX3V5TmxzQkJCY0pUN0J5QXVYSlFFRHc?oc=5"
   },
   {
    "date": "2026-11-18",
@@ -14861,7 +15235,7 @@
    "src": "愛知のニュース",
    "auto": true,
    "added": "2026-11-18T23:18+09:00",
-   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBodmo3Zlc3Ym1PSTQtV3dQNVhEblRqUDEwc04xVnF5amk1T2NIWmlRWWk1REFWSXBDOHFDb0dRVFJOT2JES0s0SHFLZ2IzNExmeGlVei0tV3h3SV85RnJ4VnBybm8yRFgxSnNmcGptTDd4TDVwZGx6TDgwYnJhNGc?oc=5"
+   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HRjg4UjVRc09md1lnLTFQZzg5TVZqYS13eWFBZVhqd1NNWGRpdjdPVEZZOS1Vd0szd3lNalRSaDYxUFBYZDVUVVMtVXYzRkZVYUR2ZTBWc2FMdUVtUDNQQy1sU3h0MGtZX3V5TmxzQkJCY0pUN0J5QXVYSlFFRHc?oc=5"
   },
   {
    "date": "2026-11-18",
@@ -14883,7 +15257,7 @@
    "src": "Yahoo!ファイナンス",
    "auto": true,
    "added": "2026-11-18T23:18+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzSWxFTDVxVUVlRkZXNUd5X1JvR3c3bmNZRGZ5dFlXUmhGaW1ZUGhYYjZYMWk5NXRxOHBuYmxZOHhPNnhoZTc4TTVmNHo4UGZZV1NrMi1fbmZzWjdnSnBn?oc=5"
+   "g": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aZ0FUY0lkZGJ4eDBuR18tWnozS2hINXVtLU5oaFpvRXVrekFSQlk2MEIwelNiM2xFaGQwVkc0ajBKV25yOF96QkxHLWlYYnRZbGlFcw?oc=5"
   },
   {
    "date": "2026-11-18",
@@ -14960,7 +15334,7 @@
    "src": "静岡新聞DIGITAL",
    "auto": true,
    "added": "2026-11-18T23:18+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzSWxFTDVxVUVlRkZXNUd5X1JvR3c3bmNZRGZ5dFlXUmhGaW1ZUGhYYjZYMWk5NXRxOHBuYmxZOHhPNnhoZTc4TTVmNHo4UGZZV1NrMi1fbmZzWjdnSnBn?oc=5"
+   "g": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aZ0FUY0lkZGJ4eDBuR18tWnozS2hINXVtLU5oaFpvRXVrekFSQlk2MEIwelNiM2xFaGQwVkc0ajBKV25yOF96QkxHLWlYYnRZbGlFcw?oc=5"
   },
   {
    "date": "2026-11-18",
@@ -15004,7 +15378,7 @@
    "src": "au Webポータル",
    "auto": true,
    "added": "2026-11-18T23:18+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzSWxFTDVxVUVlRkZXNUd5X1JvR3c3bmNZRGZ5dFlXUmhGaW1ZUGhYYjZYMWk5NXRxOHBuYmxZOHhPNnhoZTc4TTVmNHo4UGZZV1NrMi1fbmZzWjdnSnBn?oc=5"
+   "g": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aZ0FUY0lkZGJ4eDBuR18tWnozS2hINXVtLU5oaFpvRXVrekFSQlk2MEIwelNiM2xFaGQwVkc0ajBKV25yOF96QkxHLWlYYnRZbGlFcw?oc=5"
   },
   {
    "date": "2026-11-18",
@@ -15070,7 +15444,7 @@
    "src": "Yahoo!ニュース",
    "auto": true,
    "added": "2026-11-18T23:18+09:00",
-   "g": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ZeFhLLWRwbEhPWEhsb0NteXNqaXVsQkxrVkJIU0M1V3FEUGlRYjdVbVk0RUtUUy05LTZhZ2ZGX0JYdzVlSU54c1IyTWNWUTZxcmxkWGpKb2UwTDBnSVpnX3M2a01EdmhoTFktVDZfMA?oc=5"
+   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HRjg4UjVRc09md1lnLTFQZzg5TVZqYS13eWFBZVhqd1NNWGRpdjdPVEZZOS1Vd0szd3lNalRSaDYxUFBYZDVUVVMtVXYzRkZVYUR2ZTBWc2FMdUVtUDNQQy1sU3h0MGtZX3V5TmxzQkJCY0pUN0J5QXVYSlFFRHc?oc=5"
   },
   {
    "date": "2026-11-18",
@@ -15081,7 +15455,7 @@
    "src": "TBS NEWS DIG",
    "auto": true,
    "added": "2026-11-18T23:18+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8wQjR4SXdSVWtvZ3ItYVNjRmdELXpwdlowaUJQOEFxYmx2MURFb3drZmVpQ09HdjRsa25DUE9rbXZ5WnYzeWwxSFZqR1NmY2pnZHJ1cjk0ZDFpaFE0TXZ5aXZVZTRhOWs?oc=5"
+   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HRjg4UjVRc09md1lnLTFQZzg5TVZqYS13eWFBZVhqd1NNWGRpdjdPVEZZOS1Vd0szd3lNalRSaDYxUFBYZDVUVVMtVXYzRkZVYUR2ZTBWc2FMdUVtUDNQQy1sU3h0MGtZX3V5TmxzQkJCY0pUN0J5QXVYSlFFRHc?oc=5"
   },
   {
    "date": "2026-11-18",
@@ -15103,7 +15477,7 @@
    "src": "Yahoo!ニュース",
    "auto": true,
    "added": "2026-11-18T23:18+09:00",
-   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4yVGRBMnJQRGtDWjNZZGN3UU04Uk9pemdySFRMZ1BMY2pYSzROVENQTVhnYXJKMUpuQ2VJSDd0VTYzNnlXVUN3ZUVpNHNjOGN1N2dVUlZOYWZVc3cwTVp5LXJ3c21LTFV5X0ROU3VWcnE3dGpyeFA2eGZ6VUswRWs?oc=5"
+   "g": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aZ0FUY0lkZGJ4eDBuR18tWnozS2hINXVtLU5oaFpvRXVrekFSQlk2MEIwelNiM2xFaGQwVkc0ajBKV25yOF96QkxHLWlYYnRZbGlFcw?oc=5"
   },
   {
    "date": "2026-11-18",
@@ -15114,7 +15488,7 @@
    "src": "TBS NEWS DIG",
    "auto": true,
    "added": "2026-11-18T23:18+09:00",
-   "g": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSlFJS2RGRVpyRi03UXJMc1VFa1ZaSjRfdmdIS19aaTc4YjF6MlRYU3FjWHJmSzJ1WUNXOVZQdXdvRWQ3cVhrUUs5MzA5UDVHdDZKc2dvNHU2cjVQemJpUmJDRkxTemRqNTBVN29oTmpBNzdqYWJ4TWxpbU1mczhFS09HZzBCZm5XMWwzYVlB?oc=5"
+   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HRjg4UjVRc09md1lnLTFQZzg5TVZqYS13eWFBZVhqd1NNWGRpdjdPVEZZOS1Vd0szd3lNalRSaDYxUFBYZDVUVVMtVXYzRkZVYUR2ZTBWc2FMdUVtUDNQQy1sU3h0MGtZX3V5TmxzQkJCY0pUN0J5QXVYSlFFRHc?oc=5"
   },
   {
    "date": "2026-11-18",
@@ -15136,7 +15510,7 @@
    "src": "Yahoo!ニュース",
    "auto": true,
    "added": "2026-11-18T23:18+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzSWxFTDVxVUVlRkZXNUd5X1JvR3c3bmNZRGZ5dFlXUmhGaW1ZUGhYYjZYMWk5NXRxOHBuYmxZOHhPNnhoZTc4TTVmNHo4UGZZV1NrMi1fbmZzWjdnSnBn?oc=5"
+   "g": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUkQ0UTlDY2lSUFliREl1YVZaUzYzUkgwOFlyYjBnRm5mbjVaU3dMWTF5LVdMZWhJdTJRcmFRQTNLYnZYWVpIZjVEdVJpbHNGbEpVTUl5Q3J2cHEzNlI0X2lKOFV4YWVoQTI4enpSTU9uV25TTnRxS2FDVjdJWW82LTNBcEc5dw?oc=5"
   },
   {
    "date": "2026-11-18",
@@ -15279,7 +15653,7 @@
    "src": "KFB福島放送",
    "auto": true,
    "added": "2026-11-18T23:18+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzSWxFTDVxVUVlRkZXNUd5X1JvR3c3bmNZRGZ5dFlXUmhGaW1ZUGhYYjZYMWk5NXRxOHBuYmxZOHhPNnhoZTc4TTVmNHo4UGZZV1NrMi1fbmZzWjdnSnBn?oc=5"
+   "g": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aZ0FUY0lkZGJ4eDBuR18tWnozS2hINXVtLU5oaFpvRXVrekFSQlk2MEIwelNiM2xFaGQwVkc0ajBKV25yOF96QkxHLWlYYnRZbGlFcw?oc=5"
   },
   {
    "date": "2026-11-18",
@@ -15323,7 +15697,7 @@
    "src": "TVer",
    "auto": true,
    "added": "2026-11-18T23:18+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzSWxFTDVxVUVlRkZXNUd5X1JvR3c3bmNZRGZ5dFlXUmhGaW1ZUGhYYjZYMWk5NXRxOHBuYmxZOHhPNnhoZTc4TTVmNHo4UGZZV1NrMi1fbmZzWjdnSnBn?oc=5"
+   "g": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZ29xV3E5MFFkcERUTWE0N0ZtSUVsdnhOS2R4blRNYTVnZUZyUG1ySTJtYUYxMy0yYXRDQ3hQOTNaazVEU0ExU09WSUVnRmxnZzRQcWhGYkhJTzVEbmNGU3AzQ09JWmc0b2VBRmdlN2UzTUJFMGh0bGNIQ2FZWlZweGR5NFVUNDQ?oc=5"
   },
   {
    "date": "2026-11-18",
@@ -15400,7 +15774,7 @@
    "src": "TVer",
    "auto": true,
    "added": "2026-11-18T23:18+09:00",
-   "g": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBTdExfY3pqbWxqdVRTYnVkbmxEcFR3TG5OSWt6T3dLTlJybkt0R21fWDVETUQ3TDJuUnBGaEZCaVppSGFmbHpaRVFFRlFjeGNDeHlGTHNFc0hMWlgzci1oR0J4VGFfQnBIWFVj?oc=5"
+   "g": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBQcU96Z0lfZTR1T3JFTjhkb3VVZDFIbE5Vd1lKSW51Q3ZDNy1XNzVVSGtZcFpxbm9YLTVpbzV2UjFaR18tNVg4ZHRTaw?oc=5"
   },
   {
    "date": "2026-11-18",
@@ -15466,7 +15840,7 @@
    "src": "QAB 琉球朝日放送",
    "auto": true,
    "added": "2026-11-19T07:09+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzSWxFTDVxVUVlRkZXNUd5X1JvR3c3bmNZRGZ5dFlXUmhGaW1ZUGhYYjZYMWk5NXRxOHBuYmxZOHhPNnhoZTc4TTVmNHo4UGZZV1NrMi1fbmZzWjdnSnBn?oc=5"
+   "g": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aZ0FUY0lkZGJ4eDBuR18tWnozS2hINXVtLU5oaFpvRXVrekFSQlk2MEIwelNiM2xFaGQwVkc0ajBKV25yOF96QkxHLWlYYnRZbGlFcw?oc=5"
   },
   {
    "date": "2026-11-18",
@@ -15510,7 +15884,7 @@
    "src": "Yahoo!ニュース",
    "auto": true,
    "added": "2026-11-19T07:09+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzSWxFTDVxVUVlRkZXNUd5X1JvR3c3bmNZRGZ5dFlXUmhGaW1ZUGhYYjZYMWk5NXRxOHBuYmxZOHhPNnhoZTc4TTVmNHo4UGZZV1NrMi1fbmZzWjdnSnBn?oc=5"
+   "g": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aZ0FUY0lkZGJ4eDBuR18tWnozS2hINXVtLU5oaFpvRXVrekFSQlk2MEIwelNiM2xFaGQwVkc0ajBKV25yOF96QkxHLWlYYnRZbGlFcw?oc=5"
   },
   {
    "date": "2026-11-18",
@@ -15576,7 +15950,7 @@
    "src": "日テレNEWS NNN",
    "auto": true,
    "added": "2026-11-19T07:09+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzSWxFTDVxVUVlRkZXNUd5X1JvR3c3bmNZRGZ5dFlXUmhGaW1ZUGhYYjZYMWk5NXRxOHBuYmxZOHhPNnhoZTc4TTVmNHo4UGZZV1NrMi1fbmZzWjdnSnBn?oc=5"
+   "g": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aZ0FUY0lkZGJ4eDBuR18tWnozS2hINXVtLU5oaFpvRXVrekFSQlk2MEIwelNiM2xFaGQwVkc0ajBKV25yOF96QkxHLWlYYnRZbGlFcw?oc=5"
   },
   {
    "date": "2026-11-18",
@@ -15587,7 +15961,7 @@
    "src": "BS日テレ",
    "auto": true,
    "added": "2026-11-19T07:09+09:00",
-   "g": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBTdExfY3pqbWxqdVRTYnVkbmxEcFR3TG5OSWt6T3dLTlJybkt0R21fWDVETUQ3TDJuUnBGaEZCaVppSGFmbHpaRVFFRlFjeGNDeHlGTHNFc0hMWlgzci1oR0J4VGFfQnBIWFVj?oc=5"
+   "g": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBQcU96Z0lfZTR1T3JFTjhkb3VVZDFIbE5Vd1lKSW51Q3ZDNy1XNzVVSGtZcFpxbm9YLTVpbzV2UjFaR18tNVg4ZHRTaw?oc=5"
   },
   {
    "date": "2026-11-18",
@@ -15598,7 +15972,7 @@
    "src": "QAB 琉球朝日放送",
    "auto": true,
    "added": "2026-11-19T12:41+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE82TUFCeFoyN1JiWXdqVk5QWkQtRGNjYVZkZk8zZE1wWm03T3Z0Q3VEbkgyUzJfWms4SzNIUnU2NzFWdGoyd3FWOXVnMEVnaEppSkhzcktjVWc?oc=5"
+   "g": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aZ0FUY0lkZGJ4eDBuR18tWnozS2hINXVtLU5oaFpvRXVrekFSQlk2MEIwelNiM2xFaGQwVkc0ajBKV25yOF96QkxHLWlYYnRZbGlFcw?oc=5"
   },
   {
    "date": "2026-11-18",
@@ -15609,7 +15983,7 @@
    "src": "Yahoo!ニュース",
    "auto": true,
    "added": "2026-11-19T12:41+09:00",
-   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4yVGRBMnJQRGtDWjNZZGN3UU04Uk9pemdySFRMZ1BMY2pYSzROVENQTVhnYXJKMUpuQ2VJSDd0VTYzNnlXVUN3ZUVpNHNjOGN1N2dVUlZOYWZVc3cwTVp5LXJ3c21LTFV5X0ROU3VWcnE3dGpyeFA2eGZ6VUswRWs?oc=5"
+   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HRjg4UjVRc09md1lnLTFQZzg5TVZqYS13eWFBZVhqd1NNWGRpdjdPVEZZOS1Vd0szd3lNalRSaDYxUFBYZDVUVVMtVXYzRkZVYUR2ZTBWc2FMdUVtUDNQQy1sU3h0MGtZX3V5TmxzQkJCY0pUN0J5QXVYSlFFRHc?oc=5"
   },
   {
    "date": "2026-11-18",
@@ -15642,7 +16016,7 @@
    "src": "Yahoo!ニュース",
    "auto": true,
    "added": "2026-11-19T12:41+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Pc0lvWVRIQzVDNjY2bUV2OGg5VFB2MWVLcklfTXBYcU9CRGlwdmQ2Y1MwUFNaWHl3TGRwM1dUN21FVkRlQ2Q0NUFwRFlnTFFpZWhUMlNoS2lGdw?oc=5"
+   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5xOE9kVEVvajN2TjhiQmdZa0Q2WVJURGRDNHlhZkFqUzl0VmtFYTRsZ0phQVBFZ1NhOHVQdEpaVklpWS1ILWs1ckNPSG00em9MSDhBZGhtczBFU3hNRGFucTZpUkxvellVYzRjdEpnU1NZUEJWZU5DY25EMG5ERTA?oc=5"
   },
   {
    "date": "2026-11-18",
@@ -15664,7 +16038,7 @@
    "src": "TBS NEWS DIG",
    "auto": true,
    "added": "2026-11-19T22:33+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8wQjR4SXdSVWtvZ3ItYVNjRmdELXpwdlowaUJQOEFxYmx2MURFb3drZmVpQ09HdjRsa25DUE9rbXZ5WnYzeWwxSFZqR1NmY2pnZHJ1cjk0ZDFpaFE0TXZ5aXZVZTRhOWs?oc=5"
+   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HRjg4UjVRc09md1lnLTFQZzg5TVZqYS13eWFBZVhqd1NNWGRpdjdPVEZZOS1Vd0szd3lNalRSaDYxUFBYZDVUVVMtVXYzRkZVYUR2ZTBWc2FMdUVtUDNQQy1sU3h0MGtZX3V5TmxzQkJCY0pUN0J5QXVYSlFFRHc?oc=5"
   },
   {
    "date": "2026-11-18",
@@ -15675,7 +16049,7 @@
    "src": "FNNプライムオンライン",
    "auto": true,
    "added": "2026-11-19T22:33+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8wQjR4SXdSVWtvZ3ItYVNjRmdELXpwdlowaUJQOEFxYmx2MURFb3drZmVpQ09HdjRsa25DUE9rbXZ5WnYzeWwxSFZqR1NmY2pnZHJ1cjk0ZDFpaFE0TXZ5aXZVZTRhOWs?oc=5"
+   "g": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5MUHZndnFEMGI1encxQWltUDNUOUdBNnljdTNVWFJ4SERDbE4yUmJWTmI0d0ZBamJMaEJBUUtUcjhsbkNqZmtlTUQxZ3RhZw?oc=5"
   },
   {
    "date": "2026-11-18",
@@ -15686,7 +16060,7 @@
    "src": "NHKニュース",
    "auto": true,
    "added": "2026-11-19T22:33+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzSWxFTDVxVUVlRkZXNUd5X1JvR3c3bmNZRGZ5dFlXUmhGaW1ZUGhYYjZYMWk5NXRxOHBuYmxZOHhPNnhoZTc4TTVmNHo4UGZZV1NrMi1fbmZzWjdnSnBn?oc=5"
+   "g": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aZ0FUY0lkZGJ4eDBuR18tWnozS2hINXVtLU5oaFpvRXVrekFSQlk2MEIwelNiM2xFaGQwVkc0ajBKV25yOF96QkxHLWlYYnRZbGlFcw?oc=5"
   },
   {
    "date": "2026-11-18",
@@ -15719,7 +16093,7 @@
    "src": "NHKニュース",
    "auto": true,
    "added": "2026-11-20T07:18+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzSWxFTDVxVUVlRkZXNUd5X1JvR3c3bmNZRGZ5dFlXUmhGaW1ZUGhYYjZYMWk5NXRxOHBuYmxZOHhPNnhoZTc4TTVmNHo4UGZZV1NrMi1fbmZzWjdnSnBn?oc=5"
+   "g": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYmM5b0oyWUNiVnpPZ0IwNzFuQUZzNnZTZ3h6dlZsQTZzOEQtWGVJZmhpMHZnZGJhYU9zQXd6dTNFSEd6cHE4TDFkTDFfMC1jSlRkaDFSbzhfaVVlYzFCbVBHc1BHYk9RbEx4REloWWk3Z2FWSFVkLUlBRGVzQ3Rtck8wdmU?oc=5"
   },
   {
    "date": "2026-11-18",
@@ -15730,7 +16104,7 @@
    "src": "NHKニュース",
    "auto": true,
    "added": "2026-11-20T07:18+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzSWxFTDVxVUVlRkZXNUd5X1JvR3c3bmNZRGZ5dFlXUmhGaW1ZUGhYYjZYMWk5NXRxOHBuYmxZOHhPNnhoZTc4TTVmNHo4UGZZV1NrMi1fbmZzWjdnSnBn?oc=5"
+   "g": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzY3JWRkRGY0FhRzJ5TlA2VlBXVkZMUnpiTE5iTjlaWnY4ZDhsVzlWUERtZ080OEpPazlwRzA5YlVfLXNIZTJJT3NXQ0ZBR3hCcnNYaEMtcjhWUzl4SzVR?oc=5"
   },
   {
    "date": "2026-11-18",
@@ -15818,7 +16192,7 @@
    "src": "Yahoo!ニュース",
    "auto": true,
    "added": "2026-11-20T22:14+09:00",
-   "g": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ZeFhLLWRwbEhPWEhsb0NteXNqaXVsQkxrVkJIU0M1V3FEUGlRYjdVbVk0RUtUUy05LTZhZ2ZGX0JYdzVlSU54c1IyTWNWUTZxcmxkWGpKb2UwTDBnSVpnX3M2a01EdmhoTFktVDZfMA?oc=5"
+   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ILVkyTU4tZXdzLUdpTGd5M0puYm5qYnBpaVdMWnA1ZEZKRnByZ3FITXBWYzZKa1Z2dERvc0cwUlpRWHlIY3E2bTRta0FSV3pmR1JTbUhObktkSFpjNGJ3bERMR1o1R1U1a2xfbl9uUmVqaDZ1UFJ5azBkS0g2dWM?oc=5"
   },
   {
    "date": "2026-11-18",
@@ -15840,7 +16214,7 @@
    "src": "TBS NEWS DIG",
    "auto": true,
    "added": "2026-11-20T22:14+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8wQjR4SXdSVWtvZ3ItYVNjRmdELXpwdlowaUJQOEFxYmx2MURFb3drZmVpQ09HdjRsa25DUE9rbXZ5WnYzeWwxSFZqR1NmY2pnZHJ1cjk0ZDFpaFE0TXZ5aXZVZTRhOWs?oc=5"
+   "g": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aZ0FUY0lkZGJ4eDBuR18tWnozS2hINXVtLU5oaFpvRXVrekFSQlk2MEIwelNiM2xFaGQwVkc0ajBKV25yOF96QkxHLWlYYnRZbGlFcw?oc=5"
   },
   {
    "date": "2026-11-18",
@@ -15851,7 +16225,7 @@
    "src": "名古屋テレビ【メ～テレ】",
    "auto": true,
    "added": "2026-11-21T06:18+09:00",
-   "g": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ZeFhLLWRwbEhPWEhsb0NteXNqaXVsQkxrVkJIU0M1V3FEUGlRYjdVbVk0RUtUUy05LTZhZ2ZGX0JYdzVlSU54c1IyTWNWUTZxcmxkWGpKb2UwTDBnSVpnX3M2a01EdmhoTFktVDZfMA?oc=5"
+   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ILVkyTU4tZXdzLUdpTGd5M0puYm5qYnBpaVdMWnA1ZEZKRnByZ3FITXBWYzZKa1Z2dERvc0cwUlpRWHlIY3E2bTRta0FSV3pmR1JTbUhObktkSFpjNGJ3bERMR1o1R1U1a2xfbl9uUmVqaDZ1UFJ5azBkS0g2dWM?oc=5"
   },
   {
    "date": "2026-11-18",
@@ -15862,7 +16236,7 @@
    "src": "Yahoo!ニュース",
    "auto": true,
    "added": "2026-11-21T20:26+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzSWxFTDVxVUVlRkZXNUd5X1JvR3c3bmNZRGZ5dFlXUmhGaW1ZUGhYYjZYMWk5NXRxOHBuYmxZOHhPNnhoZTc4TTVmNHo4UGZZV1NrMi1fbmZzWjdnSnBn?oc=5"
+   "g": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZ29xV3E5MFFkcERUTWE0N0ZtSUVsdnhOS2R4blRNYTVnZUZyUG1ySTJtYUYxMy0yYXRDQ3hQOTNaazVEU0ExU09WSUVnRmxnZzRQcWhGYkhJTzVEbmNGU3AzQ09JWmc0b2VBRmdlN2UzTUJFMGh0bGNIQ2FZWlZweGR5NFVUNDQ?oc=5"
   },
   {
    "date": "2026-11-18",
@@ -15884,7 +16258,7 @@
    "src": "ｄメニューニュース",
    "auto": true,
    "added": "2026-11-22T09:29+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzSWxFTDVxVUVlRkZXNUd5X1JvR3c3bmNZRGZ5dFlXUmhGaW1ZUGhYYjZYMWk5NXRxOHBuYmxZOHhPNnhoZTc4TTVmNHo4UGZZV1NrMi1fbmZzWjdnSnBn?oc=5"
+   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HRjg4UjVRc09md1lnLTFQZzg5TVZqYS13eWFBZVhqd1NNWGRpdjdPVEZZOS1Vd0szd3lNalRSaDYxUFBYZDVUVVMtVXYzRkZVYUR2ZTBWc2FMdUVtUDNQQy1sU3h0MGtZX3V5TmxzQkJCY0pUN0J5QXVYSlFFRHc?oc=5"
   },
   {
    "date": "2026-11-18",
@@ -15895,7 +16269,7 @@
    "src": "ｄメニューニュース",
    "auto": true,
    "added": "2026-11-22T09:29+09:00",
-   "g": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSlFJS2RGRVpyRi03UXJMc1VFa1ZaSjRfdmdIS19aaTc4YjF6MlRYU3FjWHJmSzJ1WUNXOVZQdXdvRWQ3cVhrUUs5MzA5UDVHdDZKc2dvNHU2cjVQemJpUmJDRkxTemRqNTBVN29oTmpBNzdqYWJ4TWxpbU1mczhFS09HZzBCZm5XMWwzYVlB?oc=5"
+   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HRjg4UjVRc09md1lnLTFQZzg5TVZqYS13eWFBZVhqd1NNWGRpdjdPVEZZOS1Vd0szd3lNalRSaDYxUFBYZDVUVVMtVXYzRkZVYUR2ZTBWc2FMdUVtUDNQQy1sU3h0MGtZX3V5TmxzQkJCY0pUN0J5QXVYSlFFRHc?oc=5"
   },
   {
    "date": "2026-11-18",
@@ -15983,7 +16357,7 @@
    "src": "TBS NEWS DIG",
    "auto": true,
    "added": "2026-11-23T12:48+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8wQjR4SXdSVWtvZ3ItYVNjRmdELXpwdlowaUJQOEFxYmx2MURFb3drZmVpQ09HdjRsa25DUE9rbXZ5WnYzeWwxSFZqR1NmY2pnZHJ1cjk0ZDFpaFE0TXZ5aXZVZTRhOWs?oc=5"
+   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HRjg4UjVRc09md1lnLTFQZzg5TVZqYS13eWFBZVhqd1NNWGRpdjdPVEZZOS1Vd0szd3lNalRSaDYxUFBYZDVUVVMtVXYzRkZVYUR2ZTBWc2FMdUVtUDNQQy1sU3h0MGtZX3V5TmxzQkJCY0pUN0J5QXVYSlFFRHc?oc=5"
   },
   {
    "date": "2026-11-18",
@@ -16027,7 +16401,7 @@
    "src": "アットエス",
    "auto": true,
    "added": "2026-11-25T08:07+09:00",
-   "g": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSlFJS2RGRVpyRi03UXJMc1VFa1ZaSjRfdmdIS19aaTc4YjF6MlRYU3FjWHJmSzJ1WUNXOVZQdXdvRWQ3cVhrUUs5MzA5UDVHdDZKc2dvNHU2cjVQemJpUmJDRkxTemRqNTBVN29oTmpBNzdqYWJ4TWxpbU1mczhFS09HZzBCZm5XMWwzYVlB?oc=5"
+   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HRjg4UjVRc09md1lnLTFQZzg5TVZqYS13eWFBZVhqd1NNWGRpdjdPVEZZOS1Vd0szd3lNalRSaDYxUFBYZDVUVVMtVXYzRkZVYUR2ZTBWc2FMdUVtUDNQQy1sU3h0MGtZX3V5TmxzQkJCY0pUN0J5QXVYSlFFRHc?oc=5"
   },
   {
    "date": "2026-11-18",
@@ -16127,380 +16501,6 @@
    "auto": true,
    "added": "2026-11-17T13:39+09:00",
    "g": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBRUVJRVlN5SkFyRmJrdzdYZlJIYXdTODNfM1RrMlhpc09fZHd2dGZlX0o1ejhyRWJLMWpjZEtFQjd1VE1pUDhHekhRcw?oc=5"
-  },
-  {
-   "date": "2026-11-17",
-   "cat": "eki",
-   "title": "10月浜松駅ランキング JR東海リテイリング・プラス調べ：ナゴヤスタイル",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBEOW1CSkg5bm0zYU1OTm5tR2NwX2E2Y0FHbWFqQ2I4TFYzejFNMTdiMWtrdm1hMjFBbU5FN2tZV1RXU0ZzN091OGxpNVViTzlDenpjMGRXR0pyVWN1ZHpJ?oc=5",
-   "src": "中日BIZナビ",
-   "auto": true,
-   "added": "2026-11-17T13:39+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9xWUNNZmgzTklKaVhBZGJ2QWJrV3VMUV90Qk1tRGpaeUl6eFhnQS13a1BZYVI3ajZCdExQRWZoZ0hBd3pvVE4zTlByVUFmLUpjVEpjWnByUzNONkgwRmVj?oc=5"
-  },
-  {
-   "date": "2026-11-17",
-   "cat": "eki",
-   "title": "つながり感じる滞在拠点に/マリオット京都駅が開業/JR東海不ら",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBrVE14VFNWOUJSdGV5bkVlQnBhTE9yNmJRc19tSnVyMEd2YTdJT0R2T3RCSDczdUNBMnpES0FWN3ZBV19xMHI0bG12VGJXejRYTXU0WDczVXk?oc=5",
-   "src": "建設通信新聞Digital",
-   "auto": true,
-   "added": "2026-11-17T13:39+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBrVE14VFNWOUJSdGV5bkVlQnBhTE9yNmJRc19tSnVyMEd2YTdJT0R2T3RCSDczdUNBMnpES0FWN3ZBV19xMHI0bG12VGJXejRYTXU0WDczVXk?oc=5"
-  },
-  {
-   "date": "2026-11-17",
-   "cat": "zairai",
-   "title": "【ＢＳ日テレ】「わが家の最寄りは秘境駅」全国各地の秘境駅に暮らす人々を大捜索！ 六角精児が見届け人！ 飯田線＆三角線 2時間SP",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBTdExfY3pqbWxqdVRTYnVkbmxEcFR3TG5OSWt6T3dLTlJybkt0R21fWDVETUQ3TDJuUnBGaEZCaVppSGFmbHpaRVFFRlFjeGNDeHlGTHNFc0hMWlgzci1oR0J4VGFfQnBIWFVj?oc=5",
-   "src": "時事ドットコム",
-   "auto": true,
-   "added": "2026-11-17T13:39+09:00",
-   "g": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBTdExfY3pqbWxqdVRTYnVkbmxEcFR3TG5OSWt6T3dLTlJybkt0R21fWDVETUQ3TDJuUnBGaEZCaVppSGFmbHpaRVFFRlFjeGNDeHlGTHNFc0hMWlgzci1oR0J4VGFfQnBIWFVj?oc=5"
-  },
-  {
-   "date": "2026-11-17",
-   "cat": "other",
-   "title": "スパコン｢富岳｣にも不正アクセス トヨタやJR東海も活用… 東海地方への影響と専門家が語るリスクとは",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE94Vmh1dEJTT25FVFBSb1lvZERKbENhblBXUC1kaDJfazdPZk5yYUliV3pxODAxWlljYnZ4cXN4eXdacXN5MWE3UWFsLWZQVi1LOWRNQXdFa1VMQQ?oc=5",
-   "src": "TBS NEWS DIG",
-   "auto": true,
-   "added": "2026-11-17T23:41+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE94Vmh1dEJTT25FVFBSb1lvZERKbENhblBXUC1kaDJfazdPZk5yYUliV3pxODAxWlljYnZ4cXN4eXdacXN5MWE3UWFsLWZQVi1LOWRNQXdFa1VMQQ?oc=5"
-  },
-  {
-   "date": "2026-11-17",
-   "cat": "event",
-   "title": "JR東海「あさぎり」371系モチーフのオリジナルグッズ、3商品を発売",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1vNDBuZEZWOE1waURKV2U5UzZHX0hoZVRUX1E1YjBXb3ptdDVmS25qZkZCSWJrYlUxVE5vS2E4aGtZTmktNmVLX2xVMjl0S3BYZ00yWkprVld1elFp?oc=5",
-   "src": "マイナビニュース",
-   "auto": true,
-   "added": "2026-11-17T23:41+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1vNDBuZEZWOE1waURKV2U5UzZHX0hoZVRUX1E1YjBXb3ptdDVmS25qZkZCSWJrYlUxVE5vS2E4aGtZTmktNmVLX2xVMjl0S3BYZ00yWkprVld1elFp?oc=5"
-  },
-  {
-   "date": "2026-11-17",
-   "cat": "shinkansen",
-   "title": "【JR東海、正気か!?】ありえない姿の新幹線がそのまま動き出す…異様な2両編成と輪切りのドクターイエロー",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBybjh5Y3ZBMFdfWW1SQkNqVDJxakNUc1VBNU5aeHo5Y1A1VGNEQjdVODY0dVQxUlJDVnRnVjhUNTBJMmZGWHctNHFR?oc=5",
-   "src": "乗りものニュース",
-   "auto": true,
-   "added": "2026-11-17T23:41+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBybjh5Y3ZBMFdfWW1SQkNqVDJxakNUc1VBNU5aeHo5Y1A1VGNEQjdVODY0dVQxUlJDVnRnVjhUNTBJMmZGWHctNHFR?oc=5"
-  },
-  {
-   "date": "2026-11-17",
-   "cat": "eki",
-   "title": "【JR東海不ら】つながり感じる滞在拠点に、マリオット京都駅が開業",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE80b2lYV2VnSHR2dWx3a0hYYWhVelY2cnJXblJFWVpXUEhJcGRraFNMZ0RrNE9SWVl0UEFnYVF3NWliX3k4U2hEOTQwT0NzbExnZ1pUNjVNQQ?oc=5",
-   "src": "建設通信新聞Digital",
-   "auto": true,
-   "added": "2026-11-17T23:41+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBrVE14VFNWOUJSdGV5bkVlQnBhTE9yNmJRc19tSnVyMEd2YTdJT0R2T3RCSDczdUNBMnpES0FWN3ZBV19xMHI0bG12VGJXejRYTXU0WDczVXk?oc=5"
-  },
-  {
-   "date": "2026-11-17",
-   "cat": "event",
-   "title": "たった1編成だけの特別な車両「371系」をモチーフにしたオリジナルグッズが登場！",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1TWk1FTEh0UGFObWZZcm9qbTd2cDZxcFRDRl9XNnJ6ZzBTSldEZmpRVmNQSkhOS0dlbWNRNWI2dDctOGc?oc=5",
-   "src": "Digital PR Platform",
-   "auto": true,
-   "added": "2026-11-17T23:41+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1TWk1FTEh0UGFObWZZcm9qbTd2cDZxcFRDRl9XNnJ6ZzBTSldEZmpRVmNQSkhOS0dlbWNRNWI2dDctOGc?oc=5"
-  },
-  {
-   "date": "2026-11-17",
-   "cat": "event",
-   "title": "花芽すみれ、藍沢エマらが出演―「ぶいすぽっ！」×JR東海「推し旅」コラボが11月30日から",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE04R1VnbDlja2I1ZjZIOV9rbGd0clhjeENoNWJ2SVVMUHF0QW0tVUI2Y2FzeE1RaUVrOGVFdkxOc2l5dWxJdkQxVE15aUFKOE82ZGhzWi11czdYZk41bG1xTUJnMA?oc=5",
-   "src": "FISTBUMP",
-   "auto": true,
-   "added": "2026-11-17T23:41+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE04R1VnbDlja2I1ZjZIOV9rbGd0clhjeENoNWJ2SVVMUHF0QW0tVUI2Y2FzeE1RaUVrOGVFdkxOc2l5dWxJdkQxVE15aUFKOE82ZGhzWi11czdYZk41bG1xTUJnMA?oc=5"
-  },
-  {
-   "date": "2026-11-17",
-   "cat": "other",
-   "title": "スパコン｢富岳｣にも不正アクセス トヨタやJR東海も活用… 東海地方への影響と専門家が語るリスクとは（CBCテレビ）",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1jN3hyRTZLQXJ6Y3BQUEwyN0tIN1ZMZEZaUUtHdHYwLWVqeFFYQVI1eXZnMTlSY0xFWVFkTFdzdHNyOUlPTlZkZEhrU0pFbWdYVEltc2tfN2ZZQlNsaHZnaEY4R2lMUDE5dmwwU0xsaUZZWWQx?oc=5",
-   "src": "ｄメニューニュース",
-   "auto": true,
-   "added": "2026-11-17T23:41+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE94Vmh1dEJTT25FVFBSb1lvZERKbENhblBXUC1kaDJfazdPZk5yYUliV3pxODAxWlljYnZ4cXN4eXdacXN5MWE3UWFsLWZQVi1LOWRNQXdFa1VMQQ?oc=5"
-  },
-  {
-   "date": "2026-11-17",
-   "cat": "unko",
-   "title": "JR東海バス、東名ハイウェイバスの一部を12月1日から運休",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBaUUVlb25tZFhRRE1tMlhEdFZ3VHVLZm1jakIwdUxwWEdSRTNyTFRlVzhwYlV4QzlKeHZrejNVanI1RzM3aVJYTUtoYXlhb0x5bFNCd21LRWlxMzk5UmlB?oc=5",
-   "src": "千葉テレビ放送",
-   "auto": true,
-   "added": "2026-11-17T23:41+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBaUUVlb25tZFhRRE1tMlhEdFZ3VHVLZm1jakIwdUxwWEdSRTNyTFRlVzhwYlV4QzlKeHZrejNVanI1RzM3aVJYTUtoYXlhb0x5bFNCd21LRWlxMzk5UmlB?oc=5"
-  },
-  {
-   "date": "2026-11-17",
-   "cat": "eki",
-   "title": "JR東海、子連れ向けサービスを冬に拡充 東京駅に無料の遊び場、専用車両は140本",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xaDlSX0RkVXFqSl8wX2drOEliM2o0SkxBeXZaczI3R29rRTc1SFZoUlU5UjktSnJyOUxRVjl2eHlkSW12bGpRdTRYZmhFSERpbXlJSWVsWENYc3BBMV84?oc=5",
-   "src": "千葉テレビ放送",
-   "auto": true,
-   "added": "2026-11-17T23:41+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xaDlSX0RkVXFqSl8wX2drOEliM2o0SkxBeXZaczI3R29rRTc1SFZoUlU5UjktSnJyOUxRVjl2eHlkSW12bGpRdTRYZmhFSERpbXlJSWVsWENYc3BBMV84?oc=5"
-  },
-  {
-   "date": "2026-11-17",
-   "cat": "shinkansen",
-   "title": "新幹線ビューに食堂車カレー・再生アルミまで！「コートヤード・バイ・マリオット京都駅」、鉄分濃いめだった【後編】",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9xNndkXzIzX2xxTTZHMkhfUmRFWXB6TzQ4QlFOVzFCVjNCaDhTNWZaeTVxOVpkZXJhUEhjWURSQWw5VGNybE5hTGw5Rk9GUQ?oc=5",
-   "src": "レイルラボ",
-   "auto": true,
-   "added": "2026-11-17T23:41+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9xNndkXzIzX2xxTTZHMkhfUmRFWXB6TzQ4QlFOVzFCVjNCaDhTNWZaeTVxOVpkZXJhUEhjWURSQWw5VGNybE5hTGw5Rk9GUQ?oc=5"
-  },
-  {
-   "date": "2026-11-17",
-   "cat": "event",
-   "title": "ぶいすぽっ! × JR東海 推し旅 11月30日よりコラボ開催!",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSTlQSFY4MHJoN0NGQnVSYkdweHVCSmh4YWJGZHM2QzM2ZnludFl3SFZQRlhBei13ZUFCcVU4aHV2OFVmZjlGQVJkLWhVTXpnWmVIcmV3ZTdrem9NMkxzMkFsaVFsVVJwQWU0NmlUSEtBOEItNkhxd0pES0RrTHZ6cHpFY0pFN25xYjNwVXQ3RGIxWUhpdlHSAZ4BQVVfeXFMT0ZHWVZhSTdZOGMzYm9yaDd6NTdxaFFlelZxbUNHUTZXQ3ZZOTNqc2Z2T3ZxelhFR0wxRGxDZ2ppUXZWSlRTQk5LX3ByQnJwOWU4a25xbzFJYklvRXp2dXZWOHY0eU5qUmZvRlYxelRibmJidUZSa1VuczhJZ3o2d0hKZm9OSndVVWVHZXk0ZHMwZGI4NFhQR010ZWVmeGc?oc=5",
-   "src": "コラボカフェ",
-   "auto": true,
-   "added": "2026-11-17T23:41+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE04R1VnbDlja2I1ZjZIOV9rbGd0clhjeENoNWJ2SVVMUHF0QW0tVUI2Y2FzeE1RaUVrOGVFdkxOc2l5dWxJdkQxVE15aUFKOE82ZGhzWi11czdYZk41bG1xTUJnMA?oc=5"
-  },
-  {
-   "date": "2026-11-17",
-   "cat": "linear",
-   "title": "リニア工事の発生土から六価クロム検出 基準の1.4倍、岐阜県中津川市",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1rNG1IajJJc0toZFdyd1BJR21zcXJZY3M0U0kwZjNva3U3RHUxVlliaEIxRzdBY2FXYmQ0djBTMUZRVVFVd3JuMjRHMA?oc=5",
-   "src": "47NEWS",
-   "auto": true,
-   "added": "2026-11-17T23:41+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1rNG1IajJJc0toZFdyd1BJR21zcXJZY3M0U0kwZjNva3U3RHUxVlliaEIxRzdBY2FXYmQ0djBTMUZRVVFVd3JuMjRHMA?oc=5"
-  },
-  {
-   "date": "2026-11-17",
-   "cat": "eki",
-   "title": "パペットスンスン 全国47都道府県の駅にご当地限定ポスターが登場!",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNS2lqT2E3OUxMZWZmcTk2TEhZeDdoQWhta0MxYXI3ZlVQb1B3eWxLVlI1SGFaVWJiSDBocHlIQXE2a0x2T0hEa2VlTDc1WmNDcjIyZUk4M1RqVjFyR1BXQVNwcHdJZnpDOWxPcGJadUw3WDNtZHVBV19QTVJxbzRwRXR0XzNpOHdS?oc=5",
-   "src": "コラボカフェ",
-   "auto": true,
-   "added": "2026-11-17T23:41+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNS2lqT2E3OUxMZWZmcTk2TEhZeDdoQWhta0MxYXI3ZlVQb1B3eWxLVlI1SGFaVWJiSDBocHlIQXE2a0x2T0hEa2VlTDc1WmNDcjIyZUk4M1RqVjFyR1BXQVNwcHdJZnpDOWxPcGJadUw3WDNtZHVBV19QTVJxbzRwRXR0XzNpOHdS?oc=5"
-  },
-  {
-   "date": "2026-11-17",
-   "cat": "zairai",
-   "title": "特急しなの新型車両385系、塩尻―長野間で初の走行試験 沿線では鉄道ファンが撮影",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ZVEQ3T29JTnVYN2FXUW1BRnVQOTF6djZDR1hwT3RHTDlnVjlubk1XZ1A3U05MbnFnZ0swNnFyQmVxcFBMVkFZaGtmUm5jRjVWQVNMWkVsMnRFVEF4eVZjZmRSbXczWXVjeTRpcHhTZmQ?oc=5",
-   "src": "信濃毎日新聞デジタル",
-   "auto": true,
-   "added": "2026-11-17T23:41+09:00",
-   "g": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ZVEQ3T29JTnVYN2FXUW1BRnVQOTF6djZDR1hwT3RHTDlnVjlubk1XZ1A3U05MbnFnZ0swNnFyQmVxcFBMVkFZaGtmUm5jRjVWQVNMWkVsMnRFVEF4eVZjZmRSbXczWXVjeTRpcHhTZmQ?oc=5"
-  },
-  {
-   "date": "2026-11-17",
-   "cat": "zairai",
-   "title": "「わが家の最寄りは秘境駅」全国各地の秘境駅に暮らす人々を大捜索！ 六角精児が見届け人！ 飯田線＆三角線 2時間SP",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9vbVEwQXZjUS1TY3Vtd0duc0hwVzNPdWd5NTNoT21MNUlSZWIzSkRIaFNQMnp2bjByb0dRZnZ1QzlEa0lqd2l1NGp6Q0ppU2hYOXgyR1RVUU5UN2NPZmZnQXRhM1M0OHc?oc=5",
-   "src": "BS日テレ",
-   "auto": true,
-   "added": "2026-11-17T23:41+09:00",
-   "g": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBTdExfY3pqbWxqdVRTYnVkbmxEcFR3TG5OSWt6T3dLTlJybkt0R21fWDVETUQ3TDJuUnBGaEZCaVppSGFmbHpaRVFFRlFjeGNDeHlGTHNFc0hMWlgzci1oR0J4VGFfQnBIWFVj?oc=5"
-  },
-  {
-   "date": "2026-11-17",
-   "cat": "other",
-   "title": "スパコン「富岳」にも不正アクセス トヨタやJR東海も活用… 東海地方への影響と専門家が語るリスクとは（CBCテレビ）",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IeDhwZ2s5Q1FmMURqdFdwcmNIbmg2TWtOWFRSd011dUZrR0pCQjVxQUhXT3RXcGtWdUNucnZYV0FKM1M2d2MwRjEwY0hZZ3VGNnRDWWY2N0k2ak5YblVsdjFYYktXOG9YbElBOFV2MkxvT1M0SkNKdFl0bS1ZUEU?oc=5",
-   "src": "Yahoo!ニュース",
-   "auto": true,
-   "added": "2026-11-18T08:00+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE94Vmh1dEJTT25FVFBSb1lvZERKbENhblBXUC1kaDJfazdPZk5yYUliV3pxODAxWlljYnZ4cXN4eXdacXN5MWE3UWFsLWZQVi1LOWRNQXdFa1VMQQ?oc=5"
-  },
-  {
-   "date": "2026-11-17",
-   "cat": "zairai",
-   "title": "【BS日テレ】六角精児×秘境駅『わが家の最寄りは秘境駅』11月18日の放送は「JR飯田線＆JR三角線 2時間SP」！",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9JNmxGaEV1R0I1RDJXM3hNa3ktWXZxd1E5c19OMkRBZTV5M2g2bWRJUElxTDk4aVlOZnFvaEtIcFk2OUNPYkNCUXZJOUhEbTdKQ0dxc1ZJNlR1c1h6MzRj?oc=5",
-   "src": "千葉テレビ放送",
-   "auto": true,
-   "added": "2026-11-18T08:00+09:00",
-   "g": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBTdExfY3pqbWxqdVRTYnVkbmxEcFR3TG5OSWt6T3dLTlJybkt0R21fWDVETUQ3TDJuUnBGaEZCaVppSGFmbHpaRVFFRlFjeGNDeHlGTHNFc0hMWlgzci1oR0J4VGFfQnBIWFVj?oc=5"
-  },
-  {
-   "date": "2026-11-17",
-   "cat": "eki",
-   "title": "10月岐阜羽島駅ランキング JR東海リテイリング・プラス調べ：ナゴヤスタイル",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBFTzMzUjdvODdRejN2bmN0NG1OTlJRVWUtNmYtOUIybWo1ZzdjZWJpTWpJbmpqOTBoUmpvZDYzbGpFcVhUdmRzNFlhR1Z2MjZJT2RQZTdBTml6NjFzalRr?oc=5",
-   "src": "中日BIZナビ",
-   "auto": true,
-   "added": "2026-11-18T13:35+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9xWUNNZmgzTklKaVhBZGJ2QWJrV3VMUV90Qk1tRGpaeUl6eFhnQS13a1BZYVI3ajZCdExQRWZoZ0hBd3pvVE4zTlByVUFmLUpjVEpjWnByUzNONkgwRmVj?oc=5"
-  },
-  {
-   "date": "2026-11-17",
-   "cat": "linear",
-   "title": "リニア中央新幹線 JR東海“開業時期の見通し 年内公表断念” | NHKニュース | 鉄道、交通・インフラ、企業・経営",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzSWxFTDVxVUVlRkZXNUd5X1JvR3c3bmNZRGZ5dFlXUmhGaW1ZUGhYYjZYMWk5NXRxOHBuYmxZOHhPNnhoZTc4TTVmNHo4UGZZV1NrMi1fbmZzWjdnSnBn?oc=5",
-   "src": "NHKニュース",
-   "auto": true,
-   "added": "2026-11-18T13:35+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzSWxFTDVxVUVlRkZXNUd5X1JvR3c3bmNZRGZ5dFlXUmhGaW1ZUGhYYjZYMWk5NXRxOHBuYmxZOHhPNnhoZTc4TTVmNHo4UGZZV1NrMi1fbmZzWjdnSnBn?oc=5"
-  },
-  {
-   "date": "2026-11-17",
-   "cat": "event",
-   "title": "花芽すみれ、藍沢エマらが出演―「ぶいすぽっ！」×JR東海「推し旅」コラボが11月30日から 1枚目の写真・画像",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9HcVE1N2VEUWxWVHBZTkt1ZVBVOEJjWWRQajlrUFJ0bF9Pc3JFT3V1V0hfMEhSUjg2VmR5OUd5blBrTzQwdDQyQjNqYVNCYTVpb0M2cVl6QkIybHdJb0J4ejYxdW9SckFGRmlxa1hGNW0?oc=5",
-   "src": "FISTBUMP",
-   "auto": true,
-   "added": "2026-11-18T13:35+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE04R1VnbDlja2I1ZjZIOV9rbGd0clhjeENoNWJ2SVVMUHF0QW0tVUI2Y2FzeE1RaUVrOGVFdkxOc2l5dWxJdkQxVE15aUFKOE82ZGhzWi11czdYZk41bG1xTUJnMA?oc=5"
-  },
-  {
-   "date": "2026-11-17",
-   "cat": "linear",
-   "title": "リニア中央新幹線・品川ー名古屋間の開業時期 JR東海が年内提示を断念",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ZeFhLLWRwbEhPWEhsb0NteXNqaXVsQkxrVkJIU0M1V3FEUGlRYjdVbVk0RUtUUy05LTZhZ2ZGX0JYdzVlSU54c1IyTWNWUTZxcmxkWGpKb2UwTDBnSVpnX3M2a01EdmhoTFktVDZfMA?oc=5",
-   "src": "locipo.jp",
-   "auto": true,
-   "added": "2026-11-18T13:35+09:00",
-   "g": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ZeFhLLWRwbEhPWEhsb0NteXNqaXVsQkxrVkJIU0M1V3FEUGlRYjdVbVk0RUtUUy05LTZhZ2ZGX0JYdzVlSU54c1IyTWNWUTZxcmxkWGpKb2UwTDBnSVpnX3M2a01EdmhoTFktVDZfMA?oc=5"
-  },
-  {
-   "date": "2026-11-17",
-   "cat": "event",
-   "title": "ドクターイエロー、ピカピカに洗おう 来月12日、トレインパーク白山でイベント 京都鉄道博物館も出張",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Pc0lvWVRIQzVDNjY2bUV2OGg5VFB2MWVLcklfTXBYcU9CRGlwdmQ2Y1MwUFNaWHl3TGRwM1dUN21FVkRlQ2Q0NUFwRFlnTFFpZWhUMlNoS2lGdw?oc=5",
-   "src": "北國新聞",
-   "auto": true,
-   "added": "2026-11-18T23:18+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Pc0lvWVRIQzVDNjY2bUV2OGg5VFB2MWVLcklfTXBYcU9CRGlwdmQ2Y1MwUFNaWHl3TGRwM1dUN21FVkRlQ2Q0NUFwRFlnTFFpZWhUMlNoS2lGdw?oc=5"
-  },
-  {
-   "date": "2026-11-17",
-   "cat": "kaisha",
-   "title": "東海３県上場企業４～９月期 ８割増収、６割増益 設備投資が追い風に",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9TZXBpM21uMlNfRExyeHRjQlgxUzB0eVZ4T212ME4xRWtyZFNHb21aLW50UG5KdmNTdDBCUGh6MDZEMGNYVHZwLWl1N2w5TlJmTkhxUEJJUHQwcE5MTXZsYUdrX2JGT242YVdzdHluUURaRGc?oc=5",
-   "src": "中部経済新聞",
-   "auto": true,
-   "added": "2026-11-20T07:18+09:00",
-   "g": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9TZXBpM21uMlNfRExyeHRjQlgxUzB0eVZ4T212ME4xRWtyZFNHb21aLW50UG5KdmNTdDBCUGh6MDZEMGNYVHZwLWl1N2w5TlJmTkhxUEJJUHQwcE5MTXZsYUdrX2JGT242YVdzdHluUURaRGc?oc=5"
-  },
-  {
-   "date": "2026-11-17",
-   "cat": "eki",
-   "title": "名古屋駅に「パンの聖地」が完成したのを知ってる？朝7時半からのモーニングや、幻の復刻パン・限定ぴよりんなど全6店舗の魅力を徹底解説！",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1JSzRXQVVmcTFtMDBIQUtobG1lY0ZZZ0RNajhaOGQ4d3hiaE5MX2pBUG1nMER5M1h0RjBGYTF2MFp4YzB4YVJpQVRyaXI?oc=5",
-   "src": "旅とおでかけ 鉄道チャンネル",
-   "auto": true,
-   "added": "2026-11-20T22:14+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1JSzRXQVVmcTFtMDBIQUtobG1lY0ZZZ0RNajhaOGQ4d3hiaE5MX2pBUG1nMER5M1h0RjBGYTF2MFp4YzB4YVJpQVRyaXI?oc=5"
-  },
-  {
-   "date": "2026-11-17",
-   "cat": "other",
-   "title": "ドクターイエローに遭遇",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9US1QtclJ2N25Rb0czbDc1bnBlMEkxSkkzQ2dDTnFacnFzWEdwN2ZUTWJMczdreVAyb3dQT2h5UlA3a19xUl9MUDJ1aDBCNjVpbjJ2THFEZjJkSFRYUzJXU0pRV1NvS3ZlbDkyZE1PLXJVYlpSaWc?oc=5",
-   "src": "KBS京都",
-   "auto": true,
-   "added": "2026-11-21T06:18+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBybjh5Y3ZBMFdfWW1SQkNqVDJxakNUc1VBNU5aeHo5Y1A1VGNEQjdVODY0dVQxUlJDVnRnVjhUNTBJMmZGWHctNHFR?oc=5"
-  },
-  {
-   "date": "2026-11-17",
-   "cat": "zairai",
-   "title": "【ＢＳ日テレ】「わが家の最寄りは秘境駅」全国各地の秘境駅に暮らす人々を大捜索！ 六角精児が見届け人！ 飯田線＆三角線",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1tMjZId3UwX3pnMjF6WGZfbnNvdmR4RDRUSFlNWmpWSVItVUVKaUJ0SFJ6UmlWbTFTWS0tNDM5bnU5cThFSG0wcFZ5Z0JSb0xjUm9jNA?oc=5",
-   "src": "ニコニコニュース",
-   "auto": true,
-   "added": "2026-11-22T09:29+09:00",
-   "g": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBTdExfY3pqbWxqdVRTYnVkbmxEcFR3TG5OSWt6T3dLTlJybkt0R21fWDVETUQ3TDJuUnBGaEZCaVppSGFmbHpaRVFFRlFjeGNDeHlGTHNFc0hMWlgzci1oR0J4VGFfQnBIWFVj?oc=5"
-  },
-  {
-   "date": "2026-11-17",
-   "cat": "kaisha",
-   "title": "＊ＪＲ東海－JPMが投資判断を「Over」継続、目標株価4700円→4900円",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBESzMtRVEwSXJpNHdDSXE3ZnNSSU9sOVlqTzd1N2poOWQwWUNwUndZaG9GVkFvQjlyT1hXdTBsUzBYY3dwUjROYUkyZndNZUtJdnczSGp1WXBUVEU4dzBST0FxNnc2SXdQLWNGbC1IVQ?oc=5",
-   "src": "TradingView",
-   "auto": true,
-   "added": "2026-11-24T11:22+09:00",
-   "g": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBESzMtRVEwSXJpNHdDSXE3ZnNSSU9sOVlqTzd1N2poOWQwWUNwUndZaG9GVkFvQjlyT1hXdTBsUzBYY3dwUjROYUkyZndNZUtJdnczSGp1WXBUVEU4dzBST0FxNnc2SXdQLWNGbC1IVQ?oc=5"
-  },
-  {
-   "date": "2026-11-16",
-   "cat": "other",
-   "title": "静岡：焼津の魅力歩いて再発見 市、ＪＲ東海 「ふるさと住民」モデル事業 ：地域ニュース",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1fRVllcFhPWm5RRFVOV0xiUU5HZFFlYmdWMjJGdjRLck1NV01SdDJhS1VBMnZnYS1TQm5XRHIzSlBGdVR3Qjkxb2VuakY0UjFNY0tLMlJmTDhvZ3JtWkFaNVhudkdYeVhxMDFEMHFLc1JrX3h3?oc=5",
-   "src": "読売新聞",
-   "auto": true,
-   "added": "2026-11-16T07:59+09:00",
-   "g": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1fRVllcFhPWm5RRFVOV0xiUU5HZFFlYmdWMjJGdjRLck1NV01SdDJhS1VBMnZnYS1TQm5XRHIzSlBGdVR3Qjkxb2VuakY0UjFNY0tLMlJmTDhvZ3JtWkFaNVhudkdYeVhxMDFEMHFLc1JrX3h3?oc=5"
-  },
-  {
-   "date": "2026-11-16",
-   "cat": "zairai",
-   "title": "TOICA利用エリアが三重地区へ拡大！特急「南紀」でチケットレス乗車も 2027年春予定",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5fLWc5TmJ4MEd1WG9aY3FoenNBNWtIUGZ4REsyUEdlc1dIN092T2xzT3p1aDUxcGg1b0hfcFFCZVAyc1ZaN3RYWFVTQUZKQQ?oc=5",
-   "src": "レイルラボ",
-   "auto": true,
-   "added": "2026-11-16T07:59+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5fLWc5TmJ4MEd1WG9aY3FoenNBNWtIUGZ4REsyUEdlc1dIN092T2xzT3p1aDUxcGg1b0hfcFFCZVAyc1ZaN3RYWFVTQUZKQQ?oc=5"
-  },
-  {
-   "date": "2026-11-16",
-   "cat": "shinkansen",
-   "title": "東海道新幹線の新車両が２０２９年から 客乗せて初の自動運転",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5NUNZblIyeVNYSE5ENG1HS1dUUUR6OVdBTG1jLS1ubHBYbXJPRmlEX2QzZWRVRlBLaDNmR3dwbnhCOERtZnZCYnE3MkY0R2NMcVhPRkhJMmU3UHUycWdV?oc=5",
-   "src": "高知新聞",
-   "auto": true,
-   "added": "2026-11-16T07:59+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5NUNZblIyeVNYSE5ENG1HS1dUUUR6OVdBTG1jLS1ubHBYbXJPRmlEX2QzZWRVRlBLaDNmR3dwbnhCOERtZnZCYnE3MkY0R2NMcVhPRkhJMmU3UHUycWdV?oc=5"
-  },
-  {
-   "date": "2026-11-16",
-   "cat": "linear",
-   "title": "【現地レポ】リニア神奈川県駅の工事はここまで進んだ！地下30mのホーム階と巨大シールドマシンを公開",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9KZ1ZXcThQQkcwZGtKRXlvT1g3VGl5b0lwclpnX1l0QXpjdkVrX3hpeFd3eXM4dHphQkhZWHRtOGZxUlFmZ1ZMN1lVOThmdkNIN1pjNHZfMmdwXzBhUXc?oc=5",
-   "src": "ライブドアニュース",
-   "auto": true,
-   "added": "2026-11-16T07:59+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9KZ1ZXcThQQkcwZGtKRXlvT1g3VGl5b0lwclpnX1l0QXpjdkVrX3hpeFd3eXM4dHphQkhZWHRtOGZxUlFmZ1ZMN1lVOThmdkNIN1pjNHZfMmdwXzBhUXc?oc=5"
   },
   {
    "date": "2026-10-02",
