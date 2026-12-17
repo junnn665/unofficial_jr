@@ -533,7 +533,11 @@
    "note": "大鹿村側の約8.4km。2021年12月に小渋川〜釜沢の先進坑が貫通し、2022年4月から本坑を掘っている。2030年夏ごろ完了予定。",
    "src": "https://www.pref.nagano.lg.jp/linear-shin/kurashi/kotsu/linear/documents/20260622_jigyougaiyou.pdf",
    "status_date": "2026-10-24",
-   "latest": null
+   "latest": {
+    "date": "2026-12-13",
+    "title": "1日に約5メートル…リニア中央新幹線 長野工区 “南アルプストンネル”工事を公開",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9iOUg5cXNiSnNLd1V0bm5EcnJtOUQ2eE5SQnpUUXBNZGxzQVFKUjdwUF9jNi1Tc3N1S280cEwyUE0tMHhzS3l0NzVhU3ZUR3lmNS1SZDZfR0Zkbk5mVWc?oc=5"
+   }
   },
   {
    "name": "小渋川橋りょう",
@@ -1114,5 +1118,5 @@
    "latest": null
   }
  ],
- "checked": "2026-12-18T04:08+09:00"
+ "checked": "2026-12-18T07:54+09:00"
 }
