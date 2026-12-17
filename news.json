@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17T09:22+09:00",
- "checked": "2026-12-17T09:22+09:00",
+ "updated": "2026-12-17T15:18+09:00",
+ "checked": "2026-12-17T15:18+09:00",
  "items": [
   {
    "date": "2026-12-17",
@@ -88,6 +88,204 @@
    "src": "西日本新聞me",
    "auto": true,
    "added": "2026-12-17T09:22+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jNWpmUHBkNjV4aGR0ZFJoeG5DOFlEeVdUZlB3SXF0c1RRUlgzY0tVNl90cjFFODRibzVvSEZjcmJVX19JdWE4bU5QSmd3dzhmbTVMeHhB?oc=5"
+  },
+  {
+   "date": "2026-12-17",
+   "cat": "kaisha",
+   "title": "【社長会見】東海道新幹線は、資源循環をさらに推進します～東海道新幹線を支えてきた「ＬＣＸケーブル」の部材もリサイクル～",
+   "summary": "",
+   "url": "https://jr-central.co.jp/news/release/nws000001_00685.html",
+   "src": "JR東海",
+   "auto": true,
+   "added": "2026-12-17T15:18+09:00",
+   "g": "https://jr-central.co.jp/news/release/nws000001_00685.html"
+  },
+  {
+   "date": "2026-12-17",
+   "cat": "event",
+   "title": "JR東海と名鉄が名駅エリア3会場でクリスマスイベント たき火、生演奏も（みんなの経済新聞ネットワーク）",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB5VXlRaUptZnVMMUxqZVBacjdPcWxKME9XU21iMjhIdXY3UFpmYXB3dHhXU0V6Vl9BWVJQcklDaEhnTXBPVFQ4Zll2dnFGNEFyQ1RFUld1cWxZelJPNTVIN1p2MFgwTUFHVkpIdERCODFlZDZrR3JlX29hS2xqU2c?oc=5",
+   "src": "Yahoo!ニュース",
+   "auto": true,
+   "added": "2026-12-17T15:18+09:00",
+   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB5VXlRaUptZnVMMUxqZVBacjdPcWxKME9XU21iMjhIdXY3UFpmYXB3dHhXU0V6Vl9BWVJQcklDaEhnTXBPVFQ4Zll2dnFGNEFyQ1RFUld1cWxZelJPNTVIN1p2MFgwTUFHVkpIdERCODFlZDZrR3JlX29hS2xqU2c?oc=5"
+  },
+  {
+   "date": "2026-12-17",
+   "cat": "shinkansen",
+   "title": "新幹線の待ち時間を楽しく！東京駅にボーネルンド協業の無料「あそび場」が期間限定オープン JR東海が冬の子育て応援サービスを拡充",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOOWdJRmplRnRZU2tDSWtJQlMyWG5qSlppa1lDRjNxSnlJS2tlVWVya2g0NlRqeXA4anptU2l6RGt2djRwM285cFZObzBjNS1xTWdoTWZXQkdMNjJiMjhXMjhERkU5Y3o2Y2xrd2kyYmxWOUtmZGZJcjU5NXV2VGpGVFNSbWhocGc1dTgxU3lyMHNBeHpLbHdYRDhIamR3M2R4eDZqN3JUSUFjUGdGQkU5VzZabllId1hWQ2E1YTV0VGRENVJseURVY0xGeVVXV3JIT2N1QzE2RdIBhwFBVV95cUxOY1A1b1EwckFBTkl0dEVkWXVNRXQ1bEM4OTRQWFBONTB0Tk4xUGJKUXJrQjNsQUdYdnZ1UmRDNUNyalZFaS1GTjJCdXlHbXdMUW13RnZfdUlfay1lOGdIZ0F2dUdvMUY0MU9UOXd5M19GM29kVm1NRTFCZ2dUTXVDTGxjUFl0alE?oc=5",
+   "src": "ｄメニューニュース",
+   "auto": true,
+   "added": "2026-12-17T15:18+09:00",
+   "g": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOOWdJRmplRnRZU2tDSWtJQlMyWG5qSlppa1lDRjNxSnlJS2tlVWVya2g0NlRqeXA4anptU2l6RGt2djRwM285cFZObzBjNS1xTWdoTWZXQkdMNjJiMjhXMjhERkU5Y3o2Y2xrd2kyYmxWOUtmZGZJcjU5NXV2VGpGVFNSbWhocGc1dTgxU3lyMHNBeHpLbHdYRDhIamR3M2R4eDZqN3JUSUFjUGdGQkU5VzZabllId1hWQ2E1YTV0VGRENVJseURVY0xGeVVXV3JIT2N1QzE2RdIBhwFBVV95cUxOY1A1b1EwckFBTkl0dEVkWXVNRXQ1bEM4OTRQWFBONTB0Tk4xUGJKUXJrQjNsQUdYdnZ1UmRDNUNyalZFaS1GTjJCdXlHbXdMUW13RnZfdUlfay1lOGdIZ0F2dUdvMUY0MU9UOXd5M19GM29kVm1NRTFCZ2dUTXVDTGxjUFl0alE?oc=5"
+  },
+  {
+   "date": "2026-12-17",
+   "cat": "event",
+   "title": "JR東海と名鉄が名駅エリア3会場でクリスマスイベント たき火、生演奏も｜名駅経済新聞",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1LTEtWME55bjlRYUNXVDVhRzVheDVCTDE4dHY4WWFBN1lIRjV4QUNWSXE3TVhSdW9ydW9Z?oc=5",
+   "src": "Howl.Link",
+   "auto": true,
+   "added": "2026-12-17T15:18+09:00",
+   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB5VXlRaUptZnVMMUxqZVBacjdPcWxKME9XU21iMjhIdXY3UFpmYXB3dHhXU0V6Vl9BWVJQcklDaEhnTXBPVFQ4Zll2dnFGNEFyQ1RFUld1cWxZelJPNTVIN1p2MFgwTUFHVkpIdERCODFlZDZrR3JlX29hS2xqU2c?oc=5"
+  },
+  {
+   "date": "2026-12-17",
+   "cat": "kaisha",
+   "title": "事業の拡大に伴い、従来以上に迅速かつ精緻な経営管理が求められたＪＲ東海不動産、業績予測の更新を年2回から毎月に変え、業績変動の兆候をより早く把握できる体制を実現。「Diggle」導入事例インタビュー記事を公開",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9HeDdCZkNlUE9ud1pRbUR2TDlobXNGdGRPRlItc3pZSU53WWFKWVltSzQxRWpnVU5hdXJWOElOVGFJLVlsTjRR?oc=5",
+   "src": "Newscast.jp",
+   "auto": true,
+   "added": "2026-12-17T15:18+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9HeDdCZkNlUE9ud1pRbUR2TDlobXNGdGRPRlItc3pZSU53WWFKWVltSzQxRWpnVU5hdXJWOElOVGFJLVlsTjRR?oc=5"
+  },
+  {
+   "date": "2026-12-17",
+   "cat": "other",
+   "title": "「みせるモバイル定期券」はなぜ自動精算に対応しない？ モバイルSuicaの新サービスにまつわる疑問をJR東日本に聞いてみた（1/2 ページ） - ITmedia Mobile",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1rdzcydzhSZUtudzV4R3RwNGhiLURJWGJ4cFAxZkRoU2JMRmhENzViMEQ4eXQySURqeDQ5UVJTNU9NVlY3eWc4XzQxLUZyY3R1ZnJ2Y3dEM3ZJZWJlZTlMU2l0MFVGQ09KSU80XzFMY9IBaEFVX3lxTE0yRjAtTGQxMDFpUDhodHVOdG4wM3BEUHZTbmlUUGdnc3l0YTNMRElvU1lfaDJSbnk4aGNXRTJybFktVXV3aWpobjRiRTItY2NWdmFpQWpNaFVKNnFLOUU5RkNHZTBBSGt2?oc=5",
+   "src": "ITmedia",
+   "auto": true,
+   "added": "2026-12-17T15:18+09:00",
+   "g": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1rdzcydzhSZUtudzV4R3RwNGhiLURJWGJ4cFAxZkRoU2JMRmhENzViMEQ4eXQySURqeDQ5UVJTNU9NVlY3eWc4XzQxLUZyY3R1ZnJ2Y3dEM3ZJZWJlZTlMU2l0MFVGQ09KSU80XzFMY9IBaEFVX3lxTE0yRjAtTGQxMDFpUDhodHVOdG4wM3BEUHZTbmlUUGdnc3l0YTNMRElvU1lfaDJSbnk4aGNXRTJybFktVXV3aWpobjRiRTItY2NWdmFpQWpNaFVKNnFLOUU5RkNHZTBBSGt2?oc=5"
+  },
+  {
+   "date": "2026-12-17",
+   "cat": "shinkansen",
+   "title": "新幹線の待ち時間を楽しく 東京駅に無料の「あそび場」が登場（日テレNEWS NNN）",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1FSk9VSnR3VzdwdDktLXJzRDg4MjJvMDVYQWh5dEdIYnBIRDIxQ3ZtRlloeWhuU3Zpc3FqdmZsNmlWNUl5NTNRRS1PaHFMVk1Kc2dnUEJveXhrTVRJMXlOZFQxekFrWkVDTlRWbHFkMUZUSlJvSV9DUmRSenF0UU0?oc=5",
+   "src": "Yahoo!ニュース",
+   "auto": true,
+   "added": "2026-12-17T15:18+09:00",
+   "g": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOOWdJRmplRnRZU2tDSWtJQlMyWG5qSlppa1lDRjNxSnlJS2tlVWVya2g0NlRqeXA4anptU2l6RGt2djRwM285cFZObzBjNS1xTWdoTWZXQkdMNjJiMjhXMjhERkU5Y3o2Y2xrd2kyYmxWOUtmZGZJcjU5NXV2VGpGVFNSbWhocGc1dTgxU3lyMHNBeHpLbHdYRDhIamR3M2R4eDZqN3JUSUFjUGdGQkU5VzZabllId1hWQ2E1YTV0VGRENVJseURVY0xGeVVXV3JIT2N1QzE2RdIBhwFBVV95cUxOY1A1b1EwckFBTkl0dEVkWXVNRXQ1bEM4OTRQWFBONTB0Tk4xUGJKUXJrQjNsQUdYdnZ1UmRDNUNyalZFaS1GTjJCdXlHbXdMUW13RnZfdUlfay1lOGdIZ0F2dUdvMUY0MU9UOXd5M19GM29kVm1NRTFCZ2dUTXVDTGxjUFl0alE?oc=5"
+  },
+  {
+   "date": "2026-12-17",
+   "cat": "shinkansen",
+   "title": "新幹線の待ち時間を楽しく！東京駅にボーネルンド協業の無料「あそび場」が期間限定オープン",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBGdEsxSHV3QW5EbXZyWlNaOUNuaExQbVE2clBjNi1RYXczY2d0ZnlRUjc0X2R1UVFyQWRTbVlJRUVxWk1wbFlLUEZleWFORG9Uc0tqdnU0bDhoSjlSNU5uV2VEZ2VKZHZP?oc=5",
+   "src": "ニコニコニュース",
+   "auto": true,
+   "added": "2026-12-17T15:18+09:00",
+   "g": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOOWdJRmplRnRZU2tDSWtJQlMyWG5qSlppa1lDRjNxSnlJS2tlVWVya2g0NlRqeXA4anptU2l6RGt2djRwM285cFZObzBjNS1xTWdoTWZXQkdMNjJiMjhXMjhERkU5Y3o2Y2xrd2kyYmxWOUtmZGZJcjU5NXV2VGpGVFNSbWhocGc1dTgxU3lyMHNBeHpLbHdYRDhIamR3M2R4eDZqN3JUSUFjUGdGQkU5VzZabllId1hWQ2E1YTV0VGRENVJseURVY0xGeVVXV3JIT2N1QzE2RdIBhwFBVV95cUxOY1A1b1EwckFBTkl0dEVkWXVNRXQ1bEM4OTRQWFBONTB0Tk4xUGJKUXJrQjNsQUdYdnZ1UmRDNUNyalZFaS1GTjJCdXlHbXdMUW13RnZfdUlfay1lOGdIZ0F2dUdvMUY0MU9UOXd5M19GM29kVm1NRTFCZ2dUTXVDTGxjUFl0alE?oc=5"
+  },
+  {
+   "date": "2026-12-17",
+   "cat": "shinkansen",
+   "title": "『アド街』元日は東海道新幹線を3時間45分大特集！石田ひかり、みちょぱ、なにわ男子・大西流星らが魅力を語る",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBXNnhrcVh0cnRqeDRjOWhsZG9XNWNIajlOYTJVTk5VbWNxby1hRjk3a2RQTW9jemJRa2d4Q3piNlc1Y2pvMktFSXNLWQ?oc=5",
+   "src": "エンタのおはなし",
+   "auto": true,
+   "added": "2026-12-17T15:18+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBXNnhrcVh0cnRqeDRjOWhsZG9XNWNIajlOYTJVTk5VbWNxby1hRjk3a2RQTW9jemJRa2d4Q3piNlc1Y2pvMktFSXNLWQ?oc=5"
+  },
+  {
+   "date": "2026-12-17",
+   "cat": "unko",
+   "title": "山陽新幹線、新下関駅の架線に支障物…厚狭駅～小倉駅間で運転見合わせ 12月17日午後0時40分、JR西日本発表",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ybzJFMjZXWllfRnRsVUZvTDRaWEdIWExRd2dGeUFDdDZMQVQ5TkQtdnozLVp4UlE2c0JVQndXOFZhRGJWLTlreVBScHcyQk5EQUZpMGJSemtKUTBWM2c?oc=5",
+   "src": "福井新聞社",
+   "auto": true,
+   "added": "2026-12-17T15:18+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ybzJFMjZXWllfRnRsVUZvTDRaWEdIWExRd2dGeUFDdDZMQVQ5TkQtdnozLVp4UlE2c0JVQndXOFZhRGJWLTlreVBScHcyQk5EQUZpMGJSemtKUTBWM2c?oc=5"
+  },
+  {
+   "date": "2026-12-17",
+   "cat": "linear",
+   "title": "リニア中央新幹線の山梨県内における工事状況を紹介。",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE03NXBfRjNVOHBOR3ljQjhaMWRUSDdnZjNLNXE3OVV6Yk9fZTdCWS1Wc1U0R2dYX0liS3dBWXFvMmx3YzhQWEt1Tl96RQ?oc=5",
+   "src": "TVer",
+   "auto": true,
+   "added": "2026-12-17T15:18+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE03NXBfRjNVOHBOR3ljQjhaMWRUSDdnZjNLNXE3OVV6Yk9fZTdCWS1Wc1U0R2dYX0liS3dBWXFvMmx3YzhQWEt1Tl96RQ?oc=5"
+  },
+  {
+   "date": "2026-12-17",
+   "cat": "linear",
+   "title": "川勝平太氏は「凄まじかった」水嶋智氏が明かす静岡リニア交渉の舞台裏 (2026年12月17日掲載)",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBfcktVMmIwanBPV3QzbmVpaE1VMlcySkh5eUlHdmhTS2ZvRTdJV0tkRUhyckpMZ19xSXBfXy1SVTRVMzlaNG5LRFVCMElCWUl5bmFKYU9rSllWcVFKdkE?oc=5",
+   "src": "ライブドアニュース",
+   "auto": true,
+   "added": "2026-12-17T15:18+09:00",
+   "g": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9GVnkxRjNGV1E1c25uT200WFFHUFpDdGN1Vl9uRkJaeGNvVHp4VFJZd3p1d2FjT214VVdDM2duRzJwOGx4N2p5T2NGVGs1Y0dQOVl4Z3hIOG9PYnlZQmdaMFNWb2xYMDU4Z295U0JzRHRveGc?oc=5"
+  },
+  {
+   "date": "2026-12-17",
+   "cat": "linear",
+   "title": "リニア工事に不可欠な｢唯一の道路｣が長期不通に…マスコミの｢2040年代開業説｣を打ち砕く静岡工区の現在地 (3ページ目)",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9RekdjN2xOS0xjRk9zeXJoSWtGc2NucjJCSWYtSmdhQ09sa0p3MlNMblJ2Q2tfcVlXV0NlS0NjS1RhaUVuVGlzd2xaclFpNEx4TTJJSEZkUzY?oc=5",
+   "src": "PRESIDENT Online（プレジデントオンライン）",
+   "auto": true,
+   "added": "2026-12-17T15:18+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1QUU1ZV3ZnUFNCUC0yU2o0UHFBdFN1c096VVMzVkNxSXZfaXpJcS1qLWlUT3FQaU9EQ0Y3UjVURHhvNEpDSHBZQjZNUm12YmhseXJtbGVqd2U?oc=5"
+  },
+  {
+   "date": "2026-12-17",
+   "cat": "other",
+   "title": "ＪＲ東海不動産が経営管理基盤「Diggle」の導入事例インタビュー記事を公開した",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9QU3RfVmZKd0h0cDV4X29EbkVUeHJXbTBINzZRSk1qMEd0VVd4OEdrdVhCYlpTZmFnRUZqMFN6M0lQYWNxY25qdTZINDJ3QlYzdVRZTmhOMXpNOFAySzVTd0t3?oc=5",
+   "src": "ライブドアニュース",
+   "auto": true,
+   "added": "2026-12-17T15:18+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9HeDdCZkNlUE9ud1pRbUR2TDlobXNGdGRPRlItc3pZSU53WWFKWVltSzQxRWpnVU5hdXJWOElOVGFJLVlsTjRR?oc=5"
+  },
+  {
+   "date": "2026-12-17",
+   "cat": "event",
+   "title": "JR東海 身延線 団体列車・ツアー ニュース・話題",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9kR1lUUTZzMzhVeUVDel9GdVItdDA2VTQtNVFKeTVDUjhOZ21idGxKZnhZWllUN3RaaTBOX2hWRDg3RTVjRnBtUFIwdXRScmM?oc=5",
+   "src": "レイルラボ",
+   "auto": true,
+   "added": "2026-12-17T15:18+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9kR1lUUTZzMzhVeUVDel9GdVItdDA2VTQtNVFKeTVDUjhOZ21idGxKZnhZWllUN3RaaTBOX2hWRDg3RTVjRnBtUFIwdXRScmM?oc=5"
+  },
+  {
+   "date": "2026-12-17",
+   "cat": "other",
+   "title": "2027年1月14日〜17日 ありがとう500系＆ドクターイエロー～あの日のワクワク、もう一度。～ 」を「LUCUAホール」で開催",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9wVk1OZXBJRjNBbk9xN2hiMVdpVnR6Wi1mWXNmRDJlWGptcmoyWnh6QXRxLWt1Mk5MZGY1RDB4T3lJMUwwMk8tQkZYTDBCLTFLVGtfc0JCQlg?oc=5",
+   "src": "鉄道ファン・railf.jp",
+   "auto": true,
+   "added": "2026-12-17T15:18+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9wVk1OZXBJRjNBbk9xN2hiMVdpVnR6Wi1mWXNmRDJlWGptcmoyWnh6QXRxLWt1Mk5MZGY1RDB4T3lJMUwwMk8tQkZYTDBCLTFLVGtfc0JCQlg?oc=5"
+  },
+  {
+   "date": "2026-12-17",
+   "cat": "other",
+   "title": "500系の原寸大アートがルクア大阪に登場！「ありがとう500系＆ドクターイエロー～あの日のワクワク、もう一度。～」を開催！",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE14UWJ0c183dERjcDBDbzlXS09HcC1JX245ZktDNVNEUmRXYmMyemhlTWlKSVRIQnQ3bXhUdGFnd1hXQ3dxdmtublBHT2hsOERURm5feXFXLUZCWVZ2cWx0VkFhV2tMZTFoTVNobHJ4OENwS1lWWmlCY2s3QQ?oc=5",
+   "src": "産経ニュース",
+   "auto": true,
+   "added": "2026-12-17T15:18+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9wVk1OZXBJRjNBbk9xN2hiMVdpVnR6Wi1mWXNmRDJlWGptcmoyWnh6QXRxLWt1Mk5MZGY1RDB4T3lJMUwwMk8tQkZYTDBCLTFLVGtfc0JCQlg?oc=5"
+  },
+  {
+   "date": "2026-12-17",
+   "cat": "event",
+   "title": "［福岡県］ドクターイエローと500系 引退記念企画 23日から 那珂川市の「ナカイチ」",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBZNjhpU1hrZkdfRzlXdW9nRmNhZzJ2WkR4RDg4UVk3ZG53Zjc1cU1RcmllVjVnaXNtMXM1U3VwRThrbHpQMVlxeDlRNA?oc=5",
+   "src": "47NEWS",
+   "auto": true,
+   "added": "2026-12-17T15:18+09:00",
    "g": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jNWpmUHBkNjV4aGR0ZFJoeG5DOFlEeVdUZlB3SXF0c1RRUlgzY0tVNl90cjFFODRibzVvSEZjcmJVX19JdWE4bU5QSmd3dzhmbTVMeHhB?oc=5"
   },
   {
@@ -661,6 +859,39 @@
    "auto": true,
    "added": "2026-12-17T09:22+09:00",
    "g": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBvYk9pTUxJdk5wSEozOUVPYUV4YnFhYW56Q2JFQ21fSl9PWGFSaHFZdkk1aUIxZW5WMk1tT1dPdTl5cGpsTXhEVmdnTl8?oc=5"
+  },
+  {
+   "date": "2026-12-16",
+   "cat": "linear",
+   "title": "リニア中央新幹線・品川～名古屋間の開業時期 JR東海が年内提示を断念",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE50VHM2V3V1SGNFX092bmhXaFlwQUd1ZGJERVUzSE1IXzRMNFN6VUNha0xCWlRXUE8tUFVkZ25IM1ZGdW9TMWxONWJldTBkQWEzdkxLQUg4X1ViME5XSTVBRlRxVzFlTHZMTXFCLThGN0o?oc=5",
+   "src": "locipo.jp",
+   "auto": true,
+   "added": "2026-12-17T15:18+09:00",
+   "g": "https://news.google.com/rss/articles/CBMicEFVX3lxTE50VHM2V3V1SGNFX092bmhXaFlwQUd1ZGJERVUzSE1IXzRMNFN6VUNha0xCWlRXUE8tUFVkZ25IM1ZGdW9TMWxONWJldTBkQWEzdkxLQUg4X1ViME5XSTVBRlRxVzFlTHZMTXFCLThGN0o?oc=5"
+  },
+  {
+   "date": "2026-12-16",
+   "cat": "zairai",
+   "title": "JR東海 飯田線(天竜峡～岡谷) 鉄道ニュース・話題 3/3ページ",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1TWHRPMTlySUZmZ3pCVW1MalZJbVNLaXg2TzA0WlhxSFA5cFkzblF0dDlBY1Zla0hvbVdQQk5ScEd3MnJ3VUVIaDc0bE0tdEdpZU5FM3RrbkM0UQ?oc=5",
+   "src": "レイルラボ",
+   "auto": true,
+   "added": "2026-12-17T15:18+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1TWHRPMTlySUZmZ3pCVW1MalZJbVNLaXg2TzA0WlhxSFA5cFkzblF0dDlBY1Zla0hvbVdQQk5ScEd3MnJ3VUVIaDc0bE0tdEdpZU5FM3RrbkM0UQ?oc=5"
+  },
+  {
+   "date": "2026-12-16",
+   "cat": "event",
+   "title": "ファミリア×ドクターイエローのコラボが実現！車掌のファミちゃんが可愛すぎる。いつからどこで買える？",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBMcHl4aEdwSVBNNFhOYTkzYVNXOXlacHNVVHVjYUVBUHNlZEtPcDBsakZvVVJfR2tWeDF3UkpXS1Z6R1gtTmU1Z1N6M0lsbE0wdm8xb2gzZW1MWHl3TnotamRXWkoyNHZ0T2Z5X2VaVEt2bUVPUWcyVQ?oc=5",
+   "src": "ハフポスト",
+   "auto": true,
+   "added": "2026-12-17T15:18+09:00",
+   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9DMkoyYjJCNWRXMWJXN1JMdUU4emJIZlJHcEtPVzdfMzdXWUhoc0I0ODR1SDBkMWpJd0NTY0ZrWVBCclI1RDR6OFRkaWdvR0dLMW1JZkJ1dzA0QW9jVG1BbFFlSTZoZXltbWo2bjA1OXhLUkRRU0JSWG50ZjU4X1U?oc=5"
   },
   {
    "date": "2026-12-15",
@@ -14828,7 +15059,7 @@
    "src": "沖縄タイムス社",
    "auto": true,
    "added": "2026-11-19T07:09+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9iREFqUVd1WFNIbEhWeDByUTMtbnQxQ0twYjNLUDlrQlZsNVFJQjZQWU8zX0FpbFFNeHIwZF9EMzN1Y1JFbXY3OEUxdw?oc=5"
+   "g": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aZ0FUY0lkZGJ4eDBuR18tWnozS2hINXVtLU5oaFpvRXVrekFSQlk2MEIwelNiM2xFaGQwVkc0ajBKV25yOF96QkxHLWlYYnRZbGlFcw?oc=5"
   },
   {
    "date": "2026-11-19",
@@ -14894,7 +15125,7 @@
    "src": "琉球新報デジタル",
    "auto": true,
    "added": "2026-11-19T07:09+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9iREFqUVd1WFNIbEhWeDByUTMtbnQxQ0twYjNLUDlrQlZsNVFJQjZQWU8zX0FpbFFNeHIwZF9EMzN1Y1JFbXY3OEUxdw?oc=5"
+   "g": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5PYXo0YnB6V2RrVlJMRHVJX1R6ZkxPb2tLenRRdWJGZ2hoNWtnYjhtQ1B0eE1SWDFsOVRQR3BueXpvd2g1bDk5blAxV2tnQ2xvSjdlOVJzN2hZMTlfRnByd2ZB?oc=5"
   },
   {
    "date": "2026-11-19",
@@ -15103,7 +15334,7 @@
    "src": "Yahoo!ニュース",
    "auto": true,
    "added": "2026-11-19T22:33+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9iREFqUVd1WFNIbEhWeDByUTMtbnQxQ0twYjNLUDlrQlZsNVFJQjZQWU8zX0FpbFFNeHIwZF9EMzN1Y1JFbXY3OEUxdw?oc=5"
+   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9HbURRMVFpbEM4cExDZGJCRldMT1VqcmRoaG42T0dKWVlObEFZMkRqXzA3amVKX2lwcHdMb2NKWkF4cGZrbHItNTdhZ05Xa1FQd2syYUNSa0pEMlVZTFZsQlRzcF9Bcmd3NS1EWnZQVkRiUmh0dFFxcC02SFZaYVU?oc=5"
   },
   {
    "date": "2026-11-19",
@@ -15279,7 +15510,7 @@
    "src": "au Webポータル",
    "auto": true,
    "added": "2026-11-19T22:33+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9iREFqUVd1WFNIbEhWeDByUTMtbnQxQ0twYjNLUDlrQlZsNVFJQjZQWU8zX0FpbFFNeHIwZF9EMzN1Y1JFbXY3OEUxdw?oc=5"
+   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9HbURRMVFpbEM4cExDZGJCRldMT1VqcmRoaG42T0dKWVlObEFZMkRqXzA3amVKX2lwcHdMb2NKWkF4cGZrbHItNTdhZ05Xa1FQd2syYUNSa0pEMlVZTFZsQlRzcF9Bcmd3NS1EWnZQVkRiUmh0dFFxcC02SFZaYVU?oc=5"
   },
   {
    "date": "2026-11-19",
@@ -16267,237 +16498,6 @@
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1rN2d1OTRaNlFEQ0wzYjRoLUQxaVA4bHNPSGRqVWxiWW83NkxjN0dxQzN6dGdSNkFXd3l5eVRxazN6WFA0T0dBcVRRS3dDQnlseGMwZFFpTDFUQQ?oc=5",
    "src": "TBS NEWS DIG",
-   "auto": true,
-   "added": "2026-11-18T23:18+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aZ0FUY0lkZGJ4eDBuR18tWnozS2hINXVtLU5oaFpvRXVrekFSQlk2MEIwelNiM2xFaGQwVkc0ajBKV25yOF96QkxHLWlYYnRZbGlFcw?oc=5"
-  },
-  {
-   "date": "2026-11-18",
-   "cat": "linear",
-   "title": "リニア開業時期、年内公表を断念 JR東海・大成建設の営業停止が影落とす",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE52YWk0b2FudEFvMnRvRWlxQnhrNUpSOVNTcm1iOGxseUlkVEdZS1BVSVdiN1BWUHlqWk5wdXB3SWFIbm9yY2d5Qk85Mzk4UGxTMmphcW5ZOTRJVFRGbHFCb29CeE1fOC1PbkwzcEQzam95bExs?oc=5",
-   "src": "BigGo ファイナンス",
-   "auto": true,
-   "added": "2026-11-18T23:18+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aZ0FUY0lkZGJ4eDBuR18tWnozS2hINXVtLU5oaFpvRXVrekFSQlk2MEIwelNiM2xFaGQwVkc0ajBKV25yOF96QkxHLWlYYnRZbGlFcw?oc=5"
-  },
-  {
-   "date": "2026-11-18",
-   "cat": "kaisha",
-   "title": "JR東海社長、リニア開業見通し「年内公表難しい」＝工事費などの精査で時間(時事通信)",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOFRtaWo0UWQzVWlMb2g5VEVQZlNsMnJkeE93dG9qeTdSRTJTcjRTYTZhVEZJdzZGSjY4NWsxcEkwOG93N0J4RDNYV0FaMlNFcDk0VE15OFIzLWZDdGh6ckRiVWJXOUR3blItaVZMUmxaZlZzMWR3Q19ESnI0dzlKb1BObTdvTmc?oc=5",
-   "src": "Yahoo!ファイナンス",
-   "auto": true,
-   "added": "2026-11-18T23:18+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE44MXZCMklBbkQwVnp2UTRCVkhwX0tnVndQZXpVRFdodm5SZ2Y1aUhhVlh6UDZPTU4xZkVoUm04UFZ4SjlJM2VzT3FwQW41SDN3aU9PVjZXaWVfTk56Z0hrczhVOA?oc=5"
-  },
-  {
-   "date": "2026-11-18",
-   "cat": "linear",
-   "title": "「調整に時間を要することが判明…」リニア中央新幹線・品川〜名古屋の開業時期、JR東海が2026年内の公表見送り表明…長野県の阿部知事「開業時期の見通しが示されないことは、誠に遺憾」（ＳＢＣ信越放送）",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE43MFVOWGl3aWFZNWFPSGtXR3BGaURub0Rrc0JKaVBKNm94cUEzeEFwRkZfLTQzXzBCdE0zYmFLdGM0MkdGVVJ3bl9jWW9DeW5CMWE0b2FtUHJQT29MSzZfYmZiVGYxR0YtUXQ4bVF2RmUzTkROeFpJbFNiN3p0eEk?oc=5",
-   "src": "Yahoo!ニュース",
-   "auto": true,
-   "added": "2026-11-18T23:18+09:00",
-   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HRjg4UjVRc09md1lnLTFQZzg5TVZqYS13eWFBZVhqd1NNWGRpdjdPVEZZOS1Vd0szd3lNalRSaDYxUFBYZDVUVVMtVXYzRkZVYUR2ZTBWc2FMdUVtUDNQQy1sU3h0MGtZX3V5TmxzQkJCY0pUN0J5QXVYSlFFRHc?oc=5"
-  },
-  {
-   "date": "2026-11-18",
-   "cat": "kaisha",
-   "title": "【リニア】「年内にまとめることが難しい」品川・名古屋間の開業時期について2026年内の公表を断念 丹羽社長が会見で発表 精査を進め「できるだけ早い時期に公表したい」=JR東海（静岡放送（SBS））",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1VMlNhU1RCR1hybzNoUEp1UzZlanJZZDBndkdpV3FFWkxoUHM4NUo3RG5sV2UwSk05ME5IMkNNXzZaLXpzdlNsa2R2ZmZCSEVEX1RRQlp2MTgzRGh2UXZzQWdKQnhRZVhEMnRjeTl2eC1TQ1BvZ04xNFB0S3Fid0k?oc=5",
-   "src": "Yahoo!ニュース",
-   "auto": true,
-   "added": "2026-11-18T23:18+09:00",
-   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HRjg4UjVRc09md1lnLTFQZzg5TVZqYS13eWFBZVhqd1NNWGRpdjdPVEZZOS1Vd0szd3lNalRSaDYxUFBYZDVUVVMtVXYzRkZVYUR2ZTBWc2FMdUVtUDNQQy1sU3h0MGtZX3V5TmxzQkJCY0pUN0J5QXVYSlFFRHc?oc=5"
-  },
-  {
-   "date": "2026-11-18",
-   "cat": "kaisha",
-   "title": "【速報】JR東海社長「思いのほか時間を要している」 リニア開業時期 年内の公表断念 工事請け負う大成建設が営業停止処分 静岡工区の着工は来春以降に（CBCテレビ）",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBORmt1Y3RJSlo4T1VFYUVJOTRIWE9BcVNxWkZjRlRxbndLbDZpMHB2dTNuSVNINGlOcXNkWm9xdXZGSTBjbXZhWmZsTzVlRFNEV3hJbFFqeEFrX0phWFR3dmZ1a1pIcWlVTmpwVktkOFd3MGJtRFlwZFNjaU0zOVE?oc=5",
-   "src": "Yahoo!ニュース",
-   "auto": true,
-   "added": "2026-11-18T23:18+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aZ0FUY0lkZGJ4eDBuR18tWnozS2hINXVtLU5oaFpvRXVrekFSQlk2MEIwelNiM2xFaGQwVkc0ajBKV25yOF96QkxHLWlYYnRZbGlFcw?oc=5"
-  },
-  {
-   "date": "2026-11-18",
-   "cat": "linear",
-   "title": "【公表断念】リニア中央新幹線 年内の開業時期の公表を断念 JR東海「できるだけ早期にお知らせしたい」 （UTYテレビ山梨）",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSlFJS2RGRVpyRi03UXJMc1VFa1ZaSjRfdmdIS19aaTc4YjF6MlRYU3FjWHJmSzJ1WUNXOVZQdXdvRWQ3cVhrUUs5MzA5UDVHdDZKc2dvNHU2cjVQemJpUmJDRkxTemRqNTBVN29oTmpBNzdqYWJ4TWxpbU1mczhFS09HZzBCZm5XMWwzYVlB?oc=5",
-   "src": "Yahoo!ニュース",
-   "auto": true,
-   "added": "2026-11-18T23:18+09:00",
-   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HRjg4UjVRc09md1lnLTFQZzg5TVZqYS13eWFBZVhqd1NNWGRpdjdPVEZZOS1Vd0szd3lNalRSaDYxUFBYZDVUVVMtVXYzRkZVYUR2ZTBWc2FMdUVtUDNQQy1sU3h0MGtZX3V5TmxzQkJCY0pUN0J5QXVYSlFFRHc?oc=5"
-  },
-  {
-   "date": "2026-11-18",
-   "cat": "kaisha",
-   "title": "リニア開業時期の年内公表断念 JR東海の丹羽社長 「全工区精査で時間要する」：ニュース",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBZY0tZM1hoOXZnVXdEa1pXYldmM0I3eWJBOEs5NHBxWm53NDRoaU5tVERxdWR6OWFSMWZXVzNPa2hvc2w3VWN6RlI5Yl96MkMza3l6aUNKalRCRk1ING9N?oc=5",
-   "src": "中日BIZナビ",
-   "auto": true,
-   "added": "2026-11-18T23:18+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aZ0FUY0lkZGJ4eDBuR18tWnozS2hINXVtLU5oaFpvRXVrekFSQlk2MEIwelNiM2xFaGQwVkc0ajBKV25yOF96QkxHLWlYYnRZbGlFcw?oc=5"
-  },
-  {
-   "date": "2026-11-18",
-   "cat": "kaisha",
-   "title": "【リニア】｢品川･名古屋｣開業時期についてJR東海が“年内公表”断念…社長｢工事精査に思いのほか時間要す｣静岡工区も見通し立たず（2026年11月18日掲載）｜Daiichi-TV NEWS NNN",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZ29xV3E5MFFkcERUTWE0N0ZtSUVsdnhOS2R4blRNYTVnZUZyUG1ySTJtYUYxMy0yYXRDQ3hQOTNaazVEU0ExU09WSUVnRmxnZzRQcWhGYkhJTzVEbmNGU3AzQ09JWmc0b2VBRmdlN2UzTUJFMGh0bGNIQ2FZWlZweGR5NFVUNDQ?oc=5",
-   "src": "日テレNEWS NNN",
-   "auto": true,
-   "added": "2026-11-18T23:18+09:00",
-   "g": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZ29xV3E5MFFkcERUTWE0N0ZtSUVsdnhOS2R4blRNYTVnZUZyUG1ySTJtYUYxMy0yYXRDQ3hQOTNaazVEU0ExU09WSUVnRmxnZzRQcWhGYkhJTzVEbmNGU3AzQ09JWmc0b2VBRmdlN2UzTUJFMGh0bGNIQ2FZWlZweGR5NFVUNDQ?oc=5"
-  },
-  {
-   "date": "2026-11-18",
-   "cat": "kaisha",
-   "title": "リニア開業時期の公表は?工事費は? JR東海社長会見【会見全文】：記者会見録",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5yel9UbmJzSURJV2pQbklDV1JGdWJTakRoa3dHUmhVZzg4dEV5QnBVazNhT2VWMW1jelBzTzJCd1U1TTRQLTJJM202cU93ZHI4dWJiS05RWVZDSFhnVEZr?oc=5",
-   "src": "中日BIZナビ",
-   "auto": true,
-   "added": "2026-11-18T23:18+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5yel9UbmJzSURJV2pQbklDV1JGdWJTakRoa3dHUmhVZzg4dEV5QnBVazNhT2VWMW1jelBzTzJCd1U1TTRQLTJJM202cU93ZHI4dWJiS05RWVZDSFhnVEZr?oc=5"
-  },
-  {
-   "date": "2026-11-18",
-   "cat": "linear",
-   "title": "リニア開業時期 専門家は｢20年先｣と算出 思うように工事が進んでいない工区も… JR東海が年内公表を断念",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9NVGVpQVpSZEVuVlRvbUh6emNGeGFOYUo4cEhBczFwcmJ3b3h5TG1EYm1hem9HRlpabDJMaE5oNVhfMWE2ZlFsaDd1ZThRZXhBVFRScm9mclBBQQ?oc=5",
-   "src": "TBS NEWS DIG",
-   "auto": true,
-   "added": "2026-11-18T23:18+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aZ0FUY0lkZGJ4eDBuR18tWnozS2hINXVtLU5oaFpvRXVrekFSQlk2MEIwelNiM2xFaGQwVkc0ajBKV25yOF96QkxHLWlYYnRZbGlFcw?oc=5"
-  },
-  {
-   "date": "2026-11-18",
-   "cat": "kaisha",
-   "title": "リニア開業時期の公表断念「工事費精査に時間」 JR東海社長の一問一答",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HU2hxZVRCUXVoUjJ6aUs2QkR6WXZCcEdrWk50dzM0VTFPZkNLSWZTRDZWc2YwTWdjNmYyc25nMmNVZ0JHbkJYekh4VDdZdHpnQ3ZFRkc2T3VvNjRwQUlXcmxjX2NHVGdDTml0Nw?oc=5",
-   "src": "日本経済新聞",
-   "auto": true,
-   "added": "2026-11-18T23:18+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aZ0FUY0lkZGJ4eDBuR18tWnozS2hINXVtLU5oaFpvRXVrekFSQlk2MEIwelNiM2xFaGQwVkc0ajBKV25yOF96QkxHLWlYYnRZbGlFcw?oc=5"
-  },
-  {
-   "date": "2026-11-18",
-   "cat": "zairai",
-   "title": "JR東海の「ローカル線特急」を大改造！ 山間部を抜ける2路線で“特別列車”運行へ",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0xS01aczNrVll4SXdWUkJySHhHU3luWUdTaVRZOE91cnpiN3hMNml0VE93dHJheklGNVl4SVdyU1lBQUtHSHBCSkhB?oc=5",
-   "src": "乗りものニュース",
-   "auto": true,
-   "added": "2026-11-18T23:18+09:00",
-   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBvdmlyR01TSTBVR0FyTzhCNWxOeWVGRHl1QlRSaENkNWZfRmsyMUxQT0w3MndnTnZGUGVHZVFPbGpQVXBrcWYzQk5rMnVralFGcjI3bUhQczVuNDlwcWlET0FpTDRhSGE4U0sxVk5aS2RpZTJkQkQtVFBfRzJfLVE?oc=5"
-  },
-  {
-   "date": "2026-11-18",
-   "cat": "linear",
-   "title": "【公表断念】リニア中央新幹線 年内の開業時期の公表を断念 JR東海「できるだけ早期にお知らせしたい」",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9PeWpwVW9MelZ5YzhwY0NGNy0tZWZ6MVpER2VUVTlGT3hTZkV2MXNZeEpUMDhrWGs2SkJFVDV2OUNJUTZTNGY4dl9DUlFCdFFFcTNLZTJJaFBpS3lfYzNKRkdvZWo?oc=5",
-   "src": "TBS NEWS DIG",
-   "auto": true,
-   "added": "2026-11-18T23:18+09:00",
-   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HRjg4UjVRc09md1lnLTFQZzg5TVZqYS13eWFBZVhqd1NNWGRpdjdPVEZZOS1Vd0szd3lNalRSaDYxUFBYZDVUVVMtVXYzRkZVYUR2ZTBWc2FMdUVtUDNQQy1sU3h0MGtZX3V5TmxzQkJCY0pUN0J5QXVYSlFFRHc?oc=5"
-  },
-  {
-   "date": "2026-11-18",
-   "cat": "kaisha",
-   "title": "【速報】【速報】リニア開業時期、提示延期 JR東海社長、年明け以降に",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9iREFqUVd1WFNIbEhWeDByUTMtbnQxQ0twYjNLUDlrQlZsNVFJQjZQWU8zX0FpbFFNeHIwZF9EMzN1Y1JFbXY3OEUxdw?oc=5",
-   "src": "47NEWS",
-   "auto": true,
-   "added": "2026-11-18T23:18+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9iREFqUVd1WFNIbEhWeDByUTMtbnQxQ0twYjNLUDlrQlZsNVFJQjZQWU8zX0FpbFFNeHIwZF9EMzN1Y1JFbXY3OEUxdw?oc=5"
-  },
-  {
-   "date": "2026-11-18",
-   "cat": "linear",
-   "title": "「調整に時間を要することが判明…」リニア中央新幹線・品川～名古屋の開業時期、JR東海が2026年内の公表見送り表明…長野県の阿部知事「開業時期の見通しが示されないことは、誠に遺憾」",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB0TnVKbnV3dHRPR3pyRWY2dHJheVQ4UDRBbDVVczNzX2dtQURpVlNBREYzZndYN2NKenlGcGx4ZFBLejRaM3dBdUQzQjJsZ1JlSnZkcEpvbFRZZw?oc=5",
-   "src": "TBS NEWS DIG",
-   "auto": true,
-   "added": "2026-11-18T23:18+09:00",
-   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HRjg4UjVRc09md1lnLTFQZzg5TVZqYS13eWFBZVhqd1NNWGRpdjdPVEZZOS1Vd0szd3lNalRSaDYxUFBYZDVUVVMtVXYzRkZVYUR2ZTBWc2FMdUVtUDNQQy1sU3h0MGtZX3V5TmxzQkJCY0pUN0J5QXVYSlFFRHc?oc=5"
-  },
-  {
-   "date": "2026-11-18",
-   "cat": "kaisha",
-   "title": "JR東海社長｢思いのほか時間を要している｣ リニア中央新幹線の開業時期 年内発表を断念 工事請け負う大成建設が談合事件で営業停止処分に | 名古屋・愛知・岐阜・三重のニュース【CBC news】 | CBC web (1ページ)",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8wQjR4SXdSVWtvZ3ItYVNjRmdELXpwdlowaUJQOEFxYmx2MURFb3drZmVpQ09HdjRsa25DUE9rbXZ5WnYzeWwxSFZqR1NmY2pnZHJ1cjk0ZDFpaFE0TXZ5aXZVZTRhOWs?oc=5",
-   "src": "TBS NEWS DIG",
-   "auto": true,
-   "added": "2026-11-18T23:18+09:00",
-   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HRjg4UjVRc09md1lnLTFQZzg5TVZqYS13eWFBZVhqd1NNWGRpdjdPVEZZOS1Vd0szd3lNalRSaDYxUFBYZDVUVVMtVXYzRkZVYUR2ZTBWc2FMdUVtUDNQQy1sU3h0MGtZX3V5TmxzQkJCY0pUN0J5QXVYSlFFRHc?oc=5"
-  },
-  {
-   "date": "2026-11-18",
-   "cat": "kaisha",
-   "title": "リニア開業時期、年内公表断念と発表 JR東海社長「思いのほか時間を要している」：ニュース",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE56RmZjUkJQbVBWY254ZDUyTkNFRFloTFhkOWQ1Mmt5a2I4TXByNGFfN0JVUm1UMk5PSF9tR3ZLcWM1dmV0VlhjUjBxNEVDdjlVLUdNbm92OVVfYmRFbE5n?oc=5",
-   "src": "中日BIZナビ",
-   "auto": true,
-   "added": "2026-11-18T23:18+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aZ0FUY0lkZGJ4eDBuR18tWnozS2hINXVtLU5oaFpvRXVrekFSQlk2MEIwelNiM2xFaGQwVkc0ajBKV25yOF96QkxHLWlYYnRZbGlFcw?oc=5"
-  },
-  {
-   "date": "2026-11-18",
-   "cat": "zairai",
-   "title": "飯田線・身延線エリアに新たな特別列車「373系電車」を内外装とも全面改造 2029年春に運行開始予定＝JR東海",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0wcU1mVWw0eUdTc2ZBVm1OWHc4SFpaYzY4RzUtdmMxWkY0bHVKNnVtWlV1SUlFMmxVNHRadllDTUZ1UkRWeDhIbW9aT1pPMnZVdk9XY21KQUpYZw?oc=5",
-   "src": "TBS NEWS DIG",
-   "auto": true,
-   "added": "2026-11-18T23:18+09:00",
-   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9oakJsSl9NYkd5UHBJVlRzUUFOenNIUVFBVG10TmpLWnpIckJwUVMtQ0NaUkU3bXdHX2hMdWxLTHRnTFQ4NGpxWGl5RUVOTjhHUEN1ODZ6cTEtS1YwRWV4azcxaHQweDBVVmtRQ1V6aHpvYVhrM0NucTRnTjV2SHM?oc=5"
-  },
-  {
-   "date": "2026-11-18",
-   "cat": "kaisha",
-   "title": "【リニア開業時期見えず】JR東海年内の見通し公表を断念 丹羽社長「精査に時間」",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5NWmtfalllRDBDXzlsZHE1UlZ3YmdOVEtnbEQzN3dBdFloSzYyQl83NmpNdnpFNmx5UWJSZnctMUdmdEtDalpzTWV0aEs0SGo5OW9qblhySU9VVEE?oc=5",
-   "src": "愛知のニュース",
-   "auto": true,
-   "added": "2026-11-18T23:18+09:00",
-   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HRjg4UjVRc09md1lnLTFQZzg5TVZqYS13eWFBZVhqd1NNWGRpdjdPVEZZOS1Vd0szd3lNalRSaDYxUFBYZDVUVVMtVXYzRkZVYUR2ZTBWc2FMdUVtUDNQQy1sU3h0MGtZX3V5TmxzQkJCY0pUN0J5QXVYSlFFRHc?oc=5"
-  },
-  {
-   "date": "2026-11-18",
-   "cat": "zairai",
-   "title": "ＪＲ東海、在来線特急改装し運行",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA4dmFCYVA1ZkdoTTlTSllxVTFZbUNucVdqT2VGMEhiVDdKZmlwUXFfN3NmU2RQU0lyeGd4by1NcEhRV2lEdGdFcmFOeUtJQnRFeWdfUUo3cElYdw?oc=5",
-   "src": "中国新聞デジタル",
-   "auto": true,
-   "added": "2026-11-18T23:18+09:00",
-   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5PaGswTjdlR2NMNTNVVDdCeDN2Y3dZOHI1ZTZFcU1BRkRpbkpTbldkYXQ1ZHI3c01mMDJ1elEzeUxvS1NVZjQyVlRXOGRiYldNVXJvd3drcDJWZG1uY04wQmVvUzQ5eTJQWkFQNUJwN1hHSTVLcHNzOTI0WFI0Nnc?oc=5"
-  },
-  {
-   "date": "2026-11-18",
-   "cat": "linear",
-   "title": "JR東海、リニア開業時期の年内公表断念＝工事遅れで(時事通信)",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeXZjZ2RYZnhpdjJVMjZPUVFlRDFhLTlLSzJhd012c1c2NC0wX0daTjVPWnpjbHAxMXNwS2lXTVRtSl9qc1BKU0taVDY3LXlFTHQ1RzNKaHV0cm5xTWdPQ1FRYWNyUllZdzdFS1hQdW5peEJtVFF1N0p2NVJkT0o0bmlOUnl3UlE?oc=5",
-   "src": "Yahoo!ファイナンス",
    "auto": true,
    "added": "2026-11-18T23:18+09:00",
    "g": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aZ0FUY0lkZGJ4eDBuR18tWnozS2hINXVtLU5oaFpvRXVrekFSQlk2MEIwelNiM2xFaGQwVkc0ajBKV25yOF96QkxHLWlYYnRZbGlFcw?oc=5"
