@@ -373,7 +373,11 @@
    "note": "実験線の西の端（笛吹市境川）から山梨県駅までの高架区間。笛吹川・濁川橋りょうや、中央自動車道をまたぐ架道橋を建設中。境川変電所も整備されている。",
    "src": "https://www.pref.yamanashi.jp/documents/37641/zigyogaiyouzu_2.pdf",
    "status_date": "2026-10-24",
-   "latest": null
+   "latest": {
+    "date": "2026-12-18",
+    "title": "リニア 山梨・境川橋りょう、227億円のオリエンタル白石JV",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9xXy1Xc1NqSTJqbktfMjhmcXd0OVo3b2NHMHBUZVhrb0htdFk3LVZibmlWNEZuZGZ3aDNPZ1pQalFEQ0dXellTVUI1YUxBampWZVBZUHN3?oc=5"
+   }
   },
   {
    "name": "山梨県内の高架橋・橋りょう（甲府市〜富士川町）",
@@ -1114,5 +1118,5 @@
    "latest": null
   }
  ],
- "checked": "2026-12-20T15:38+09:00"
+ "checked": "2026-12-20T22:34+09:00"
 }
