@@ -206,11 +206,7 @@
    "note": "川崎市麻生区の東百合丘非常口から片平非常口までの約4.2km。シールドマシンは約3.2km進み、片平6丁目付近にいる（10/19時点）。",
    "src": "https://company.jr-central.co.jp/chuoshinkansen/urban_shield-tunnel/progress/_pdf/000046072.pdf",
    "status_date": "2026-11-22",
-   "latest": {
-    "date": "2026-11-22",
-    "title": "リニア掘削現場近く 水噴出 川崎・片平川 ＪＲ東海 作業中断",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1sU1NhMDV0cEhMeXNSVzRVWl9BTVJoa0lDVWRHUVdYVFFVRy1vdm1zVTkycVd1STktQ2J0d3ZDaEYwaDc0SEljejE5bjNucW9yVGtHS0JPTTMwbFNKRFBuempKRQ?oc=5"
-   },
+   "latest": null,
    "status_src": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1sU1NhMDV0cEhMeXNSVzRVWl9BTVJoa0lDVWRHUVdYVFFVRy1vdm1zVTkycVd1STktQ2J0d3ZDaEYwaDc0SEljejE5bjNucW9yVGtHS0JPTTMwbFNKRFBuempKRQ?oc=5"
   },
   {
@@ -1122,5 +1118,5 @@
    "latest": null
   }
  ],
- "checked": "2026-12-23T01:59+09:00"
+ "checked": "2026-12-23T07:13+09:00"
 }

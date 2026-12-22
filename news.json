@@ -1,7 +1,29 @@
 {
- "updated": "2026-12-23T01:59+09:00",
- "checked": "2026-12-23T01:59+09:00",
+ "updated": "2026-12-23T07:13+09:00",
+ "checked": "2026-12-23T07:13+09:00",
  "items": [
+  {
+   "date": "2026-12-23",
+   "cat": "event",
+   "title": "JR東海、在来線のチケットレス化を拡大。伊勢・南紀へ紙のきっぷ不要に",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA2ZDlaaTJzaEZvaHZHRHNzRHRJVi1iMTdoRVdLTlNOb2V5NE5hRlEydno4SHgyZVJGVC1qSFA5dnZYU005VlFlMm5xenJtY1N3dFF5Y0NyRnliQQ?oc=5",
+   "src": "タビリス",
+   "auto": true,
+   "added": "2026-12-23T07:13+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA2ZDlaaTJzaEZvaHZHRHNzRHRJVi1iMTdoRVdLTlNOb2V5NE5hRlEydno4SHgyZVJGVC1qSFA5dnZYU005VlFlMm5xenJtY1N3dFF5Y0NyRnliQQ?oc=5"
+  },
+  {
+   "date": "2026-12-23",
+   "cat": "shinkansen",
+   "title": "台湾高鉄「N700ST」、早くも12編成追加導入へ！ N700Sベースの新型車両",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFByeXRMZGtVYWRHUlZLdEhIdGNPMkFxUG1QOUhCalNwbWJvSDczVlQwRzBjMEpmVU5UVmp2UkhMdVY5WEFkbGZjOHRFN091QQ?oc=5",
+   "src": "レイルラボ",
+   "auto": true,
+   "added": "2026-12-23T07:13+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFByeXRMZGtVYWRHUlZLdEhIdGNPMkFxUG1QOUhCalNwbWJvSDczVlQwRzBjMEpmVU5UVmp2UkhMdVY5WEFkbGZjOHRFN091QQ?oc=5"
+  },
   {
    "date": "2026-12-22",
    "cat": "other",
@@ -892,6 +914,28 @@
    "auto": true,
    "added": "2026-12-23T01:59+09:00",
    "g": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5NaDZfMHZBWDRjQXFYblI1Q3J3ZVlqV0p6aUpfdXRSNWVHSlJXSGtOTDJjaUh1Ty0tZlRyNWdsVW16UXZoTjlKa2pzdVduY2lsVzk2SV9UdUpQZENWNTREbDIyNlA?oc=5"
+  },
+  {
+   "date": "2026-12-22",
+   "cat": "shinkansen",
+   "title": "東海道新幹線、来年1月3日の「のぞみ」さらに増発 JR東海が予約で「大変な混雑」（テレビ朝日系（ANN））",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5rSkpjTUJFYUt5Y3B6RjVrYV9VbEFiNFhsWlVYOHl5eC1LVU1tTmJCbEE2bDlWa29nRE1mTmowek5nU0h6Wlo5MFhqazMzS2d0cC1obWZGQTdXWk5mUS13NDQxUFBBdVhuSGFSYWoyR1lBVlp4WjlZbzd6YzRJejg?oc=5",
+   "src": "Yahoo!ニュース",
+   "auto": true,
+   "added": "2026-12-23T07:13+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE55Tl9DUkFPa05uWms2eVdEX3JGQy1HR2Z2ZkZJdHZPMWw5MUxlUHo3UkdFNzQxNmgtMjVJOFpjUDUyODRJeGo1dGtRU2h4am13Unl0WGxsbFQ?oc=5"
+  },
+  {
+   "date": "2026-12-22",
+   "cat": "linear",
+   "title": "リニア静岡着工へ協定 ＪＲ東海、県と締結",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9yMV9jM2tTMjJFYXRGa0oybnB2WHpLUGIyaWFKd001QTlYNll4b2lmVmVMQTZ6WUU4RVJUT3RDalE1dkdtTzQyZkVtdUZCbVdIb2JpY1JyYTZjZw?oc=5",
+   "src": "山陽新聞",
+   "auto": true,
+   "added": "2026-12-23T07:13+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9yMV9jM2tTMjJFYXRGa0oybnB2WHpLUGIyaWFKd001QTlYNll4b2lmVmVMQTZ6WUU4RVJUT3RDalE1dkdtTzQyZkVtdUZCbVdIb2JpY1JyYTZjZw?oc=5"
   },
   {
    "date": "2026-12-21",
@@ -2795,6 +2839,17 @@
    "auto": true,
    "added": "2026-12-22T18:13+09:00",
    "g": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE95VVZfeXlkZDA3RmlPTmEtcEM5QmUtM0VrY3k3bDNacVJlWjczSmk2MUhGQkZ4S3AtelA0TW05R21BdFlqcTlaWHNVbDFYajRmNzdWNmsyWG1GQXgydXg0b0J4bw?oc=5"
+  },
+  {
+   "date": "2026-12-18",
+   "cat": "zairai",
+   "title": "画像3 / 50＞飛騨牛や白川郷、温泉からの絶景も！大阪から「特急ひだ」に乗って飛騨高山を満喫してみた",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9HbzlGaUpaMkVWSGp5RFpGalI1QlI5cnhuUFlaODZIS1lIOWRfQnRkUlA5R3diSmRfdnpXTjczVWFQZ0p1eFkySE9NUWIxMTZraEJLTWVVZ25UTXd6QW5NX2h1SXk2Y1dwakhvdENn?oc=5",
+   "src": "ウォーカープラス",
+   "auto": true,
+   "added": "2026-12-23T07:13+09:00",
+   "g": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1kczBHeEszRktvY0FHemx5TGx0MkZucVdmVWIxSkhOb1hsSXFCUTc4YW9FbTNtM3lSdjFFeXhOajV5MkMwT3VMQlVkNGhUNjQ1ZGFjdVNhbU5OQXZFXzAtZWo5bVA0MktIVENKd1Zn?oc=5"
   },
   {
    "date": "2026-12-17",
@@ -16446,61 +16501,6 @@
    "auto": true,
    "added": "2026-11-22T04:30+09:00",
    "g": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1Ub0NuYmVOR2xHcmFEMXphNjM5SU93RXV2aUphZUhPdEpENkZieWZPbjE4Y3NOdmNDU3lGQjJqd242dmV0VkxmekpKLXBFZWJTei1iWmNUUQ?oc=5"
-  },
-  {
-   "date": "2026-11-22",
-   "cat": "other",
-   "title": "JR東海グループの飲食店舗など運営2社が合併へ 「ぴよりん」関連商品の販路拡大も 画像（2/2ページ）",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1lNjE4Y0xQMzA3SXNPVktsVjNhZFdYcEpscDFpeWtQVzNsTzJKMGJZNU53VmpVcTVFVTZIZUpFY2ktc2Z2ajdoSGxLbE16aFZ3VWRPai1GLXBRWHRpSjlWUTNYNk91cEhKeWJvdzVaWVRoQQ?oc=5",
-   "src": "Tetsudo.com（鉄道コム）",
-   "auto": true,
-   "added": "2026-11-22T09:29+09:00",
-   "g": "https://news.google.com/rss/articles/CBMickFVX3lxTE1lNjE4Y0xQMzA3SXNPVktsVjNhZFdYcEpscDFpeWtQVzNsTzJKMGJZNU53VmpVcTVFVTZIZUpFY2ktc2Z2ajdoSGxLbE16aFZ3VWRPai1GLXBRWHRpSjlWUTNYNk91cEhKeWJvdzVaWVRoQQ?oc=5"
-  },
-  {
-   "date": "2026-11-22",
-   "cat": "linear",
-   "title": "リニア掘削現場近く 水噴出 川崎・片平川 ＪＲ東海 作業中断",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1sU1NhMDV0cEhMeXNSVzRVWl9BTVJoa0lDVWRHUVdYVFFVRy1vdm1zVTkycVd1STktQ2J0d3ZDaEYwaDc0SEljejE5bjNucW9yVGtHS0JPTTMwbFNKRFBuempKRQ?oc=5",
-   "src": "読売新聞",
-   "auto": true,
-   "added": "2026-11-22T09:29+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1sU1NhMDV0cEhMeXNSVzRVWl9BTVJoa0lDVWRHUVdYVFFVRy1vdm1zVTkycVd1STktQ2J0d3ZDaEYwaDc0SEljejE5bjNucW9yVGtHS0JPTTMwbFNKRFBuempKRQ?oc=5"
-  },
-  {
-   "date": "2026-11-22",
-   "cat": "event",
-   "title": "新幹線車内でやるべきことはたった一つ！車窓から見える「富士山」を愛でる旅",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9DV2FSeHB4X0lka1ZBSkpaRWY5dzQzWk1PdW1Oajdtc2hncVplbnZYNmk3NnN6cFV0QnZPQ09FYzBaTlZuZjRTRlM3ejFjaUpFUVgxbGtDVjBBYW9Ca3pOeXZCaVpRbFNqRUc4QzFDaVl3Y3FS?oc=5",
-   "src": "ｄメニューニュース",
-   "auto": true,
-   "added": "2026-11-22T09:29+09:00",
-   "g": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9DV2FSeHB4X0lka1ZBSkpaRWY5dzQzWk1PdW1Oajdtc2hncVplbnZYNmk3NnN6cFV0QnZPQ09FYzBaTlZuZjRTRlM3ejFjaUpFUVgxbGtDVjBBYW9Ca3pOeXZCaVpRbFNqRUc4QzFDaVl3Y3FS?oc=5"
-  },
-  {
-   "date": "2026-11-22",
-   "cat": "shinkansen",
-   "title": "「グランドひかり」営業運転終了・500系が東海道新幹線に乗り入れなど【懐かしの鉄道 何の日 今週は？】11月23日〜29日",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9HcU5ySUNwVmZ3R05rY08tMTE2OG9zYldpdnRFSnQzcWR6ODdJWDdVQ1hkdUtHWVBuWWZpa2lfN3FQMzY0MFZtSlZMRG1PZw?oc=5",
-   "src": "レイルラボ",
-   "auto": true,
-   "added": "2026-11-22T09:29+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9HcU5ySUNwVmZ3R05rY08tMTE2OG9zYldpdnRFSnQzcWR6ODdJWDdVQ1hkdUtHWVBuWWZpa2lfN3FQMzY0MFZtSlZMRG1PZw?oc=5"
-  },
-  {
-   "date": "2026-11-22",
-   "cat": "event",
-   "title": "新幹線車内でやるべきことはたった一つ！車窓から見える「富士山」を愛でる旅（Wedge（ウェッジ））",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0ycXF6RC1ERnhydFB1Mk1pWUFkZ2IyVFItRVpCN21LTFJGRTJZY1N3b2FFSlJwOU5RemdDRWNKVU9tdUdoTUhpSy1FMWo4ZjVwdkoyV3pjX2JlLWd6WmEwQlowY2l6b2dXRER5UGRlZU5PSTNKUFZkaHh5Mm1QTTA?oc=5",
-   "src": "Yahoo!ニュース",
-   "auto": true,
-   "added": "2026-11-22T09:29+09:00",
-   "g": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9DV2FSeHB4X0lka1ZBSkpaRWY5dzQzWk1PdW1Oajdtc2hncVplbnZYNmk3NnN6cFV0QnZPQ09FYzBaTlZuZjRTRlM3ejFjaUpFUVgxbGtDVjBBYW9Ca3pOeXZCaVpRbFNqRUc4QzFDaVl3Y3FS?oc=5"
   },
   {
    "date": "2026-10-02",
