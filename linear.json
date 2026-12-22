@@ -58,9 +58,9 @@
    "src": "https://toyokeizai.net/articles/-/937928",
    "status_date": "2026-03-16",
    "latest": {
-    "date": "2026-12-21",
-    "title": "リニア車両基地予定地での「森カフェ」活動が終わる 相模原 巨大事業に「抵抗」した10年、残した意義",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVkthZzBFWVM2RVRTejREQmdGY3BwSnZ5eEZ2VFBSNTk5ckJ3V2VoZGQtdVE2ZzdsNUdMcUx5eWdOR0xhYUZiSzladlVLRUhmWVp1T3JJWktxTlFlSzV0dy1RSWNGYTNTaXJJYmFRNEZCbGF2V2pUTTU2d3d2ck5jUmthSG5ad9IBeEFVX3lxTE5WMGhYM0xBbVcwcFk3cWVLeHJYVkZnRUlWbVZoRzRONEg5dENCNGxNREdkNXh1Zms5d2dRUW1Nb2xDN3NHVnluWDBuU3hKNTJqR01mRnlkWHRCTkZ5bGFWWW01NG5qM3N4UHpBYlBwcnFNWkRGY1Jfdw?oc=5"
+    "date": "2026-12-22",
+    "title": "リニア開業時期巡り相模原・本村市長 「ＪＲ東海は事実を示して」",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE96c2JoSGlDZzVURWFZOXNocWJoV01Mc3l0dXV0YUlrcVlWRXBqVFlXLTBVRnU2SHRoZUduaWpaemtzeXIxeG9vT3RiRm5hUW80SmdMak9EWGpqOVhaS05ZTWRxR3htQ2JERGZSdQ?oc=5"
    },
    "km": 38
   },
@@ -396,7 +396,11 @@
    "note": "山梨県駅から甲府盆地を西へ横切る高架区間。釜無川橋りょうなどを建設中で、高架橋の一部は2023年に本体が完成した。加賀美高架橋（2025年7月）、山王川橋りょう（2026年3月）、旧利根川橋りょう（2026年4月）は最近契約したばかり。",
    "src": "https://company.jr-central.co.jp/chuoshinkansen/linear/_pdf/progress.pdf",
    "status_date": "2026-10-24",
-   "latest": null
+   "latest": {
+    "date": "2026-12-22",
+    "title": "リニア開業を見据えた次世代産業の拠点に フィジカルAIの研究など行うデータセンター誘致へ 山梨・中央市（UTYテレビ山梨）",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DZ3lyUWVEUHBYWGl5TnVHSFUyZS1iOWJPNTNZZ3d1TnRlanJuVU9nSERleTdkcXZMUGF0ZXVsUE9ZeTNxaUEzSS1HMms3d0JZbXRiVGhGdVRVQmNReFlLWWppZTVGUDc2N3JJNno4d3VlV0FoaTU2dlp5MlY4NWc?oc=5"
+   }
   },
   {
    "name": "第一〜第三南巨摩トンネル",
@@ -503,9 +507,9 @@
    "src": "https://www.nagoyatv.com/news/?id=036212",
    "status_date": "2026-12-19",
    "latest": {
-    "date": "2026-12-21",
-    "title": "リニア静岡工区 東海道新幹線「ひかり」停車増への期待と不安",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE16TjFfU2tNQ3I2NG1LTEVpbFZ2NzFWZUIxRXdBeVRWV294bmJsTXZ0THZGVG5lSVJNTW1IU1NPeXk1Zjg2eENKWnI3RUdjcE9jLWVLTklJZUJqdzFYem1vX1gtUWdHLTZtMkhuWQ?oc=5"
+    "date": "2026-12-22",
+    "title": "「リニアはゴールではなく、契機」静岡工区の着工容認で大きく前進したリニアの現在地 神奈川県では巨大な地下駅の工事進む【静岡2026】",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0yYlI2NzhOZlBqbVNKdUpUN3hycHhvaTdpdVJSdVlLbTFpTFh0RVdMS0VLTmM4RUFBOFlMSW1sU1FJeXQ5MGM5YTlOLW53R2ZUdHRGTmhPeXhYZ3B5YUdpYQ?oc=5"
    },
    "status_src": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBmcDZYck1xUXhVak1qQU4wUG1Qb0JXZEltVXljNGJQLVVnWG1oRUVGNlE5eWdsaGlSZDQxQXFlOHlGbEV6MnhKYS1kZnM1ckZvRG1VNzdheEhzS2dtX3Zv?oc=5",
    "pref": "静岡",
@@ -1118,5 +1122,5 @@
    "latest": null
   }
  ],
- "checked": "2026-12-22T18:13+09:00"
+ "checked": "2026-12-23T01:59+09:00"
 }

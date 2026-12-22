@@ -1,8 +1,26 @@
 {
- "date": "2026-12-22",
- "generated": "2026-12-22T18:13+09:00",
+ "date": "2026-12-23",
+ "generated": "2026-12-23T01:59+09:00",
  "ai": false,
  "items": [
+  {
+   "text": "リニア、全工区で工期精査中",
+   "g": "https://news.google.com/rss/articles/CBMidkFVX3lxTE03OE1ZQUJxcHRPYTJxaEZKU0p4Y0l6MXFqVFBka3lkT05CdURGZGQtcUI1S1JoeUxwdFYwUldGSVM2ZU1VeXFfUXVySVE0LWkxNnJ1R2RiN3gtTktNc1JhZW95V2pMdzJBemFGQ1YzV2RHNnNzcEE?oc=5",
+   "title": "リニア、全工区で工期精査中",
+   "n": 6
+  },
+  {
+   "text": "１月３日の東海道新幹線、過去最大混雑予想",
+   "g": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFByTGQ0bExSX3VTSENKS1IzT2dHaWUtRTY0UnJOMDdCQkV1c0NxbnRLVVc2N29wa2dIS3MxRjRiTlVuVlprcXI5ZjhmNGNnN3QtQlhGY3hB?oc=5",
+   "title": "１月３日の東海道新幹線、過去最大混雑予想",
+   "n": 5
+  },
+  {
+   "text": "「リニアはゴールではなく、契機」静岡工区の着工容認で大きく前進したリニアの現在地 神奈川県では巨大な地下駅の工事進む【静岡2026】",
+   "g": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0yYlI2NzhOZlBqbVNKdUpUN3hycHhvaTdpdVJSdVlLbTFpTFh0RVdMS0VLTmM4RUFBOFlMSW1sU1FJeXQ5MGM5YTlOLW53R2ZUdHRGTmhPeXhYZ3B5YUdpYQ?oc=5",
+   "title": "「リニアはゴールではなく、契機」静岡工区の着工容認で大きく前進したリニアの現在地 神奈川県では巨大な地下駅の工事進む【静岡2026】",
+   "n": 4
+  },
   {
    "text": "ＪＲ東海と台湾高鉄が覚書、新型車両の導入検討",
    "g": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFA0a0N1RXlma0JBWXdJc2xMcDk5T0MtN1UwRGs0Y2Z3TmpwZ0hLQXB4UUFlRFJLSkxSX1dVTXJZeE1fekt2TXc?oc=5",
@@ -13,24 +31,6 @@
    "text": "JR東海，「東海道 潮風・茶処満喫きっぷ」発売",
    "g": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1ydjZmN2JHbFNmQTZhRXg5VW9SdWY4VmxYcjQ4Z0htYmN3b1ptUW1KYUxlX1ZfMjNxZ0ZScGJIRlNHWU5KRHRDenFMTXpaQmhlWGYyVEgwYw?oc=5",
    "title": "JR東海，「東海道 潮風・茶処満喫きっぷ」発売",
-   "n": 3
-  },
-  {
-   "text": "１月３日の東海道新幹線、過去最大混雑予想",
-   "g": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFByTGQ0bExSX3VTSENKS1IzT2dHaWUtRTY0UnJOMDdCQkV1c0NxbnRLVVc2N29wa2dIS3MxRjRiTlVuVlprcXI5ZjhmNGNnN3QtQlhGY3hB?oc=5",
-   "title": "１月３日の東海道新幹線、過去最大混雑予想",
-   "n": 3
-  },
-  {
-   "text": "山陽新幹線が一部区間で運転見合わせ",
-   "g": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9lb1lRLU9kVWxyUUpWcm9vV19jRktfXzJ4NE96d3BzR0VCMzF1TTVUQ2NSZXRQQld6dkphYjNmLTVOUTIyRWx6VlBIaWh5NGlWQ2lvQWN5ZmFkcVZ5MkE?oc=5",
-   "title": "山陽新幹線が一部区間で運転見合わせ（共同通信）",
-   "n": 3
-  },
-  {
-   "text": "1月3日の東海道新幹線、過去最大混雑予想",
-   "g": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA5UHozbXBkSEVfcHhrVXp5SkR1YmFyOUVQSWUzZ2Q5MTU0S1A1OXVTM1l4UGJtbWhheWUxUUJPVkMyMks4RGs4Smx6ZEcxbm5DeWZlUExNUHZtUXhfU1RnTEVYNGhJS1ZoRkQ2ZDVn?oc=5",
-   "title": "1月3日の東海道新幹線、過去最大混雑予想（共同通信）",
    "n": 3
   }
  ]
