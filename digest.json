@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "generated": "2026-12-23T11:37+09:00",
+ "generated": "2026-12-23T19:29+09:00",
  "ai": false,
  "items": [
   {
@@ -13,7 +13,13 @@
    "text": "１月３日の東海道新幹線、過去最大混雑予想",
    "g": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFByTGQ0bExSX3VTSENKS1IzT2dHaWUtRTY0UnJOMDdCQkV1c0NxbnRLVVc2N29wa2dIS3MxRjRiTlVuVlprcXI5ZjhmNGNnN3QtQlhGY3hB?oc=5",
    "title": "１月３日の東海道新幹線、過去最大混雑予想",
-   "n": 5
+   "n": 6
+  },
+  {
+   "text": "「早期開業を目指して全力」JR東海・丹羽社長が2026年最後の定例会見でリニア中央新幹線に言及 新たな開業時期は「できるだけ早い段階で示せるように」",
+   "g": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5VSW1MN2ktNGNHdE83bEF1UkFOQk04QVdlR3BkWU1HVjIyc3dJRDhVa3dQRFQxdFFQTG5kUU45OTc5T1VkdFMxNy1STkk5R0J2QmpyMFJYOHZJdw?oc=5",
+   "title": "「早期開業を目指して全力」JR東海・丹羽社長が2026年最後の定例会見でリニア中央新幹線に言及 新たな開業時期は「できるだけ早い段階で示せるように」",
+   "n": 4
   },
   {
    "text": "「リニアはゴールではなく、契機」静岡工区の着工容認で大きく前進したリニアの現在地 神奈川県では巨大な地下駅の工事進む【静岡2026】",
@@ -22,15 +28,9 @@
    "n": 4
   },
   {
-   "text": "ＪＲ東海と台湾高鉄が覚書、新型車両の導入検討",
-   "g": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFA0a0N1RXlma0JBWXdJc2xMcDk5T0MtN1UwRGs0Y2Z3TmpwZ0hLQXB4UUFlRFJLSkxSX1dVTXJZeE1fekt2TXc?oc=5",
-   "title": "ＪＲ東海と台湾高鉄が覚書、新型車両の導入検討",
-   "n": 3
-  },
-  {
-   "text": "JR東海，「東海道 潮風・茶処満喫きっぷ」発売",
-   "g": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1ydjZmN2JHbFNmQTZhRXg5VW9SdWY4VmxYcjQ4Z0htYmN3b1ptUW1KYUxlX1ZfMjNxZ0ZScGJIRlNHWU5KRHRDenFMTXpaQmhlWGYyVEgwYw?oc=5",
-   "title": "JR東海，「東海道 潮風・茶処満喫きっぷ」発売",
+   "text": "中央新幹線名古屋駅新設工事における環境保全の更新について",
+   "g": "https://jr-central.co.jp/news/release/nws000001_00692.html",
+   "title": "中央新幹線名古屋駅新設工事における環境保全の更新について",
    "n": 3
   }
  ]

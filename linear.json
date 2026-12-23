@@ -137,9 +137,9 @@
    "src": "https://linear-chuo-shinkansen.jr-central.co.jp/sp/plan/eki/",
    "status_date": "2026-11-18",
    "latest": {
-    "date": "2026-12-21",
-    "title": "リニア名古屋駅、大成建設JVが受注",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9kQ0tFdXF0OVp5b3hZX2Nxd3R6Ni1jTkNsV0RrMm1yVHR6ZEtkUDAyT0l3Z1RiN3IwUXN5M0NfOUZJMmtCLTUtZ2V5NjAwUVlGVWZMUGtBZjZyZXdZY1dsLWllN3pDX0x4cmtxRmp3?oc=5"
+    "date": "2026-12-23",
+    "title": "中央新幹線名古屋駅新設工事における環境保全の更新について",
+    "url": "https://jr-central.co.jp/news/release/nws000001_00692.html"
    },
    "km": 285.6,
    "status_src": "https://news.google.com/rss/articles/CBMif0FVX3lxTE53eldnOW1iT2xLSm14WnB0UzYwcVVmaEhGYVFReHdueWZnVXdfaE1lS0JfVDdkVGJkN1M2MFlLNWgzTkNJTDF0blY4VV9adTd5a1RLak9UVUNxU0l6YllPcWhsMDk3UDk3NEEwcm5lM0l2QkVhRkxhRmR0WlVWTTA?oc=5"
@@ -880,7 +880,11 @@
    "note": "岐阜県駅のすぐ名古屋側、中津川市茄子川の高架橋。2026年5月に契約し、工期は2031年12月まで。",
    "src": "https://www.pref.gifu.lg.jp/page/16609.html",
    "status_date": "2026-10-24",
-   "latest": null
+   "latest": {
+    "date": "2026-12-23",
+    "title": "中央新幹線第一茄子川高架橋ほか新設工事における環境保全について",
+    "url": "https://jr-central.co.jp/news/release/nws000001_00693.html"
+   }
   },
   {
    "name": "第二大井トンネル・阿木川橋りょう",
@@ -899,7 +903,11 @@
    "note": "恵那市大井町のトンネルと阿木川をまたぐ橋。2026年1月に着手し、2030年3月完成予定。",
    "src": "https://www.pref.gifu.lg.jp/page/16609.html",
    "status_date": "2026-10-24",
-   "latest": null
+   "latest": {
+    "date": "2026-12-23",
+    "title": "中央新幹線第二大井トンネルほか新設工事における環境保全の更新について",
+    "url": "https://jr-central.co.jp/news/release/nws000001_00694.html"
+   }
   },
   {
    "name": "長島トンネル",
@@ -1114,5 +1122,5 @@
    "latest": null
   }
  ],
- "checked": "2026-12-23T11:37+09:00"
+ "checked": "2026-12-23T19:29+09:00"
 }
