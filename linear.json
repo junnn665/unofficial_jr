@@ -58,9 +58,9 @@
    "src": "https://toyokeizai.net/articles/-/937928",
    "status_date": "2026-03-16",
    "latest": {
-    "date": "2026-12-22",
-    "title": "リニア開業時期巡り相模原・本村市長 「ＪＲ東海は事実を示して」",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE96c2JoSGlDZzVURWFZOXNocWJoV01Mc3l0dXV0YUlrcVlWRXBqVFlXLTBVRnU2SHRoZUduaWpaemtzeXIxeG9vT3RiRm5hUW80SmdMak9EWGpqOVhaS05ZTWRxR3htQ2JERGZSdQ?oc=5"
+    "date": "2026-12-25",
+    "title": "相模原の今 一進一退のリニア整備、開業時期の公表延期で漂う不透明感 リニアの街で（１）",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5jeVprcUQwLUt3REU3andNVmFSNm15eUFab3VFWG1yemstcVRtcXk3LTRoUzBEQlM1bVpyUnRVY21qMWRpdzRMNkZGN2NyX1pfeU5wc3lGNE1hcS1kajFCYkZNYTVRU0E?oc=5"
    },
    "km": 38
   },
@@ -206,7 +206,11 @@
    "note": "川崎市麻生区の東百合丘非常口から片平非常口までの約4.2km。シールドマシンは約3.2km進み、片平6丁目付近にいる（10/19時点）。",
    "src": "https://company.jr-central.co.jp/chuoshinkansen/urban_shield-tunnel/progress/_pdf/000046072.pdf",
    "status_date": "2026-11-22",
-   "latest": null,
+   "latest": {
+    "date": "2026-12-25",
+    "title": "川崎の片平川で水噴出、市民団体が質問書 付近でリニア工事、原因調査求め",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5qdzQ3MUltcHVrYk0zc09DeC1uZ0wwOGVuby12OEZUN0FxRkRlRXZMT2dJSk9BdEE1a1RLZWNQNkxub0k1OGdCdEZyYzBHWkNmRngwOHRiM0lPeWZLOW56Q2V0YkoyYVU?oc=5"
+   },
    "status_src": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1sU1NhMDV0cEhMeXNSVzRVWl9BTVJoa0lDVWRHUVdYVFFVRy1vdm1zVTkycVd1STktQ2J0d3ZDaEYwaDc0SEljejE5bjNucW9yVGtHS0JPTTMwbFNKRFBuempKRQ?oc=5"
   },
   {
@@ -1122,5 +1126,5 @@
    "latest": null
   }
  ],
- "checked": "2026-12-25T03:59+09:00"
+ "checked": "2026-12-25T08:37+09:00"
 }
