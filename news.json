@@ -1,7 +1,18 @@
 {
- "updated": "2026-12-24T20:44+09:00",
- "checked": "2026-12-24T20:44+09:00",
+ "updated": "2026-12-25T03:59+09:00",
+ "checked": "2026-12-25T03:59+09:00",
  "items": [
+  {
+   "date": "2026-12-25",
+   "cat": "event",
+   "title": "【JR東海】大ヒット公開中の映画『ゴジラ-0.0』コラボが緊急参戦！～「スクイージーボー」にゴジラ版が新登場＆大好評に",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1tMDgzN1dQb1Q1YmFhZGlZRmwtblY0blRhajl4Xzg5N19BOUlnOVBpRWJ5VFdVT0F4Q1ktMFlEbkpQS2l3T2Z0eThFQVlnRkY1ZU5ScEtwa3phVGFQak94aUVmcW9md3hBelRtSnZqRERySU1YRGc?oc=5",
+   "src": "ニコニコニュース",
+   "auto": true,
+   "added": "2026-12-25T03:59+09:00",
+   "g": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBHbkR4WUp1d2RYWDhZei02cjBJTm1Jc3FxLWpKYnJDZXROWmc5Q0F2MkY3Q1NMSVhPLW1tY0VnYjV6YXdOeHNQYWNBbG5LYk9XVHR5amlyMWszSGh3TXFQX1QwNHRMeW1Bbzhr?oc=5"
+  },
   {
    "date": "2026-12-24",
    "cat": "shinkansen",
@@ -385,6 +396,138 @@
    "src": "Dellows News",
    "auto": true,
    "added": "2026-12-24T20:44+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE43UGtNQmUzY0N3Z2VvVkp6MHFRX19VcmRLOHROa29idHZTc1RLelNvQ3YwNTU5LTVUWHJ4TjNRV3F4X044ek9xZDc2WWM?oc=5"
+  },
+  {
+   "date": "2026-12-24",
+   "cat": "other",
+   "title": "ケンコー！サイコー！今年も 歩こー！ 「さわやかウォーキング」早春コースの開催について",
+   "summary": "",
+   "url": "https://jr-central.co.jp/news/release/nws000001_00696.html",
+   "src": "JR東海",
+   "auto": true,
+   "added": "2026-12-25T03:59+09:00",
+   "g": "https://jr-central.co.jp/news/release/nws000001_00696.html"
+  },
+  {
+   "date": "2026-12-24",
+   "cat": "zairai",
+   "title": "2027年 春のサイクルトレインの運行について",
+   "summary": "",
+   "url": "https://jr-central.co.jp/news/release/nws000001_00695.html",
+   "src": "JR東海",
+   "auto": true,
+   "added": "2026-12-25T03:59+09:00",
+   "g": "https://jr-central.co.jp/news/release/nws000001_00695.html"
+  },
+  {
+   "date": "2026-12-24",
+   "cat": "event",
+   "title": "【JR東海】大ヒット公開中の映画『ゴジラ-0.0』コラボが緊急参戦！～「スクイージーボー」にゴジラ版が新登場＆大好評につきクラウドファンディング期間延長",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE91U0RvcnhNZFF1enZSVjN5ay1pbHYwNHBVNGZVZnMtbWJLbS1uVUliQUc0c0plaE9ua2dfUVlXSU85U2xJYWxCQnhMRUxzMXZxcDZMazVwWQ?oc=5",
+   "src": "浜松経済新聞",
+   "auto": true,
+   "added": "2026-12-25T03:59+09:00",
+   "g": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBHbkR4WUp1d2RYWDhZei02cjBJTm1Jc3FxLWpKYnJDZXROWmc5Q0F2MkY3Q1NMSVhPLW1tY0VnYjV6YXdOeHNQYWNBbG5LYk9XVHR5amlyMWszSGh3TXFQX1QwNHRMeW1Bbzhr?oc=5"
+  },
+  {
+   "date": "2026-12-24",
+   "cat": "other",
+   "title": "2027年1月10日 大井川鐵道，JR東海「さわやかウォーキング」にあわせた臨時「直行」電車を運転",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Ya1R2OGFFanltU0lKRmhTTkpnN2pEVE9qMkR5NDZzVUdycEYyUHdKWC1qemoxbG5RWlZpcm9ubmlxSVBiczVkdUMydzYyUWg2WW5lNHBRaTk?oc=5",
+   "src": "鉄道ファン・railf.jp",
+   "auto": true,
+   "added": "2026-12-25T03:59+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Ya1R2OGFFanltU0lKRmhTTkpnN2pEVE9qMkR5NDZzVUdycEYyUHdKWC1qemoxbG5RWlZpcm9ubmlxSVBiczVkdUMydzYyUWg2WW5lNHBRaTk?oc=5"
+  },
+  {
+   "date": "2026-12-24",
+   "cat": "other",
+   "title": "コミックマーケット109",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAzNENxMHVBdk1JYlZZVC1MNHh0ak1PbGtnWEpHTnNYRHhMUVI3ekcwckgwLVFnenE4M2FsYWtqVnAxTVZMekJ1NTd6bF9MYTdyaDNIUmlmcDEyR05UNnlNMy1iT05OWkR6aFpNRTNaNEdxWnd6U0FMbFhRMA?oc=5",
+   "src": "ニコニコニュース",
+   "auto": true,
+   "added": "2026-12-25T03:59+09:00",
+   "g": "https://news.google.com/rss/articles/CBMickFVX3lxTE5adF9vbEsyYThnWm14OHFpT3RIZXdnd2NMRTRXdkdZSHdjbE1IOU1mUFdXNXQ2RGdUdzB1OUZQWUlOZGlIVnZZc1hkUU1qUldKSG16TGRrNlVKQ2o5cUk2N0E5d1JTTV9jVjJlWE8tR3hNQQ?oc=5"
+  },
+  {
+   "date": "2026-12-24",
+   "cat": "other",
+   "title": "「他JRを助けられない」「内部補助には限界がある」上場JRが全国の鉄道網を支えたくない理由とは？（小林拓矢） - エキスパート",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMks2TGF4dklaS1RUSVprVFowNFBQdF9oYVVYbGlsVWVWT2p1c3pZVUl3a0pPcjh1ZkNiRGp0dTFhcWRVeVdNQ3NfRWJfbmtWejdaek9xVFNmSnNSV0gzOE5DSzBYczBOaHVaOW8yZWpRb09rUGtuZEtqYy04MVZpdE1PWVdBcVV5?oc=5",
+   "src": "Yahoo!ニュース",
+   "auto": true,
+   "added": "2026-12-25T03:59+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMks2TGF4dklaS1RUSVprVFowNFBQdF9oYVVYbGlsVWVWT2p1c3pZVUl3a0pPcjh1ZkNiRGp0dTFhcWRVeVdNQ3NfRWJfbmtWejdaek9xVFNmSnNSV0gzOE5DSzBYczBOaHVaOW8yZWpRb09rUGtuZEtqYy04MVZpdE1PWVdBcVV5?oc=5"
+  },
+  {
+   "date": "2026-12-24",
+   "cat": "shinkansen",
+   "title": "【さん、に、いち、国立(ここ)は静岡！】【3/21(日祝)鹿島戦】 「エスパルス新幹線 #しみず321号」運行決定！",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5XQy00UHcwMmNqLTdobnNtUUdqdm1sUFlweDhnTUl3U2tKSE9QQ3o0MGpDSVFCR0RpVlQ4QUJ1MlFwQU1CNWwwYm5welE0eldHdHljd1l3?oc=5",
+   "src": "清水エスパルス公式WEBサイト",
+   "auto": true,
+   "added": "2026-12-25T03:59+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5XQy00UHcwMmNqLTdobnNtUUdqdm1sUFlweDhnTUl3U2tKSE9QQ3o0MGpDSVFCR0RpVlQ4QUJ1MlFwQU1CNWwwYm5welE0eldHdHljd1l3?oc=5"
+  },
+  {
+   "date": "2026-12-24",
+   "cat": "shinkansen",
+   "title": "乗れるのは今のうち！ 1月13日で定期運転を終える「500系新幹線」消える列車もあれば登場する列車も 冬に乗っておきたい列車3選",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9LYk42c0dQTFltMkFJRHFLYjUxb0hSeWVWRmlmVzJvcTFINUo3V1BGUmFZOXd4TjZLa3BDYjNDdEUtQURVQ3c?oc=5",
+   "src": "VAGUE(ヴァーグ)",
+   "auto": true,
+   "added": "2026-12-25T03:59+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9LYk42c0dQTFltMkFJRHFLYjUxb0hSeWVWRmlmVzJvcTFINUo3V1BGUmFZOXd4TjZLa3BDYjNDdEUtQURVQ3c?oc=5"
+  },
+  {
+   "date": "2026-12-24",
+   "cat": "other",
+   "title": "かしお (@cassio_main) on X",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE50a0I1SHNaam1VT3FsYm1hQVhaYlppeEREekNNNHVNRVFqejUtQTRCenRRY3lFX2lQTEsw?oc=5",
+   "src": "Howl.link",
+   "auto": true,
+   "added": "2026-12-25T03:59+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE50a0I1SHNaam1VT3FsYm1hQVhaYlppeEREekNNNHVNRVFqejUtQTRCenRRY3lFX2lQTEsw?oc=5"
+  },
+  {
+   "date": "2026-12-24",
+   "cat": "eki",
+   "title": "ドクターイエロー 博多駅おはじきマグネット 販売（2027年1月5日～）",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1BMmg4WTVvQU5QejZMU1pJdVpPOUZyZGZlZjlISG11eTRXODlMRHNOZFdZVVZqNFUxZXFkNE55TVE3M3FNbEZhczFvZjA?oc=5",
+   "src": "Tetsudo.com（鉄道コム）",
+   "auto": true,
+   "added": "2026-12-25T03:59+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE91RlFaNXFZX2hRZ0FtbzZjRkZNRmNCTGg1WTh5ZVdMeTFEaEVXNlRRMUZuRVFWNE1GT3RaLVEzbU5ObGdOV19peE5VeEdEbE42Q20tQXppQnVaa2U2VFdiNWNn?oc=5"
+  },
+  {
+   "date": "2026-12-24",
+   "cat": "event",
+   "title": "1月7日発売！引退の500系とドクターイエローがファミリアのグッズに！",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4xcDJfYTBYTDIzcE9oT3J0a2gzSHctSmVrX1U2STV6SVpBUFo1RkpjMnZnVlAyVGJmQ1dBVEltSmRJT21fQnc1dzczSWp4NmZEVnc?oc=5",
+   "src": "PrettyOnline",
+   "auto": true,
+   "added": "2026-12-25T03:59+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4xcDJfYTBYTDIzcE9oT3J0a2gzSHctSmVrX1U2STV6SVpBUFo1RkpjMnZnVlAyVGJmQ1dBVEltSmRJT21fQnc1dzczSWp4NmZEVnc?oc=5"
+  },
+  {
+   "date": "2026-12-24",
+   "cat": "shinkansen",
+   "title": "「カモノハシのイコちゃん」が500系新幹線とドクターイエローにコスプレ！ 可愛いぬいぐるみが発売決定",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9iazhfcTB2azdtNVFYMWJTZ1dSQUZ2VFRmX0N5R3ZKdHBOUU1uV0hvLWJiVy02aE5lS1FKTlVqOWM5NEJYMGVtbXNycC1xeTdVVTBTYUJNX1hyUDBjVFQ4ektCZXNFdXpDZkE?oc=5",
+   "src": "インサイド",
+   "auto": true,
+   "added": "2026-12-25T03:59+09:00",
    "g": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE43UGtNQmUzY0N3Z2VvVkp6MHFRX19VcmRLOHROa29idHZTc1RLelNvQ3YwNTU5LTVUWHJ4TjNRV3F4X044ek9xZDc2WWM?oc=5"
   },
   {
@@ -969,6 +1112,28 @@
    "auto": true,
    "added": "2026-12-24T20:44+09:00",
    "g": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE93eEFiay1QLW1vWkJqeDlyTFNHUTA2ZWlmbTFNMDRYalJFaU9HNzFfdlJsSWRiUERXYWluSXM5aXJXNWlYdEZsclhVRkk?oc=5"
+  },
+  {
+   "date": "2026-12-23",
+   "cat": "shinkansen",
+   "title": "JR西、2028年3月の運賃改定目指し国に申請 大阪市内の「中心駅」変更や東海道新幹線との「別線化」も実施 画像（7/7ページ）",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9MVFB5em9mNWZOZGNyRHZDdWNKS0UzV0FldHZ3ZGVrWFRKUnIxYzJSWVBYaEhGWmVqOHhiQm55cGFEZGRQUXpEdHJCdF9SUDNicUY2WU5GOVZHSDZKNW5vd3h2VWhtMmgxYW1Dd0paTVAwa1k?oc=5",
+   "src": "Tetsudo.com（鉄道コム）",
+   "auto": true,
+   "added": "2026-12-25T03:59+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5Wd2xUcVhUUWhURDFKcjdzM3o0LTJ3VXRCbDFKRnhFYnZCRjJrMjBqRE8teE1iVmNZN3YwNk5CSU1hVW1Tc01KZFZR?oc=5"
+  },
+  {
+   "date": "2026-12-23",
+   "cat": "zairai",
+   "title": "【鉄道にっぽん！ RealPro JR東海 特急ひだ 名古屋－富山 JR西日本 編】初めての列車をプレイしてきます！",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFA3X3pEVHd3OHZabFZrd212UUVoNklmLWczaHI5Rkt4NjBILVFseW9sX2JnQTdWT0ZwM2FZ?oc=5",
+   "src": "Howl.link",
+   "auto": true,
+   "added": "2026-12-25T03:59+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFA3X3pEVHd3OHZabFZrd212UUVoNklmLWczaHI5Rkt4NjBILVFseW9sX2JnQTdWT0ZwM2FZ?oc=5"
   },
   {
    "date": "2026-12-22",
@@ -2388,6 +2553,17 @@
    "auto": true,
    "added": "2026-12-24T20:44+09:00",
    "g": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzV0dIcWxSWnN0VFhZUnk5SXFQWXp1UzdYU0NhQ2hWdVh4WFpxbjBZYmV6OUxZbFhUUXpJSnZ3amxURU5HZFN4eFhoUXQ4c29MWWF3WUVn?oc=5"
+  },
+  {
+   "date": "2026-12-21",
+   "cat": "kaisha",
+   "title": "【総決算】2026年は衆院解散から激動の年…県内はリニア着工容認など大型事業進展の1年振り返り(静岡)",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5KZVZ3Y3RFeXNETUZGNUpQSFRwNW1sNzNSbGpOX19OUHhkU09rdGVqZXNlR2lVSlNwMW0wQWxRQjg4eVFCLVFfb0RvUDhLaUxTVG83VzFsRFdPXzV4TGFrV05fellnSzdl0gFuQVVfeXFMUGgyc2NiTzAwS2pxQnFTaHdibE0xeGFTdnR2cF9UV3ZFSC1ab3lCT01NZkdMbXRGdVBURHRoR0x6dnM1eGtMZGlnSGhFN1RYUEhCaC02T2p6Y1BBXzZRMEs0b1MyZGc3NnZxUzJ6Nmc?oc=5",
+   "src": "Infoseek",
+   "auto": true,
+   "added": "2026-12-25T03:59+09:00",
+   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ucnltbjI3ZjU1Q3Ewek5sVExqdmFZRllPeWJmY2EzRkU3RkpQenQ5RkZrX2pCYjBrY2xmU2NpeV9wYWhDdTBHdDRyTjRyQkhOOUVRZTd0cXN6ODYzaUhOeWg4ZGpCcmlfcV9UT1NfckM1WXZOeU0wbG53a1E4TGs?oc=5"
   },
   {
    "date": "2026-12-20",
@@ -16324,182 +16500,6 @@
    "src": "au Webポータル",
    "auto": true,
    "added": "2026-11-26T02:26+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBSZ3pGUWl0WUJPUUtQVnhQd3NYcXFnYWZUQ2EzcDhxT2x1akRjVEhPYzA4M2puU1NENWJpMXdtMTRYMHppTmpTY25UVjh4NVRWQ3Ixd2NtS3ZHdw?oc=5"
-  },
-  {
-   "date": "2026-11-25",
-   "cat": "unko",
-   "title": "伊那バス、高速バス・横浜〜飯田線「ベイブリッジ号」を廃止 2020年9月から運休中",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1ydWNja2tJdHdSUXlMVUlfaHVUR2VSdTV2b1N1RXd0SlA2cmVGR2NPc0UxZ1F6SWZ6UVh2MXNXSjA5cFA5VjU5dl9HaU14eGFzbHFQY1drMA?oc=5",
-   "src": "TRAICY（トライシー）",
-   "auto": true,
-   "added": "2026-11-26T02:26+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1ydWNja2tJdHdSUXlMVUlfaHVUR2VSdTV2b1N1RXd0SlA2cmVGR2NPc0UxZ1F6SWZ6UVh2MXNXSjA5cFA5VjU5dl9HaU14eGFzbHFQY1drMA?oc=5"
-  },
-  {
-   "date": "2026-11-25",
-   "cat": "other",
-   "title": "パ・リーグは栗原が初受賞 プロ野球",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBOZ3Z3b3Bhc3Bkc0lyMTIxRnhiTTZUMVU1ckp2b1lLTU0tRXBoUHJCUC1iRnZSX2d6dUtwOGQwak9MX045ZGFsVWsyMVhramw2?oc=5",
-   "src": "飯田経済新聞",
-   "auto": true,
-   "added": "2026-11-26T02:26+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBOZ3Z3b3Bhc3Bkc0lyMTIxRnhiTTZUMVU1ckp2b1lLTU0tRXBoUHJCUC1iRnZSX2d6dUtwOGQwak9MX045ZGFsVWsyMVhramw2?oc=5"
-  },
-  {
-   "date": "2026-11-25",
-   "cat": "other",
-   "title": "仙台大が初優勝 明治神宮野球",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBSWVNaNUdpWDJZVnRmem04US1FZmhWbVludXRwMm5yQTcwNGpTbVFpWTZsSFE0QjNrRENlZ3NEcXdVbTRYM3BwRDFWYlpHWHBk?oc=5",
-   "src": "飯田経済新聞",
-   "auto": true,
-   "added": "2026-11-26T02:26+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBSWVNaNUdpWDJZVnRmem04US1FZmhWbVludXRwMm5yQTcwNGpTbVFpWTZsSFE0QjNrRENlZ3NEcXdVbTRYM3BwRDFWYlpHWHBk?oc=5"
-  },
-  {
-   "date": "2026-11-25",
-   "cat": "event",
-   "title": "500系新幹線＆ドクターイエローの引退記念ビール登場！姫路駅などで11月27日発売",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9nRzFxQ3kzUDVCOXY4Ml81cDhoM2FNTEtPM09LQXB4d1ZDVXFBcTJYQTU1OW5wbTZjeWw0VGJlT2tqbTBaMmZoZ1dNTHFGQ3Q4ejhn?oc=5",
-   "src": "いいものタウン",
-   "auto": true,
-   "added": "2026-11-26T02:26+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9nRzFxQ3kzUDVCOXY4Ml81cDhoM2FNTEtPM09LQXB4d1ZDVXFBcTJYQTU1OW5wbTZjeWw0VGJlT2tqbTBaMmZoZ1dNTHFGQ3Q4ejhn?oc=5"
-  },
-  {
-   "date": "2026-11-25",
-   "cat": "linear",
-   "title": "｢静岡だけのせい｣から一転｢全工区の問題｣に…リニア開業発表を｢無期限延期｣したJR東海の苦しすぎる言い訳 (3ページ目)",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBQUzlaYk5DUmFfN2tiR3U2NE8tLW4zOFh3TXdfdWRNdmZET2o0UWltY3VGSjlaVjhYYW5ncWR3ME14RTVYQ1AwTXZfemxaeWtYYWh5Sm9HaGI?oc=5",
-   "src": "PRESIDENT Online（プレジデントオンライン）",
-   "auto": true,
-   "added": "2026-11-26T10:52+09:00",
-   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE92TUZSVmUzMHlIUDdrbk95UEdnYW5fYWNsb1g5cEtKcURWRWNpMG5OMjRRSkVuUUNoX2o4TzVfODBtZ21GSklwS0RoSEx2OXhOdEFtWUhlM0ZvWlZIX0lLM2xWR3Vua3JxY2pXUHVGWW9IZWFHN1dsOGRnd19qaVU?oc=5"
-  },
-  {
-   "date": "2026-11-25",
-   "cat": "linear",
-   "title": "「できるだけ早く開業のめどをお伝えするのがいい」リニア開業時期の年内公表断念を受けて鈴木知事がJR東海に注文＝静岡",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBXTGl5ejFzR2xDNmw2NUJSR3ZIOWRsVnhHeDEyN1pTbVlxT2Z3RW9kS0RET09TR1Y3VTRqM0YtUXprWVVVMi1sR3BzVm9XN2ExWXpWcFVtMW4tMlFQUE5lVzBxS0UwY0k?oc=5",
-   "src": "TBS NEWS DIG",
-   "auto": true,
-   "added": "2026-11-26T10:52+09:00",
-   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE90QVBfVUJqSEsya1ZJM3g5YUc1VzVrRjhqZy00T3M0Q3FrTmNESm80VW9OS3pzdld6a1BVR3l5SWFvRUYwUUZLNjlIOUVmbnU2b2c5cHFrdXpXSFhTdDRjRUlCWnl4UFVyUF8xU1lyaWduMUo0aXl5ODdFb3lpTlE?oc=5"
-  },
-  {
-   "date": "2026-11-25",
-   "cat": "zairai",
-   "title": "JR中央線 6時間超ストップで混乱 原因は“鳥”か（2026年11月24日掲載）｜中京テレビNEWS NNN",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSFlBZnZtNkl3bTJkQ0RIV2pnVUhpbHhkdThoUnNjaFBPV2xxZktGZU5RTWxkWXRESkFtN0xnby1kd0trMVMyMHo0MVo2ZnJoa0RjZFRFb254SVhqbUxZMVZfYmo1Um9ySDFpSGZjdk4tVjFhZXBXcUIxdm9zdTBmaGR2UmYyQlU?oc=5",
-   "src": "日テレNEWS NNN",
-   "auto": true,
-   "added": "2026-11-26T10:52+09:00",
-   "g": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5UR295V1dsZUxMdlRBSUJabFg0N0JoZUl0d0JBQ1NJcGx4dDRYdV9aTlFWSjFPb1dPbUlwTU5UR2RKLXRCVWYzT0U1dXBUTndjcFRxQl9DX0d6eXJmQzdGZXJIaU9EdmdVMTdxdTJR?oc=5"
-  },
-  {
-   "date": "2026-11-25",
-   "cat": "other",
-   "title": "JR西日本に学ぶ。技術広報は「人的資本経営」の動力源になる！",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1tazk0b1JzMmFuOHNvV1NMM2ZacnBraE5OZWRlbjgtLUNmSHgyQXBqRGhYVncwNmRNZGg5OU9IMER2blhVZ3JxazlEaw?oc=5",
-   "src": "電通報",
-   "auto": true,
-   "added": "2026-11-26T10:52+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1tazk0b1JzMmFuOHNvV1NMM2ZacnBraE5OZWRlbjgtLUNmSHgyQXBqRGhYVncwNmRNZGg5OU9IMER2blhVZ3JxazlEaw?oc=5"
-  },
-  {
-   "date": "2026-11-25",
-   "cat": "other",
-   "title": "三浦翔平さん「宇宙だ」",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5iN1VqSm14YUVJa2VneFU4SV9odkNiajk3dVlRaGduMUtvRk16SFdOMVdPbHozUnB3Q0JLT2hGNjBEX0c5Q3c0cjBCNzQwU2Fv?oc=5",
-   "src": "飯田経済新聞",
-   "auto": true,
-   "added": "2026-11-26T10:52+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5iN1VqSm14YUVJa2VneFU4SV9odkNiajk3dVlRaGduMUtvRk16SFdOMVdPbHozUnB3Q0JLT2hGNjBEX0c5Q3c0cjBCNzQwU2Fv?oc=5"
-  },
-  {
-   "date": "2026-11-25",
-   "cat": "other",
-   "title": "ソロモン諸島、豪と包括条約締結",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8wd1RpRk0wal9ock96YURwWEwtQmVkOWhxVlg2U3AzUmdtaXFqRnZQZUxpY2xRR1BvOEhlQzVIQXJBRzR2blBhM3g4c1lxengw?oc=5",
-   "src": "飯田経済新聞",
-   "auto": true,
-   "added": "2026-11-26T10:52+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8wd1RpRk0wal9ock96YURwWEwtQmVkOWhxVlg2U3AzUmdtaXFqRnZQZUxpY2xRR1BvOEhlQzVIQXJBRzR2blBhM3g4c1lxengw?oc=5"
-  },
-  {
-   "date": "2026-11-25",
-   "cat": "linear",
-   "title": "｢静岡だけのせい｣から一転｢全工区の問題｣に…リニア開業発表を｢無期限延期｣したJR東海の苦しすぎる言い訳 (4ページ目)",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFByN0l0eWJocWNpV2FEOWJVbUdaYk9CNFY5UHEzbHJaTTN3ODlEUW1WQWVheEFjZVN4aVBXUVdDWG5YOXdhOXlnNkpOLVJkaEVBV21MM011cEI?oc=5",
-   "src": "PRESIDENT Online（プレジデントオンライン）",
-   "auto": true,
-   "added": "2026-11-26T20:07+09:00",
-   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE92TUZSVmUzMHlIUDdrbk95UEdnYW5fYWNsb1g5cEtKcURWRWNpMG5OMjRRSkVuUUNoX2o4TzVfODBtZ21GSklwS0RoSEx2OXhOdEFtWUhlM0ZvWlZIX0lLM2xWR3Vua3JxY2pXUHVGWW9IZWFHN1dsOGRnd19qaVU?oc=5"
-  },
-  {
-   "date": "2026-11-25",
-   "cat": "shinkansen",
-   "title": "「怖すぎ」新幹線の車内で包丁を取り出す乗客にX騒然 「昭和の風景」と懐かしむ声も…JR東海に聞いた刃物の持ち込みルール",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFByR0JIc1NvX1JMSWhuWFJoZmdfMzFIOFBBdmZwZjNrWWpSZ1JUczZFeUVILWJvb01kSGd3NTB6TmlPaUkyVnNBbGpVY3Q0Zw?oc=5",
-   "src": "ピンズバNEWS",
-   "auto": true,
-   "added": "2026-11-26T20:07+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFByR0JIc1NvX1JMSWhuWFJoZmdfMzFIOFBBdmZwZjNrWWpSZ1JUczZFeUVILWJvb01kSGd3NTB6TmlPaUkyVnNBbGpVY3Q0Zw?oc=5"
-  },
-  {
-   "date": "2026-11-25",
-   "cat": "shinkansen",
-   "title": "東海道新幹線の「のぞみ」停車駅で電光掲示板を増設 各乗車口にある小型の電光掲示板は撤去：ニュース",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA1NnpkYnR2YmpUQUd3ZE9sT3FkTVMzNk5xcnM5S2U3eWdjZHJ6eFBNTjdUbm1sSzM5MkliTDRXaF95T2M5S1F1ZjhFZThaYkF6YkVGam1MVmxSdG12N1lj?oc=5",
-   "src": "中日BIZナビ",
-   "auto": true,
-   "added": "2026-11-26T20:07+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA1NnpkYnR2YmpUQUd3ZE9sT3FkTVMzNk5xcnM5S2U3eWdjZHJ6eFBNTjdUbm1sSzM5MkliTDRXaF95T2M5S1F1ZjhFZThaYkF6YkVGam1MVmxSdG12N1lj?oc=5"
-  },
-  {
-   "date": "2026-11-25",
-   "cat": "shinkansen",
-   "title": "東海道新幹線、乗車口案内掲示器を2027年度から順次撤去へ のぞみ停車駅の発車標の台数は約1.7倍に",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0UDJJb3FiZ1ZzNy10b0lTc0lPNmZGWndqU2RKZXJISHVPeGlvcXdvS3ozS3dsZ19fR3NzMl9ubkstXzVwcFhuZldobFVsTHFraEJHVUhIZ2lIb1ljUFAta1ZleFc0NzBMMHA3YnYwSENST1JoUmFwejlYaDd2bHc?oc=5",
-   "src": "https://mediadogs.jp/",
-   "auto": true,
-   "added": "2026-11-26T20:07+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5GSGdJbDlZUDVJTDVvLW9taFZOTmNKN200WENjdGV1YmNJTUxTMUVWYVpUTEhzRm03dzQ4NmJ4N3N2SDNaT2JDemctRFBFWkVDRDhMYw?oc=5"
-  },
-  {
-   "date": "2026-11-25",
-   "cat": "other",
-   "title": "船堀で産業ときめきフェア 今年も多くの来場者でにぎわい",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1pQTlNb1FLTjk4Y0JyOHhXMEFydm44S2ViX0xvVDYzV3RNeGlQVmNuMzZSSjRwZ3FjZVFVTWZPMjJpcExOek1fQ3ZfcHoxQlBnRkE?oc=5",
-   "src": "江戸川経済新聞",
-   "auto": true,
-   "added": "2026-11-26T20:07+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1pQTlNb1FLTjk4Y0JyOHhXMEFydm44S2ViX0xvVDYzV3RNeGlQVmNuMzZSSjRwZ3FjZVFVTWZPMjJpcExOek1fQ3ZfcHoxQlBnRkE?oc=5"
-  },
-  {
-   "date": "2026-11-25",
-   "cat": "linear",
-   "title": "「YAMANASHI e-LINEの上を富士トラムが走る」 リニア山梨県駅や富士山、主要拠点を結ぶ公共交通ネットワーク 県が名称発表 山梨 | 山梨のニュース | ＵＴＹテレビ山梨 (1ページ)",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBQY2VNWENIZXh4M3diZWMtUlNlR29UOWFLdlhfWi03WHY1VTM2OVlHbGxZWEl3OE9tb2lXR2V2eXFpWVZBUllFY1JuU1A4OTJfVjZPWVVKZ1Nmemp2RW15WTR1bzZFYkE?oc=5",
-   "src": "TBS NEWS DIG",
-   "auto": true,
-   "added": "2026-11-27T11:58+09:00",
    "g": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBSZ3pGUWl0WUJPUUtQVnhQd3NYcXFnYWZUQ2EzcDhxT2x1akRjVEhPYzA4M2puU1NENWJpMXdtMTRYMHppTmpTY25UVjh4NVRWQ3Ixd2NtS3ZHdw?oc=5"
   },
   {
