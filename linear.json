@@ -165,7 +165,11 @@
    "note": "品川から西へ掘る約9.2kmのシールドトンネル。約734m進んだところで、シールドマシンの中で異音がしたため掘進を止めて点検している（JR東海 10/19資料）。",
    "src": "https://company.jr-central.co.jp/chuoshinkansen/urban_shield-tunnel/progress/_pdf/000046071.pdf",
    "status_date": "2026-10-09",
-   "latest": null,
+   "latest": {
+    "date": "2026-12-25",
+    "title": "中央新幹線第一首都圏トンネル新設（東百合丘工区）工事周辺における河川底面からの空気発生事象の原因と対策について",
+    "url": "https://jr-central.co.jp/news/release/nws000001_00697.html"
+   },
    "status_src": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9nZk9aa0dMbUxhdG9PWGllak5DUlN3My1FLWtHM24xTnhCaFhicGZseFZ1N1pKN29vNC1OTVVYZV9EUURXdUdiSUw5S0w4LXBiVHRrZWhiNXdhb2h2dHpVUjByVnp3WEk5RE5NalhHVdIBdEFVX3lxTE1xb0czR0VOaFNWemJxZEtta3JlVXpFN1dGcTlseEloZUN0REpzMFFISjdvbEtmVF9xOVVHM01OM080M1RIUG8xX1pMaUdoOUhudl9YaDJHbHdBRllVbFZrX0pLTU9USkxTWHpmWjAteFFidm1m?oc=5"
   },
   {
@@ -1126,5 +1130,5 @@
    "latest": null
   }
  ],
- "checked": "2026-12-25T08:37+09:00"
+ "checked": "2026-12-25T15:31+09:00"
 }
