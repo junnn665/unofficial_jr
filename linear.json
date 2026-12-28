@@ -58,9 +58,9 @@
    "src": "https://toyokeizai.net/articles/-/937928",
    "status_date": "2026-03-16",
    "latest": {
-    "date": "2026-12-28",
-    "title": "相模原の今 相模川沿いで進むリニアの橋梁建設、失われた「普通の生活」 リニアの街で（４）",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE91UlYtM29RWG96NFFRYnJFRkNvY3h5d0IxZVhqdGVHc2RPaFVGRFNJVzN2emJfenB4ejNLcU9Hb24yQ1REeVFUMVlyX0hkWVlLakVMOUtKNVFhdG5abi1Ga2tjeHVuWE0?oc=5"
+    "date": "2026-12-29",
+    "title": "相模原の今 犠牲が伴ったリニア車両基地整備…変わる鳥屋に住民の思いは リニアの街で（５）",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8ycmxabmhkQ1lDTk44ZFBvMU83WUJHWG95Q3NBMVp4Vm9MZ1J0bHlpU2R6NUo2NFNmYmJRckFldW1fOEtPZkVoSUEycXBRTk95R2RLQkZmUnNmQXg0eEktcTRmekZfajQ?oc=5"
    },
    "km": 38
   },
@@ -313,7 +313,11 @@
    "note": "相模原市緑区鳥屋に造る車両基地で、本線から約4.1kmの回送線で結ぶ。2024年12月に着工し、県道の付け替えや造成が進んでいる（2026年4月）。まだ買えていない土地が残っている可能性も指摘されている。",
    "src": "https://urban-development.jp/railway/liner-tsukui-202604/",
    "status_date": "2026-10-24",
-   "latest": null
+   "latest": {
+    "date": "2026-12-29",
+    "title": "相模原の今 犠牲が伴ったリニア車両基地整備…変わる鳥屋に住民の思いは リニアの街で（５）",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8ycmxabmhkQ1lDTk44ZFBvMU83WUJHWG95Q3NBMVp4Vm9MZ1J0bHlpU2R6NUo2NFNmYmJRckFldW1fOEtPZkVoSUEycXBRTk95R2RLQkZmUnNmQXg0eEktcTRmekZfajQ?oc=5"
+   }
   },
   {
    "name": "藤野トンネル",
@@ -861,9 +865,9 @@
    "src": "https://www.pref.gifu.lg.jp/page/16609.html",
    "status_date": "2026-06-12",
    "latest": {
-    "date": "2026-12-21",
-    "title": "リニア車両基地予定地での「森カフェ」活動が終わる 相模原 巨大事業に「抵抗」した10年、残した意義",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVkthZzBFWVM2RVRTejREQmdGY3BwSnZ5eEZ2VFBSNTk5ckJ3V2VoZGQtdVE2ZzdsNUdMcUx5eWdOR0xhYUZiSzladlVLRUhmWVp1T3JJWktxTlFlSzV0dy1RSWNGYTNTaXJJYmFRNEZCbGF2V2pUTTU2d3d2ck5jUmthSG5ad9IBeEFVX3lxTE5WMGhYM0xBbVcwcFk3cWVLeHJYVkZnRUlWbVZoRzRONEg5dENCNGxNREdkNXh1Zms5d2dRUW1Nb2xDN3NHVnluWDBuU3hKNTJqR01mRnlkWHRCTkZ5bGFWWW01NG5qM3N4UHpBYlBwcnFNWkRGY1Jfdw?oc=5"
+    "date": "2026-12-29",
+    "title": "相模原の今 犠牲が伴ったリニア車両基地整備…変わる鳥屋に住民の思いは リニアの街で（５）",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8ycmxabmhkQ1lDTk44ZFBvMU83WUJHWG95Q3NBMVp4Vm9MZ1J0bHlpU2R6NUo2NFNmYmJRckFldW1fOEtPZkVoSUEycXBRTk95R2RLQkZmUnNmQXg0eEktcTRmekZfajQ?oc=5"
    },
    "pref": "岐阜",
    "short": "中部総合車両基地",
@@ -1130,5 +1134,5 @@
    "latest": null
   }
  ],
- "checked": "2026-12-28T20:56+09:00"
+ "checked": "2026-12-29T07:45+09:00"
 }
