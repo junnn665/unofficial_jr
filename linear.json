@@ -68,18 +68,18 @@
    "name": "山梨県駅（仮称）",
    "place": "甲府市",
    "status": "start",
-   "label": "着工（11/7報道）",
+   "label": "着工（12/29報道）",
    "kw": [
     "山梨県駅",
     "甲府"
    ],
    "note": "2026年3月に起工式を行い、駅舎の工事が始まった。在来線の甲府駅から離れているため、アクセス手段が地元の課題になっている。",
    "src": "https://hirogoro.com/linear-chuo-shinkansen-opening-route-fare/3717/",
-   "status_date": "2026-11-07",
+   "status_date": "2026-12-29",
    "latest": {
-    "date": "2026-12-24",
-    "title": "「県外の人からも魅力のある駅周辺に」 リニア開業を見据え甲府駅北口を活性化 研究会が発足 山梨（UTYテレビ山梨）",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE50bkhJWFZzVExPYTlwZjFGN2E4UGl1a2RhYWE5clI2b3lRMjNMRDltQ0VHdE12Y3ZTMWZ3Z0p0eTQ3U1o4OVlzTmVUbUVmbG9JeEJacXZqUzExWVhYOWZaSjQ1U1FkdUVtcnhWcUt4ZFFrZm9ER3hRUHlSVnB3Yk0?oc=5"
+    "date": "2026-12-29",
+    "title": "リニア山梨県駅で起工式 品川―名古屋間の全６駅着工",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBTUE9CUUtzTXBnZjlRUXl4eERCN1BPNzhuM3BUUTgwWHRKaUU2aUhUTm5BQ3NPUW4tSlg0RlBYNWtWLUczd1ZmUnZjVTBaX0t4bHc?oc=5"
    },
    "km": 104,
    "status_src": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBTUE9CUUtzTXBnZjlRUXl4eERCN1BPNzhuM3BUUTgwWHRKaUU2aUhUTm5BQ3NPUW4tSlg0RlBYNWtWLUczd1ZmUnZjVTBaX0t4bHc?oc=5"
@@ -1130,5 +1130,5 @@
    "latest": null
   }
  ],
- "checked": "2027-01-01T00:29+09:00"
+ "checked": "2027-01-01T06:58+09:00"
 }
