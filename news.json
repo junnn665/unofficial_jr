@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01T20:29+09:00",
- "checked": "2027-01-01T20:29+09:00",
+ "updated": "2027-01-02T05:07+09:00",
+ "checked": "2027-01-02T05:07+09:00",
  "items": [
   {
    "date": "2027-01-01",
@@ -485,6 +485,83 @@
    "auto": true,
    "added": "2027-01-01T20:29+09:00",
    "g": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBjZUtYVkFZNjBkV2FMVTl1QkJnYmN6MDF6SlZEOXRtRHpKTEwwSENzV1RYQkNLQUgwMGE4NE84QlZ4UQ?oc=5"
+  },
+  {
+   "date": "2027-01-01",
+   "cat": "zairai",
+   "title": "JR東海 中央本線 飯田線 高山本線 「大雪で見合わせの可能性」",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1WRDlHaE9RcDQyTnN2WWVtbUJzQWZDbWd0U0ktbkF5Qm5MbVh2RTg2emVUSW9TUUs4dGxULUVaQ3JKMnlWdUNUNmhsZWZyMUgzRU51N2F6cjQzVE16N3p3?oc=5",
+   "src": "NHKニュース",
+   "auto": true,
+   "added": "2027-01-02T05:07+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1WRDlHaE9RcDQyTnN2WWVtbUJzQWZDbWd0U0ktbkF5Qm5MbVh2RTg2emVUSW9TUUs4dGxULUVaQ3JKMnlWdUNUNmhsZWZyMUgzRU51N2F6cjQzVE16N3p3?oc=5"
+  },
+  {
+   "date": "2027-01-01",
+   "cat": "other",
+   "title": "鉄道料金規制「柔軟化を」",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0tZk5yMzB0bmszaG9NMGt1RnY5anJqaWl1VFp0b05PbTg0Qy1jZ1RBeGJGN2Q0dHB2LVVFV0hBa1ZhTFNNcFZEWGdwM25vUEdCMGpyZVlCaw?oc=5",
+   "src": "埼玉新聞",
+   "auto": true,
+   "added": "2027-01-02T05:07+09:00",
+   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4yV2g5VFBRSmdtQ0VndjNlcmZGT2VJRFczOVY4Yko1akljN1U3MGxwU3BlUkJBSG41UWo5NFRGNWJzTDl1RFk1Z2VkTnpXOEtyOEl6VVBuV3FQeHU3azFSSUZCYW1YS0NmVm1US3Y2X05sMWRjQWd2cnE5N3JHX0U?oc=5"
+  },
+  {
+   "date": "2027-01-01",
+   "cat": "shinkansen",
+   "title": "【東海道新幹線】謹賀新年“夢の超特急＆沿線の街”徹底紹介！",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdThKbkphZ0Q4VU5ZOG8xb0VPT19SYWVTSlVZNkkwNVo4LW1tcDJVdEhmOUdQcFdRaUJOOUJ1MENralpHT1FncjE4Qnc1MEh1c2ZvYVd3MXdyNmx3Vmk4bXlOaTh1TmJGTjNEQTAzQjlxNTM1M2dtb1NheHVNRXk3bjhYVW5RVDhLSmJqQjViNA?oc=5",
+   "src": "テレビ東京",
+   "auto": true,
+   "added": "2027-01-02T05:07+09:00",
+   "g": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdThKbkphZ0Q4VU5ZOG8xb0VPT19SYWVTSlVZNkkwNVo4LW1tcDJVdEhmOUdQcFdRaUJOOUJ1MENralpHT1FncjE4Qnc1MEh1c2ZvYVd3MXdyNmx3Vmk4bXlOaTh1TmJGTjNEQTAzQjlxNTM1M2dtb1NheHVNRXk3bjhYVW5RVDhLSmJqQjViNA?oc=5"
+  },
+  {
+   "date": "2027-01-01",
+   "cat": "event",
+   "title": "こだまの旅｜2027年1月 1日｜出没！アド街ック天国：テレビ東京",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA5YmtpWWdBVEdERk1Rd0hWQ0xZTVNGeTlmcFVvNVZGSjBBczNKcGMxUlZGa0Z3ZUlGNDMxTEpGbHJBQXBhQmV0VUtabWlnU25acVg4MzloNXFIZzBrbDJ6cVRjRGhDS0g3aDlCQzJwMm00a0JsdEE?oc=5",
+   "src": "テレビ東京",
+   "auto": true,
+   "added": "2027-01-02T05:07+09:00",
+   "g": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA5YmtpWWdBVEdERk1Rd0hWQ0xZTVNGeTlmcFVvNVZGSjBBczNKcGMxUlZGa0Z3ZUlGNDMxTEpGbHJBQXBhQmV0VUtabWlnU25acVg4MzloNXFIZzBrbDJ6cVRjRGhDS0g3aDlCQzJwMm00a0JsdEE?oc=5"
+  },
+  {
+   "date": "2027-01-01",
+   "cat": "shinkansen",
+   "title": "【年末年始の新幹線】「帰りの荷物が増えてしまった…」1月3日の上りがピーク、大型荷物の座席予約が必要な新幹線は？",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1qNy1MRk9QZldaUmsyZ2ZOOTUzd044TGx4OFFlWU5BUnRzMzE5UHBGVGVxUTFBbUV6RUlwNFg4Mi1nNi1lWG5tQ0pVNTZDLU9aOVpnX0dGMzNEeUZIWC15TndPUjVQSWZyaXQxVWMwZWVJVk9DZm1PeEdPbTlvWWc?oc=5",
+   "src": "Yahoo!ニュース",
+   "auto": true,
+   "added": "2027-01-02T05:07+09:00",
+   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1qNy1MRk9QZldaUmsyZ2ZOOTUzd044TGx4OFFlWU5BUnRzMzE5UHBGVGVxUTFBbUV6RUlwNFg4Mi1nNi1lWG5tQ0pVNTZDLU9aOVpnX0dGMzNEeUZIWC15TndPUjVQSWZyaXQxVWMwZWVJVk9DZm1PeEdPbTlvWWc?oc=5"
+  },
+  {
+   "date": "2027-01-01",
+   "cat": "zairai",
+   "title": "JR東海 モハ315-31 (315系) 車両銘板(乗車記録の写真一覧) 投稿日(新しい順)",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1IWHZsVnVTM044dHhybDYxalo1T0dkdE9mS0V3Z0RuVWItLUVxbHNaQlNkYzdnYWp0UlJJaUpJOW9EVjFuM2ZwT213ZndIMTlHeFBUOHNhbDRxN2VJZGMwMFZYX2xiR3hxMjYyYm9mYVo?oc=5",
+   "src": "レイルラボ",
+   "auto": true,
+   "added": "2027-01-02T05:07+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9mdExDcDFCbzBIOE8yLU5Ed2dSQzVJSkgtQ3VBb3l5RTFyZUxQN0QxRkh2clhMU183ckNMZVY2QU1kbk1TVnphZE9qblhKMmU5cUxDNkJYVl8zU1hqM2RySlJn?oc=5"
+  },
+  {
+   "date": "2027-01-01",
+   "cat": "zairai",
+   "title": "JR東海 モハ315-3019 (315系) 車内設備、様子(乗車記録の写真一覧)",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9XZWdsRmxlc0RvN0lQWDlhWFlVeEhmREhmRTQ1MGFFUUVDd1A4cldhdnd2cWtBNmJVVTFxd2VGOU96M2ZsS2d5SU1haGxjR3RVcGxabHJaWlhDMHNvdy13aDlyaTM?oc=5",
+   "src": "レイルラボ",
+   "auto": true,
+   "added": "2027-01-02T05:07+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9mdExDcDFCbzBIOE8yLU5Ed2dSQzVJSkgtQ3VBb3l5RTFyZUxQN0QxRkh2clhMU183ckNMZVY2QU1kbk1TVnphZE9qblhKMmU5cUxDNkJYVl8zU1hqM2RySlJn?oc=5"
   },
   {
    "date": "2026-12-31",
@@ -1816,6 +1893,17 @@
    "auto": true,
    "added": "2027-01-01T20:29+09:00",
    "g": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSmFWV0pBak1KVWttSmN0OGYtUVVkUUczVXpPNVdxTVJaY1RtckpaalpIcE1IQTViNW5wNUQtN0xtQWtyd01zWUo1d1BIZFVDckVVRjFXTjRsMWVWc0p3YXVsSDhNT241NTY3aldlQ20xSjZtbmpqa0VSWERrOWFHWnNiUlFrSGFf?oc=5"
+  },
+  {
+   "date": "2026-12-29",
+   "cat": "other",
+   "title": "プラレールの923形ドクターイエローがデジタル身長計に、1月末頃発売へ (2026年12月29日掲載)",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5yN0dibUR4U3VKR2VaTVR2Y2FrNTFBV3JOcWljdEJtQXl6TUd5Njk3SVJOUFNaMm5Cb0ktRjJJaEdrM2ZlYnBwbU40Ulc2am82R3NwMXhvcHFxZlplZ0E?oc=5",
+   "src": "ライブドアニュース",
+   "auto": true,
+   "added": "2027-01-02T05:07+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5lWGFNZDBaUERWUWZGMTl3UUxpWG1KN25KQk1fUUJrWWRJS0xoWTQxY2NxTUhXWUwwVEdPTlQ0N0t4QW4zYTlqY2wxbzEtLVFCVWwwN0M2akFOdGlq?oc=5"
   },
   {
    "date": "2026-12-28",
@@ -16413,94 +16501,6 @@
    "auto": true,
    "added": "2026-12-04T04:43+09:00",
    "g": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE53LXFsaUctNjQ1THFPMDN0RVNKZUkzT0F6VzB2THRHRkVIWngtdC1LZG5mQTkxdFJCTUlhNjhMN2VqcWU1MnpVSnVackhDblRMWXpYaG1n?oc=5"
-  },
-  {
-   "date": "2026-12-03",
-   "cat": "linear",
-   "title": "リニア中央新幹線で建設中のトンネル（JR東海バス提供）",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdi1pRFNJLWVaX21lT1VTVnhPbHRGUk9zZmJ5MWNlT3hnNEdab1d3TG1kMDAtZXdKdVlUWFJ6YzB5VDJsNnhNRGwxa1MxcG1KWTB0aFotUlhaeUtuSjhLUmhfV1hvM1FlNE1wNXl0bGxlMTBJMnJabUlvNGNqQmN5VDV0cURSRHUwZFkzM2RzVmF5alRPbEh4X1ZMNDhBZngweHc?oc=5",
-   "src": "産経ニュース",
-   "auto": true,
-   "added": "2026-12-04T04:43+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdi1pRFNJLWVaX21lT1VTVnhPbHRGUk9zZmJ5MWNlT3hnNEdab1d3TG1kMDAtZXdKdVlUWFJ6YzB5VDJsNnhNRGwxa1MxcG1KWTB0aFotUlhaeUtuSjhLUmhfV1hvM1FlNE1wNXl0bGxlMTBJMnJabUlvNGNqQmN5VDV0cURSRHUwZFkzM2RzVmF5alRPbEh4X1ZMNDhBZngweHc?oc=5"
-  },
-  {
-   "date": "2026-12-03",
-   "cat": "zairai",
-   "title": "JR東海 モハ315-3510 (315系) 方向幕・サボ(乗車記録の写真一覧) 乗車日(古い順)",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBDeTM1a0M2c1I1b01JQi1iYnRIYjlqazZjQ2NQVlJYVHlpRkM3Y1VjSzBEbmd2QURYbmtfSWRQdzJ5QkxKSWxqRFRZX2czWDUxb3hrdENVM0JSUWFWMS1PRzRqdU9mN2lwTnloSXhVUENsVFJaQWU3aGI4djh5dw?oc=5",
-   "src": "レイルラボ",
-   "auto": true,
-   "added": "2026-12-04T04:43+09:00",
-   "g": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBDeTM1a0M2c1I1b01JQi1iYnRIYjlqazZjQ2NQVlJYVHlpRkM3Y1VjSzBEbmd2QURYbmtfSWRQdzJ5QkxKSWxqRFRZX2czWDUxb3hrdENVM0JSUWFWMS1PRzRqdU9mN2lwTnloSXhVUENsVFJaQWU3aGI4djh5dw?oc=5"
-  },
-  {
-   "date": "2026-12-03",
-   "cat": "zairai",
-   "title": "JR東海 クハ314-11 (315系) 車両銘板(乗車記録の写真一覧) 乗車日(古い順)",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5SRTRXME5mOWhuWjhNWGlNS0RjbFI4OVlFRXRZd0Jhd0ZOQy1VejVlVzI4dVZSNElVa0dkb0pZb1k3TUF4Y2Z1dmVJU1VnaEFQLW41eVo5UHktTHh5VXZEbUU5dHBCNUxhVUhhbTk5Z2pkWVZZNzhrYU0tb1VEdw?oc=5",
-   "src": "レイルラボ",
-   "auto": true,
-   "added": "2026-12-04T04:43+09:00",
-   "g": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBDeTM1a0M2c1I1b01JQi1iYnRIYjlqazZjQ2NQVlJYVHlpRkM3Y1VjSzBEbmd2QURYbmtfSWRQdzJ5QkxKSWxqRFRZX2czWDUxb3hrdENVM0JSUWFWMS1PRzRqdU9mN2lwTnloSXhVUENsVFJaQWU3aGI4djh5dw?oc=5"
-  },
-  {
-   "date": "2026-12-03",
-   "cat": "eki",
-   "title": "「ドクターイエロールーム」発売 変なホテル小松駅前（石川県小松市）で （H.I.S.ホテルHD）",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5PV2djTGt2ZlR2X2YwcjdmbTFHeVRKMVpsejJBWjNHR1h4c2xoZnVsNlFPeFdZaXBmd3psQ0t0b2ZseUIzRjl5WlhqZnhNdw?oc=5",
-   "src": "株式会社旅行新聞新社",
-   "auto": true,
-   "added": "2026-12-04T04:43+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5PV2djTGt2ZlR2X2YwcjdmbTFHeVRKMVpsejJBWjNHR1h4c2xoZnVsNlFPeFdZaXBmd3psQ0t0b2ZseUIzRjl5WlhqZnhNdw?oc=5"
-  },
-  {
-   "date": "2026-12-03",
-   "cat": "linear",
-   "title": "リニア・鉄道館、冬イベント開催！923形&300系運転台や117系車内の特別公開 名鉄コラボも",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA1aVBaMDVhbkNPcUJyNGI1dmZzT21RN1NfY05Ha2lHVFFRdGh5WFJMYWVkRjhTZXA1Q1hJRy1UaDVDTUJodHZDaTN0bkt5QQ?oc=5",
-   "src": "レイルラボ",
-   "auto": true,
-   "added": "2026-12-04T04:43+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA1aVBaMDVhbkNPcUJyNGI1dmZzT21RN1NfY05Ha2lHVFFRdGh5WFJMYWVkRjhTZXA1Q1hJRy1UaDVDTUJodHZDaTN0bkt5QQ?oc=5"
-  },
-  {
-   "date": "2026-12-03",
-   "cat": "other",
-   "title": "ＪＲ東海とヤマハ発動機、産学でアプリ開発",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA5WmF4VGtGcUFlZFBqVDMtcE0wRlR3S1ZiUHRqYjZLYU9qRS1zV2RTbHlLdC0yZzJVUmdUd3NkWkpCMzVzU3NLV0JGcVZkQWVfVW5qeFdBRVBxamctT3h2NGF4YmQ5NHVFN0JpMWZ1U0duWXFpb2pJTEZEVdIBgAFBVV95cUxQQWNrZHl3cFVmRzYya2J4TW0wZ2E1TTdCZE5aS216RzdnT1pBMUVDNEpjc2JhWWUyYnRfX2RqYnRfZkVyQWthSXpxY0JEdFZKZXFaQ01JeU9uMjR5SkFESE9FTGZRRDY4REtYS09QQVhidnRpcWVTUVNVMnU2RGxXRA?oc=5",
-   "src": "ｄメニューニュース",
-   "auto": true,
-   "added": "2026-12-04T19:21+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5aeVNuWml1TVlRc015QlZtZDhtTnhtdjY4N3VuVE9ubWRfUHRkMDFxc2dPeDlab3h0TTkxZkVKSGtXZTRPbE8wX3J6NXZUemlEb01xUQ?oc=5"
-  },
-  {
-   "date": "2026-12-03",
-   "cat": "kaisha",
-   "title": "リニアのトンネル工事の掘削率「おおむね25％」 JR東海社長、3月末時点 安全に留意",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kd0dmejJxRFJnTmJSN0FsaFJRSWx6ZUVpRFVMZmphMndYUHQzX2Fua1FNWHJBT0RWU1RsdHNtcGdjVHJ5LUQxelRCNkFoNzVQODVacmZzN01IdjlSSUpNcmxFSlFWMXpHWFgzay1QMzhrQVkxTGc?oc=5",
-   "src": "産経ニュース",
-   "auto": true,
-   "added": "2026-12-04T19:21+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE53LXFsaUctNjQ1THFPMDN0RVNKZUkzT0F6VzB2THRHRkVIWngtdC1LZG5mQTkxdFJCTUlhNjhMN2VqcWU1MnpVSnVackhDblRMWXpYaG1n?oc=5"
-  },
-  {
-   "date": "2026-12-03",
-   "cat": "zairai",
-   "title": "JR東海 クハ315-18 (315系) 方向幕・サボ(乗車記録の写真一覧)",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9uRGI1M3N3X1BaQjlUeXBCdXVxUmhKQnBtY29leHlPTVVpazI3anNHMndfRWE3Skc0QlFzODcyNTFDaDA0LTBFN093cFk5YUw2UW1KRVNTdDZmTzUtbDRha1cwTUg?oc=5",
-   "src": "レイルラボ",
-   "auto": true,
-   "added": "2026-12-04T19:21+09:00",
-   "g": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBDeTM1a0M2c1I1b01JQi1iYnRIYjlqazZjQ2NQVlJYVHlpRkM3Y1VjSzBEbmd2QURYbmtfSWRQdzJ5QkxKSWxqRFRZX2czWDUxb3hrdENVM0JSUWFWMS1PRzRqdU9mN2lwTnloSXhVUENsVFJaQWU3aGI4djh5dw?oc=5"
   },
   {
    "date": "2026-10-02",
