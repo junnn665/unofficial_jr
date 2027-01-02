@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-02T16:55+09:00",
- "checked": "2027-01-02T16:55+09:00",
+ "updated": "2027-01-03T00:32+09:00",
+ "checked": "2027-01-03T00:32+09:00",
  "items": [
   {
    "date": "2027-01-02",
@@ -122,6 +122,50 @@
    "auto": true,
    "added": "2027-01-02T16:55+09:00",
    "g": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZ2NPNlctMjUyeGlXVm4yRExIanVpZGNoa0lEMWEwV1c3S3R5VlczSWtTcmI4R2U4T2xNYTF5MkJaTEl3ejdRX0JYUm9ySHY4TEpsZG8yb19qUjY1RWRaeWJnRHBVR0VsSHVqYjB3Y1ZIWlZJdlZRbVF0TlhJTkFKUWQ5UnJkWjVtckM4U2h3?oc=5"
+  },
+  {
+   "date": "2027-01-02",
+   "cat": "kaisha",
+   "title": "4月で発足40年のJR東海 丹羽社長｢進化やめない、挑戦を続ける｣",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE84V1FFRy1nWTQ5R2JTeFZFZ1dNdkxzMGpHcGFEUHFVa09fQ1BxcS1xTjZJVGh5Nk9LclpHVVQxQXdNSW9yamJHSUg2YWE0QQ?oc=5",
+   "src": "静岡新聞DIGITAL",
+   "auto": true,
+   "added": "2027-01-03T00:32+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE84V1FFRy1nWTQ5R2JTeFZFZ1dNdkxzMGpHcGFEUHFVa09fQ1BxcS1xTjZJVGh5Nk9LclpHVVQxQXdNSW9yamJHSUg2YWE0QQ?oc=5"
+  },
+  {
+   "date": "2027-01-02",
+   "cat": "shinkansen",
+   "title": "交通機関でUターンラッシュ 新幹線は3日がピーク",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9BSnZkQmRkOVFKWDBCTnp3ZmJTb1QwaURrUGRmSjdLYWh2ZGk0XzRaTWtQaU5SN05rZEJ5eHhEU2dVbDhJQ1F5dTVrRWtpUnZ2X3JRM2VSRUJFanNzUHplNTFLdWpzN2JZVGNuQkJMUE1DZw?oc=5",
+   "src": "テレ朝NEWS",
+   "auto": true,
+   "added": "2027-01-03T00:32+09:00",
+   "g": "https://news.google.com/rss/articles/CBMickFVX3lxTE9BSnZkQmRkOVFKWDBCTnp3ZmJTb1QwaURrUGRmSjdLYWh2ZGk0XzRaTWtQaU5SN05rZEJ5eHhEU2dVbDhJQ1F5dTVrRWtpUnZ2X3JRM2VSRUJFanNzUHplNTFLdWpzN2JZVGNuQkJMUE1DZw?oc=5"
+  },
+  {
+   "date": "2027-01-02",
+   "cat": "shinkansen",
+   "title": "【JR東日本】対象エリア内の新幹線・在来線が平日乗り放題の「キュンパス」ラインナップ拡充で今年も発売",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9oM3c0N3dUODZEZEIyWjJYeW8yM0dZWV8zaVFEZEJNc2lnUnFwX2F3ekoyYktkZm5hd1Nya3REWTZKbnJOSURtVi00WVFaeUx0MjBldUVWVC03c20zMWF1blRzLTc?oc=5",
+   "src": "山形新聞",
+   "auto": true,
+   "added": "2027-01-03T00:32+09:00",
+   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBueXRJWFVwN0RndzduQ1NxOTYxOXpDOUV2QURzQ3BRR3pyTlhVelRzNS10dE9ENU94Q21JeHRYdVo4aXY0TGNRUDZ3b0NKYXJYYURPV0dGaE02R29uTnBlM3FBWDJndG1qc3VCRmFYNDRIWENfZjhrSmljdE51OTA?oc=5"
+  },
+  {
+   "date": "2027-01-02",
+   "cat": "event",
+   "title": "JR西日本×ファミリア初コラボ！500系新幹線・ドクターイエローの限定グッズ、1月7日発売",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9XQWpxby1YOU1weXJBR2NpUmZLcWF3aTRhVHFhNlY3RElyb0RreWxERl9IV3dZOU9hUUE1VHpVLVRoN2hIOVdWZFNDQ0FWWnhoWHY1ak85NGpOT1g5RnA4?oc=5",
+   "src": "千葉テレビ放送株式会社",
+   "auto": true,
+   "added": "2027-01-03T00:32+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9XQWpxby1YOU1weXJBR2NpUmZLcWF3aTRhVHFhNlY3RElyb0RreWxERl9IV3dZOU9hUUE1VHpVLVRoN2hIOVdWZFNDQ0FWWnhoWHY1ak85NGpOT1g5RnA4?oc=5"
   },
   {
    "date": "2027-01-01",
@@ -2047,6 +2091,17 @@
    "auto": true,
    "added": "2027-01-02T05:07+09:00",
    "g": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5lWGFNZDBaUERWUWZGMTl3UUxpWG1KN25KQk1fUUJrWWRJS0xoWTQxY2NxTUhXWUwwVEdPTlQ0N0t4QW4zYTlqY2wxbzEtLVFCVWwwN0M2akFOdGlq?oc=5"
+  },
+  {
+   "date": "2026-12-29",
+   "cat": "zairai",
+   "title": "「しなの」新型車両初公開 ２９年度ごろ量産車投入へ",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE41U0dsVEtSQ3pJY1FFdlduWDFGenc0aVZaR1NLZ0FoSnM3QXhWM25OX3h2azVUOGQzQWF1NGdDdFhXaEU3TUI4MVJrNUVRZzZyOEE?oc=5",
+   "src": "山陽新聞",
+   "auto": true,
+   "added": "2027-01-03T00:32+09:00",
+   "g": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE41U0dsVEtSQ3pJY1FFdlduWDFGenc0aVZaR1NLZ0FoSnM3QXhWM25OX3h2azVUOGQzQWF1NGdDdFhXaEU3TUI4MVJrNUVRZzZyOEE?oc=5"
   },
   {
    "date": "2026-12-28",
@@ -15807,7 +15862,7 @@
    "src": "www.chukei-news.co.jp",
    "auto": true,
    "added": "2026-12-04T19:21+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE53LXFsaUctNjQ1THFPMDN0RVNKZUkzT0F6VzB2THRHRkVIWngtdC1LZG5mQTkxdFJCTUlhNjhMN2VqcWU1MnpVSnVackhDblRMWXpYaG1n?oc=5"
+   "g": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5HUmdUaHRxcXhmSUdYVmlXekR1ak4ycG9tYnhvdnNYa0YxS3JjalZlcklzUmJtZE5jLXkxZmozOWJPbFJuMURlWjNPRkJTdUtyZFdOaUNIQmt3QjVIWVFtYzZ5azdWZVZhb05SLUw5cDI0aWs?oc=5"
   },
   {
    "date": "2026-12-04",
@@ -16214,7 +16269,7 @@
    "src": "四国新聞",
    "auto": true,
    "added": "2026-12-06T04:24+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE53LXFsaUctNjQ1THFPMDN0RVNKZUkzT0F6VzB2THRHRkVIWngtdC1LZG5mQTkxdFJCTUlhNjhMN2VqcWU1MnpVSnVackhDblRMWXpYaG1n?oc=5"
+   "g": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1IamtDbWhQT1Y1cHctNzNjNTNxV0NjYWswN1FhY1JyNGlpcVhwT243VUhhT0E1WUd2U0tvWDhYQ2tHNF9vMmx4Qm5kUDZaSDZVZkp1OHRqRGthdw?oc=5"
   },
   {
    "date": "2026-12-04",
@@ -16446,61 +16501,6 @@
    "auto": true,
    "added": "2026-12-04T04:43+09:00",
    "g": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTnFISFplWTJRYWNoaTZLOXMzcE1pU0NySWlmMjRyV2FoX2trWV9yMk5yYWxNeTlCUk9ST2lCbnYyd3hUOXJFQTFEV3lXSWxNcS1veFdsUXl5VVp2RWtwVkNRb1NuVjFGRXgxTWVpVTFPVU90djVyX1dSaGVhTmM5QzNvc3FSV25vZUdEaFAwbkZuWWQ5UnFxamV30gGMAUFVX3lxTE55Z2JXSDdYME5SWTM5ODRKMDFPV1BoOEYzS19fNHZSdHM1REZJQ2tHUzdwUUU1TkNaTjV1X1RUN3lNWHFoT24xSWhWSHpCQ19DWG84QVUzQ19JYk1SMWVqNjlBampaSmFIYWhyRkdfMXVjZk1UaTBWWjJJa2RyTThMbk9OMS1Xa3E1VG45?oc=5"
-  },
-  {
-   "date": "2026-12-03",
-   "cat": "other",
-   "title": "JR東海不、名古屋・金山の賃貸マンションを取得",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE42Ul9uTkctcUlwcHJVMFNtSzNpVHAwNW16bUlrUzFHb0l2M294LWRLYkIxWUxna0NCWFBOeG1nbTVxYTZYWWpkWjhsZUdydWdoWTFwdjczQ2VBNE1J?oc=5",
-   "src": "最新不動産ニュースサイト「R.E.port」",
-   "auto": true,
-   "added": "2026-12-04T04:43+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE42Ul9uTkctcUlwcHJVMFNtSzNpVHAwNW16bUlrUzFHb0l2M294LWRLYkIxWUxna0NCWFBOeG1nbTVxYTZYWWpkWjhsZUdydWdoWTFwdjczQ2VBNE1J?oc=5"
-  },
-  {
-   "date": "2026-12-03",
-   "cat": "linear",
-   "title": "JR東海とヤマハ発動機、産学でアプリ開発＝建設中リニア駅、にぎわい創出へ(時事通信)",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMDFmVmJsX01mTWNXWUwybWNmNGF6UExqY25uV1lTY2MzeC12S1FRNzJ1LV9FcWJneUk1aEE4d2FPVkVwbGMyejEwR2c3RFVCUU1wakpUeGpWX2c3a1NKR1lCcG9aMXR0c2tlcnkybG9RNWdnQWY1ZmRWd3hmM0htLXlEcmxIOUk?oc=5",
-   "src": "Yahoo!ファイナンス",
-   "auto": true,
-   "added": "2026-12-04T04:43+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5aeVNuWml1TVlRc015QlZtZDhtTnhtdjY4N3VuVE9ubWRfUHRkMDFxc2dPeDlab3h0TTkxZkVKSGtXZTRPbE8wX3J6NXZUemlEb01xUQ?oc=5"
-  },
-  {
-   "date": "2026-12-03",
-   "cat": "linear",
-   "title": "リニアのトンネル掘削２５％",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE16ZzlmRnRRYTB5OVd6dmJMODJkVVZlVDloS2puY3lYU05VNGx6LXRBVjFaQW40Tk5xNWZFMk5jT3lFMndQYVFfeEloLV9LczVoQXpLSmpXMkhGRnFNTFE?oc=5",
-   "src": "下野新聞社",
-   "auto": true,
-   "added": "2026-12-04T04:43+09:00",
-   "g": "https://news.google.com/rss/articles/CBMif0FVX3lxTE82TjNCNXNIZ0M1NksxQkdIYm5EMzhoQXNBT3hOTkRRUkVYOWl3c2xTNkptbXlkbHk5OWd3MGcya0QwZlVFQy1kZHppejNDZFJ4TWhHX3hzdDJOS1NvLU5RYnAweVdNNXhlLTRCTV84eEstempETFJsWnVFc0hJTjg?oc=5"
-  },
-  {
-   "date": "2026-12-03",
-   "cat": "kaisha",
-   "title": "リニアのトンネル掘削２５％ ＪＲ東海社長、３月末時点 | | 全国のニュース",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE53LXFsaUctNjQ1THFPMDN0RVNKZUkzT0F6VzB2THRHRkVIWngtdC1LZG5mQTkxdFJCTUlhNjhMN2VqcWU1MnpVSnVackhDblRMWXpYaG1n?oc=5",
-   "src": "佐賀新聞",
-   "auto": true,
-   "added": "2026-12-04T04:43+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE53LXFsaUctNjQ1THFPMDN0RVNKZUkzT0F6VzB2THRHRkVIWngtdC1LZG5mQTkxdFJCTUlhNjhMN2VqcWU1MnpVSnVackhDblRMWXpYaG1n?oc=5"
-  },
-  {
-   "date": "2026-12-03",
-   "cat": "event",
-   "title": "JR東海・摂津市 ふるさと納税 新幹線部材グッズ返礼品 提供",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBlb3Vwb3ctRXFENlhtdjlCVGlTdXhid3JUYWdxT01mdlZGc3Bia0dDNkRYdHRoQnJzeEN3Q3IwUkkzODNYNkdZeXgxWF92Tm5GMlZVVDNWbVZfRTVoeUpxNWRjaVJILTBLVllYWjk3blZhNmFRLVJ6czFOMzFWd9IBgwFBVV95cUxNRWpDbEtPT2N2S3g1Y2ZEWE9xMVEzcVlTX2JCcHZxVy13Z19Jd0NielF6QjNRWWtTam8zcmRuMlNPYVVvZExUX2xRM2dpcUN1UWMyQ1pVc2o2Z2MyQ05GeUl3eHRUTllhRlRrblFLOFgtVWQtNEFWbTZnUWo1enVsUHN1dw?oc=5",
-   "src": "ｄメニューニュース",
-   "auto": true,
-   "added": "2026-12-04T04:43+09:00",
-   "g": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1LS19PcVVlM01IcmhYdU94ZHB2UjFqZE8xT3lBZ0FGS2lZT200ajNPc1prSWY4OGl6bDdJRGdHRXdJT0d3ZnVCNV9OX24?oc=5"
   },
   {
    "date": "2026-10-02",
